@@ -1,14 +1,11 @@
-# InsiderEdge Daily Report — 2026-12-08
+# InsiderEdge Daily Report — 2026-12-09
 
-Signals: **0 BUY** / **0 SELL** / **8 WATCH**
+Signals: **0 BUY** / **1 SELL** / **7 WATCH**
 
 ## BUY
 _None today — no cluster met the threshold. That is a feature, not a bug._
 
 ## SELL / AVOID
-_None today — no cluster met the threshold. That is a feature, not a bug._
-
-## WATCHLIST
 ### MSI  (net -60.0 | buy 0.0 / sell 60.0 | 0 buyers, 3 sellers)
 - 2026-12-03 CEO BROWN GREGORY Q SELL $942,096
 - 2026-12-03 CEO BROWN GREGORY Q SELL $942,096
@@ -19,6 +16,7 @@ _None today — no cluster met the threshold. That is a feature, not a bug._
 - 2026-12-03 CEO BROWN GREGORY Q SELL $5,508,761
 - 2026-12-03 CEO BROWN GREGORY Q SELL $5,508,761
 
+## WATCHLIST
 ### TEAM  (net +59.3 | buy 60.0 / sell 0.7 | 1 buyers, 1 sellers)
 - 2026-12-03 OTHER Farquhar Scott SELL $832,170 (10b5-1 planned sale — discounted)
 - 2026-12-03 OTHER Farquhar Scott SELL $832,170 (10b5-1 planned sale — discounted)

@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "signals": [
     {
       "ticker": "MSI",
-      "call": "WATCH",
+      "call": "SELL",
       "herd_pick": false,
       "short_candidate": false,
       "buy_score": 0.0,
@@ -27,7 +27,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -40,10 +39,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          526.15,
           524.53,
           521.92,
           520.21,
@@ -56,13 +55,14 @@
           560.12,
           565.67,
           566.97,
-          554.73
+          554.73,
+          553.33
         ]
       },
-      "price_now": 554.73,
+      "price_now": 553.33,
       "price_at_signal": 565.67,
-      "pct_since_signal": -1.93,
-      "pct_14d": 5.43,
+      "pct_since_signal": -2.18,
+      "pct_14d": 5.49,
       "deep": {
         "recent_filings": [],
         "about": "Motorola Solutions, Inc., is an American technology company that provides safety and security products and services. Headquartered in Chicago, Illinois, the company provides critical communications, video security, and command center technologies, used by public safety agencies and enterprises. It was formed in 2011 by the division of Motorola, Inc., and is its legal successor; the former company's mobile phone divis"
@@ -86,40 +86,42 @@
       ],
       "news": [
         {
-          "title": "How Is Motorola Solutions\u2019 Stock Performance Compared to Other Telecommunication Stocks - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGM3c3pXQ1JVeDZGTnBYVnNydHo2b2FfVGNTRkktdjRQVG55bmVMcmN0Xy0ydW5IUTA1YUVwUkphTGtJZjJxUVpLN0dCRGx6YWE3N2N4RmlwTk9kb0d6MUZMeENxbnMwaHY2Q3RTX1RNWFhjamhlSHo5TXFXM2FoZDdVVVBUeUFHcUhUVVBuM09sSW9TWTlDQzhFV0VyVk52QTZsRXl2VjJFNHc2LU9v?oc=5",
+          "title": "Motorola Solutions Inc. stock outperforms competitors despite losses on the day - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjRyTXAteW1DdUM4LUJzUkZkbkxpMVVLUkN2S1l3RUppc0doUVI4d1hGSG9SMlRUOXpsNlRiZ1U5QU4wNUJTRnpaTHhnTFZweUI3SzQ3SzFGd1UyVVhKN2t1d1RVeU05NHp0WnlQQVRndWNPc3RteVoyb2NVVHdNS0FQOGUxeDdteGU0Y3dMNW80d0dTY3FNMW5OSUFoVDhaaExRbG9WRDhOQ3NuOTI4cEVMRnQwWmJNMmhNcURQT3BPdHBWQUxfSzI5eGxTSUZCcktWVA?oc=5",
           "date": "Mon, 07 Dec 2026",
-          "source": "Yahoo Finance"
+          "source": "MarketWatch"
         },
         {
-          "title": "Motorola Solutions (NYSE:MSI): A Quality Stock to Research - ChartMill",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGZkLWVOUWZrNEx5a0VlXzJWN2VmRUtNcENFQnZjUE1oSFhnZ2s1d19PTHJ5WmVfVXViekhZXzhSM1VFQ1JoZFpWU1hkRnVoclBLdzgtZ0oxaGpUYXYwLTFVeXpiR3kzemtTMG1aNnlha003cjJ1Y0w3QUlqaUh1T1RGRkttVnVWRjhnZFIwX09pN25YVGkzZTVQSHdNU3MwOWtsbENrc3Y?oc=5",
-          "date": "Wed, 02 Dec 2026",
-          "source": "ChartMill"
+          "title": "Motorola Solutions Stock Is Up Nearly 48% This Year and Its Dividend Just Got an 11% Raise - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkg3WkJZQlhrV0xzYXBhckMxcEpZVERpN3l4bFpHV3h6VE9yOUUxZjMxaU96Qy1FZUNOZnNKTnBWdG43b3hUQ2o5WHJGcTFQNXRMc3JFd1BmTXNmSzVpbTZicHRqaTFhTjdPZ3lLWDJ6OU14bFNKLVhUUG9WSlc3MkhBdXNfMU9zQmlkRUlidlBDUzFPSFptQlBlNHJ1V2tlOFVsOHRuU2NITmRjclFDRi1oMVczc090NnBienlVcHdSX3Q0X3NHelgzWnk?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "24/7 Wall St."
         },
         {
-          "title": "Motorola Solutions executive sells $561,296 in stock - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0NaNG9xbGRseV9ueWhYVzZib3BPQy12WDhvXzIxS2xZaXQweWdpYm4yWnpYUDF0cWNrcV91aWppTDAyaXkxdFpHdUhTMWVILTMyTTJxWjVRVXZ6aXdENTRkUTJCMWdMclFLQ1hlOXhiWVJlazhUcTZreDd0OXlXMzJvYkZ2akE2SmpZVTJoOUk5N2dkUHVDdlE1VFcwckJYaEFsaExPOHdLdVJmMDR4VklCMGl5dw?oc=5",
-          "date": "Sat, 05 Dec 2026",
-          "source": "Investing.com"
+          "title": "Motorola Solutions downgraded to Neutral by Northcoast Research (MSI:NYSE) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSy0zME1fVlMwcWt6S0JuZnptNWVtUUtaVUdDU0hvSHVxSlByeHplaXZVVFhwVTFYN1M3TTFhTWRNcHQ2Ul9pbk1sV2JjV0h4bVdNbG1kbDRVcVBWVUU0cEJKOE1fZzA5MjA5bExkY0JLU3c0eDZlUi1ibVVvdE8tTS0xbzJaSFpEaU1TbmRLSXUzcXpUa01XdWxoOGR1a3pvNU5B?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "Seeking Alpha"
         },
         {
-          "title": "Motorola Solutions Insiders Sold Shares Worth Over $19M - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeU9YQjhXYURvZ3dBU3R1S2FQb3ZnQlNQZHdwNXhzWHRPUzdlQ2xWdG1HY1JDZUJJSklFX1ZCaXJxNGtVT09kREk4Q2VzUWZlOUdNVXh6YU4tNXBWaHJ6cU9rR28yRHZ0NmpOSldaRE85VjlwNnVHT25OdDVWM20yMnRZNDczek4zNWk1X1N4VzhwN1d5ZFFUeTF1YUZLUlN4cDEwUXBROGN0ZTF6cEhSTXkweHNtd1k?oc=5",
-          "date": "Thu, 03 Dec 2026",
-          "source": "TradingView"
-        },
-        {
-          "title": "Motorola Solutions Inc Stock Price Live, Charts & News - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXpCSmtQaWtFbFlWdHFobGNLWDY2QnFhbzZ6YlZROEVGZ0tIcm5yUkszLTBiZE9BU2xhY3N0ZVotaTBDcThMQlRoQkZCdWFCUXNKcWExVlBNVzZlY3ZFLUkwSUNLTjU1YVd6VjBuLTNJeERFY0h3MkJLZDdrdlMwQmI3QkVXM1FJ?oc=5",
+          "title": "Motorola Solutions Stock Price Forecast. Should You Buy MSI? - StockInvest.us",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySjdtc2RZSWc2UVlqVEdNU2pheDhmQzlIck5oVzJtUUZzSk9vcnpUS085UnBYQy1COC01dF9EY0tUV25ERUQ0?oc=5",
           "date": "Fri, 04 Dec 2026",
-          "source": "The Economic Times"
+          "source": "StockInvest.us"
+        },
+        {
+          "title": "Motorola Solutions, Inc. (MSI) Stock Forecasts - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT29XbnNRRUJoTmpZME8wcThBVFhhNkNnT1o1ZDJvbG1NQU1Ba1l6NDM2V2laVWFFOXlQb1MyVXhCMzBZZk1JMjV6bjRoUE43dEg5a3pnMm9xclYxTW5ERFBINENoNUkwSmdFaHZ1dHl5RlJtaWVjdFNuLUQ1UXpjRGpPRnlhdV9pRjRDQ2ZR?oc=5",
+          "date": "Sat, 05 Dec 2026",
+          "source": "Yahoo Finance"
         }
       ],
-      "news_flags": [],
+      "news_flags": [
+        "analyst downgrade"
+      ],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 5 days ago",
+        "label": "Recent \u2014 latest filing 6 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -172,7 +174,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -185,10 +186,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          140.98,
           135.05,
           133.01,
           134.65,
@@ -201,13 +202,14 @@
           144.77,
           142.33,
           136.45,
-          133.37
+          133.37,
+          139.53
         ]
       },
-      "price_now": 133.37,
+      "price_now": 139.53,
       "price_at_signal": 142.33,
-      "pct_since_signal": -6.3,
-      "pct_14d": -5.4,
+      "pct_since_signal": -1.97,
+      "pct_14d": 3.32,
       "deep": {
         "recent_filings": [
           {
@@ -223,15 +225,21 @@
         {
           "name": "Cannon-Brookes Michael",
           "kind": "CEO",
-          "note": "872 Form 4 filings on record since 2016; 89 buys of TEAM in this tracker's ledger"
+          "note": "873 Form 4 filings on record since 2016; 89 buys of TEAM in this tracker's ledger"
         },
         {
           "name": "Farquhar Scott",
           "kind": "OTHER",
-          "note": "858 Form 4 filings on record since 2016; 5 sales of TEAM in this tracker's ledger"
+          "note": "859 Form 4 filings on record since 2016; 5 sales of TEAM in this tracker's ledger"
         }
       ],
       "news": [
+        {
+          "title": "Atlassian (TEAM) director Farquhar reports 10,574 shares sold, with reported prices of $133.56 to $141.04. - Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUtaMlpZQi1qcXNXZDFTMXA5OHlaM2pXb0FPZ3lZdFlwZ0NvZ1EzRU1QMUZ0NDJPOTNHV2xQYTR4QTdaSUk4VDRfV2JCTzR0SmZISE9TaHhJSFo1NU5KWEkzdTR2OU1SRlRjRnFHQWo4R19UVGlQOEw2dzFDdFV3YjdFbzRyQ3BFOU5QWGlCTnRKOGo3TG5adTQzVklnMmJZVV81UFU3azFTVk1x?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "Stock Titan"
+        },
         {
           "title": "Atlassian Stock Surges 30% After Earnings. So Much for the Software Slump. - Barron's",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03WUo2ZkZlb1k2anR6eDEyZEE4Nzc1N2J4Ry1xT1ByZEZmalVQcHRIZlh5NWEyZ0ZkS0VWcm0xWDM4a0hXWE9QcU5IYjBQYzBvSzRYTHJKSGppcXhTQUFPMjJBQjF1dU5GOHp3Tl9wWUJUYlNmZEgxU2F0cjQ?oc=5",
@@ -243,12 +251,6 @@
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIdlhDNHJ5ajB2ZTNXSmg5dFRzVEQ1ei1aSlpCY0U1YXotdjJ1TWZ1RjdGWGd1a0psNE1DcGc0SDhrN1p1N1E?oc=5",
           "date": "Wed, 27 May 2026",
           "source": "Finviz"
-        },
-        {
-          "title": "A stock award of 1,985 units went to Atlassian (TEAM) director Christian Smith on Dec. 1. - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3YtbFlNVVFjM2F2cEhXaGJoTURySERMYkN1Z0VXU3pkTGR0TDZ2cjF1b2dvVTNRbmxhNG9qMmhvdXNRaXdIeGg0Y2Q3TmtycDg2bmp1VmVvcHpBTU1aSjNJTnZYcDJmODZlZkdreGdsZk80LUJDQVZKRXQ3WF9VaWhGU2xjU0VVT1Z1SFhCVjVyd0lOeDRJbWgxVkc3Zm9Cb3dmS2tOY0Y4azVu?oc=5",
-          "date": "Thu, 03 Dec 2026",
-          "source": "Stock Titan"
         },
         {
           "title": "Atlassian Earnings: Huge Quarter with Cloud Acceleration and AI Starting to Drive a Positive Impact - Morningstar",
@@ -266,7 +268,7 @@
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 5 days ago",
+        "label": "Recent \u2014 latest filing 6 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -319,7 +321,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -332,10 +333,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          12.56,
           11.62,
           11.66,
           11.27,
@@ -348,13 +349,14 @@
           11.77,
           12.06,
           12.44,
-          12.41
+          12.41,
+          12.06
         ]
       },
-      "price_now": 12.41,
+      "price_now": 12.06,
       "price_at_signal": 11.77,
-      "pct_since_signal": 5.44,
-      "pct_14d": -1.19,
+      "pct_since_signal": 2.46,
+      "pct_14d": 3.79,
       "deep": {
         "recent_filings": [
           {
@@ -452,7 +454,7 @@
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 6 days ago",
+        "label": "Recent \u2014 latest filing 7 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -505,7 +507,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -518,10 +519,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          25.8,
           26.23,
           25.7,
           25.47,
@@ -534,15 +535,22 @@
           32.75,
           33.4,
           32.41,
-          33.31
+          33.31,
+          33.25
         ]
       },
-      "price_now": 33.31,
+      "price_now": 33.25,
       "price_at_signal": 32.75,
-      "pct_since_signal": 1.71,
-      "pct_14d": 29.11,
+      "pct_since_signal": 1.53,
+      "pct_14d": 26.76,
       "deep": {
         "recent_filings": [
+          {
+            "form": "8-K",
+            "date": "2026-12-08",
+            "summary": "Company entered a material agreement; completed acquisition or disposal of assets; took on new debt or obligations.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204.htm"
+          },
           {
             "form": "8-K",
             "date": "2026-12-01",
@@ -566,12 +574,6 @@
             "date": "2026-11-04",
             "summary": "Company announced results of operations (earnings); exhibits/financial statements attached.",
             "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026070231/xrn-20261104.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-10-05",
-            "summary": "Company completed acquisition or disposal of assets; took on new debt or obligations; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/xrn-20261001.htm"
           }
         ],
         "about": ""
@@ -595,15 +597,15 @@
       ],
       "news": [
         {
-          "title": "Chiron Real Estate Inc. (XRN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBieFQyZFlISzQ1UWNwTlctUWhRbDhCeTNwUkp2dFdnVTNSM0l0aGpycXRaTGhiWEl6aG9hRVNoa09XMEZUcFdZS0Q4cHNKbVkw?oc=5",
-          "date": "Mon, 07 Dec 2026",
-          "source": "Yahoo! Finance Canada"
+          "title": "Chiron Real Estate Inc. XRN Stock Forecast & Price Target - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDl4R2xEclV5Z1JyTU9tZ0dhWEktZzRKTk04Mkg1X0VPMEVSYk5WaExSQjkyOEVBX0JHbHB5Y2F2RTVRQVFhUHFRZjUwaFVILV9zM2Y5NDJqUnJmdkJjMUFrSnNLcVNlOTVLaWhBQWYwbmhfSndkVnRKVlRUZVQ4SmhTaEpSbzQ?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Chiron Real Estate director acquires $1.3 million in stock - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWllER05aZDdwOUJfRzVQZjgyVnFBcUJrRUNaV3Vldkw2dGx1SFdIQzQyV1dpSUNtalhZaTVlSzMyRXJ3M19aUDFXN2lBSWhwaWwxV1Y0ZVRmaFJKX2VxYTVqYi1nM1lpR3haaUlBcE1RSEtGVEYtQjFzajZNVm82RWtmdWJGSEtrVlVYVFJOalBpb2dJQ0VQVGswMVNIWVdXeWUzN1BOX0JHRkJXUF9ZWUw3a0U4ek5PQWZVQ0xn?oc=5",
-          "date": "Sat, 05 Dec 2026",
+          "title": "BMO Capital upgrades Chiron Real Estate stock to Outperform on SHOP strategy clarity - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRno4MHYwQ2VsR19wZlZRY0lBeFowWG5qSG5wU3FyVmZlcTVFUUtLdVc1YTRpckptNkRsUGxhYzNxOGpGdlZMVWJ6XzBVaURiTGlVSVhfWkVSc29KN2xwWkpRa3NSc0FYdFlSdURXenk2S0NKSHViWVMwaGxtMjZoQU5vMnF4TjhTMENJTGpOdXhVd0J6MThRT09CVncyZDNwZWcwVDNRN3ZlVTEtRWM4Z2VUUVU5eUZkWTZhS2hZS0JKemwxZlNQMDY5b2pUUndnUVlXV3A5VktTYl9k?oc=5",
+          "date": "Mon, 07 Dec 2026",
           "source": "Investing.com"
         },
         {
@@ -613,16 +615,16 @@
           "source": "Seeking Alpha"
         },
         {
-          "title": "Chiron Real Estate upgraded by BMO Capital Markets with a new price target - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMUFpRHdvLUEyaDlYLUg2ZHFmbVRiZVhXckVCUmhlX2ZCbDJNVFJ4SDFTbFNCQ1pSdnprSlZXcHN1bHR4amJqbmZDYXNXOE5US0Z2VGRWa2hGWHJCSFBHQWNlVU1OMkdCckN5VE16WlY3YTBvUG5oVjBBXzZzZXprSktFdFRBNzNsdGtsYlBDQm9qX0VVV25hdGJudUthY3FsMlE?oc=5",
-          "date": "Mon, 07 Dec 2026",
-          "source": "Quantisnow"
-        },
-        {
           "title": "Chiron Real Estate Agrees to Acquire Nashville Senior Living Portfolio - The Globe and Mail",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3JvWmhCaWxTVzVYcktoM1BEdE9vM212QWhxS2lubVdHeXI4aVBiRmU5ZEc4RURKc0p6bDZIX05SaUxsMVRieGtZWk5FbEJadnRtaWZ4LVdQSE9TMUhfVlQ0MGcwWWx4ZU1wY1NPYkR1TEtkMEgtUFh0UGVYdldXRzlEa3RFNUgtMFdxWHlpRGcwM1ZFckt6M1BHai1Dd19DeFVSTjRxTjI3aEU0WHBpZWpkWmhXSENNb0w4eWFibXRkX2JmLWFCWmp6Q3lzck5tYnZfZGtDSVlrTEVpZHZMOVJSXy1pdw?oc=5",
           "date": "Wed, 02 Dec 2026",
           "source": "The Globe and Mail"
+        },
+        {
+          "title": "Chiron Real Estate (XRN) Stock Chart - Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TcDFNLWl1Tnkyclk1SktWb2l6aXNYSC1KRjY1X2JhR3BScV83UUgxT0FVNXJzNHowV0hQU184ZWxYLXVoWFVLd3dIaXdwWms?oc=5",
+          "date": "Mon, 07 Dec 2026",
+          "source": "Stock Titan"
         }
       ],
       "news_flags": [
@@ -630,7 +632,7 @@
       ],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 4 days ago",
+        "label": "Recent \u2014 latest filing 5 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -683,7 +685,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -696,10 +697,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          1.9,
           1.89,
           1.85,
           1.75,
@@ -712,13 +713,14 @@
           3.35,
           3.48,
           3.32,
-          3.2
+          3.2,
+          2.76
         ]
       },
-      "price_now": 3.2,
+      "price_now": 2.76,
       "price_at_signal": 2.93,
-      "pct_since_signal": 9.22,
-      "pct_14d": 68.42,
+      "pct_since_signal": -5.8,
+      "pct_14d": 46.03,
       "deep": {
         "recent_filings": [
           {
@@ -774,16 +776,16 @@
           "source": "MarketWatch"
         },
         {
-          "title": "Workhorse Group (WKHS) Stock Chart - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBueE9TREdqeXEtVmRmRERHU0JqVjVnalZkcFZfM0JHS2JfZy10U28zZVJ1Nlk5RjYxMy1CRTI2ejZLaEJ1ZHVaUFhNX2p5Qy1T?oc=5",
-          "date": "Mon, 07 Dec 2026",
-          "source": "Stock Titan"
-        },
-        {
           "title": "Workhorse Group Inc. Q2 2026 Earnings Call Summary - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFVQVk1VS1ZOOGhHMHJzTmRSUk81V1pCcW9weDc3NE1vQkpFZGhjLTRmZ2llMjh2ZWk1OEZrY0pQSG1iM3gtRUZLS3puYnRrUjFtOEFYMnZERmxJeW9lN2kxY1pVNHE1Vjh0djhabm40RElESjNKZ2ttcmVYanR6TVFLSnJSRy1sdGJaNU9XcER6Y1lnX0dZ?oc=5",
           "date": "Fri, 14 Aug 2026",
           "source": "Yahoo Finance"
+        },
+        {
+          "title": "Workhorse Group (WKHS) Stock Chart - Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBueE9TREdqeXEtVmRmRERHU0JqVjVnalZkcFZfM0JHS2JfZy10U28zZVJ1Nlk5RjYxMy1CRTI2ejZLaEJ1ZHVaUFhNX2p5Qy1T?oc=5",
+          "date": "Mon, 07 Dec 2026",
+          "source": "Stock Titan"
         },
         {
           "title": "Major Workhorse Group shareholder Gary Magness buys $364k in stock - Investing.com",
@@ -801,7 +803,7 @@
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 7 days ago",
+        "label": "Recent \u2014 latest filing 8 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -850,7 +852,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -863,10 +864,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          0.62,
           0.605,
           0.625,
           0.541,
@@ -879,15 +880,22 @@
           0.574,
           0.584,
           0.543,
-          0.516
+          0.516,
+          0.4829
         ]
       },
-      "price_now": 0.516,
+      "price_now": 0.4829,
       "price_at_signal": 0.545,
-      "pct_since_signal": -5.32,
-      "pct_14d": -16.77,
+      "pct_since_signal": -11.39,
+      "pct_14d": -20.18,
       "deep": {
         "recent_filings": [
+          {
+            "form": "8-K",
+            "date": "2026-12-08",
+            "summary": "Company Reg FD disclosure (investor materials); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/form8-k.htm"
+          },
           {
             "form": "8-K",
             "date": "2026-12-07",
@@ -911,12 +919,6 @@
             "date": "2026-10-29",
             "summary": "Company Reg FD disclosure (investor materials); exhibits/financial statements attached.",
             "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226049192/form8-k.htm"
-          },
-          {
-            "form": "DEF 14A",
-            "date": "2026-10-28",
-            "summary": "Proxy statement: executive pay, board slate, shareholder votes.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226048788/formdef14a.htm"
           }
         ],
         "about": ""
@@ -935,40 +937,40 @@
       ],
       "news": [
         {
+          "title": "Eightco Holdings (NASDAQ: ORBS) Announces Expanded Strategic Engagement with ARK Capital Investments - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0I0RU90NGJaWG13U3kyM1FfTUZYOU1mUGY1WjVOOU40Q2tlS3M4SWluS190cDcwYk1kbkNpalV1Uk5BR3MtSGhrT3dMYlpyQXZmQVdSX2N1bUpUV3JQTGMxT3dCUnRjV0hrZEJNcGFUa3ZQN0s2ZDk2WkN6enFrcDdLRjlKSHFXcUlIbGJTbXp6NHFHRkY2ZEF1elhuRmJQc0gwckZSLVRBRXJGYlNFaktR?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "Nasdaq"
+        },
+        {
+          "title": "Eightco Holdings Inc. (ORBS) Reports $303M Treasury and Expanded ARK Engagement - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRnE1NmdITDZjazBNbFZ3REROUFFtd2lLV3VMek40c1VrTWt1TEo3WWo4RzhtTThqQzZxTm5oZVpKQTFyM2toWS1QVnZSWUx6cE42d0hxU3hxdzFBbXNJeUtUR0JWdzlRdkNMWjRxWmY0WWFMRE5Md1gxOUE2b3dGY0hhWTF1OFBDY1VDRERqa0NXWjAxUVpJc0F2N19kaGVEWG15SGMwV2NNcFB6OEZXX1FuRnZnRTBNTHJKS1RXVEQzTVJxR212Njk4M0RYZEZSRTNj?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "TradingView"
+        },
+        {
           "title": "Eightco Holdings Inc. Enters Into Amended and Restated Master Services Agreement with ARK Capital Investments LLC - Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWdZNEdYRXJkMEd1aVp6V1BncWRXa1BleHJINUtpUGxVX2dhT3ZxSkdZR3d1SGtfRmdndWVTQ3d4MTIzeldnYnRwUE03UlZWeW5WNWR1OFllbkZ6cWtHQkZLTEpxNVpQRmNFcFZEVHNYZjNTR1V6SEpldXZtMm83TW1aZWJDZVZTOE9HTGtQRzNraGRZZmg4a0Z0OWZUWnZKMlg4QUxXMFpfUmtMWW1BNHBDblRnVnYyamc?oc=5",
           "date": "Tue, 08 Dec 2026",
           "source": "Nasdaq"
         },
         {
-          "title": "Eightco Holdings CEO buys $28,990 in common stock - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnBDYlc0NnlWOVAyeE1ySFl6RF8zS2RQSkNBM3hvQ1FBbFR0bDBVaTZFcldublNYeFVucXM3ZjRjUW9UWXVGS0g1QTRtNVo3WUFBMFZwT0NrMGs1Qlo1eHlWUnpjeG40TndkYTFMN3hkeGFyOUUtZnNjcXp3cnVVT19FaU53bFhfRS1MMElSMkpURGtXdGJ3Ung2clZYeU1KZ2NVTFBCdGJORnE4aEtwaDFB?oc=5",
-          "date": "Sun, 06 Dec 2026",
-          "source": "Investing.com"
+          "title": "Form 8K Eightco Holdings Inc For: 8 December By Investing.com - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWhfbWtSNXJhbnUyN1JPLUlKUmxyTDBOelJDNXRzdk5fZ2tFQy1sNTBFNldpMEpSb3dLSU13SDB2c09IVVNsZ1FJZVJSVEtDcGFHRVFXUVA4b1VfMVRuamxWSFdnUTVwUVFMdXRMZFpTdHlSblBJazJ6bzcyeEduYXNpQmxOd1NERWt6S1ZucUdvcDVNb1Z4R3hySW43a19PZE1vV3VEZw?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "Investing.com UK"
         },
         {
-          "title": "ORBS: Eightco Holdings Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGVWZF94bFhBOV9WWXE4MllHd3B6bENQLUlyUWRvQTBTRWpTdlJlRW1wdGhjQnBiQVF4SUpmc3JsUEtKblZmWkhKRTBHYXF1LXl3dW1walVfVkhVTjBPV1ZIN0F0V3Y5VEFDb1lSU3Z5eVVyREY0NzA5bFZwOTB2WVhHT1BBeWhLbVJ2TExHZ3RHd1NFZGVtRW4tOA?oc=5",
-          "date": "Mon, 07 Dec 2026",
+          "title": "ORBS: Eightco Holdings Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdEJDM2xvTlFZWTVjemVHcjAybjlrVFB4Q21Uem5JYzRkcVZ0RU9XTnA2bENnNzhMbmFCUmRIdzVDdHhrSml1VmhMeFYzTWtkMUtkRjBaVnQybjM5bU50clAtVTV1RGNVSDdianFRZExyV1cxeTg3VGlPa3ZsUkgteWdycDUteHFpM0RWc01vMi1nSzJCRTFPdkhISGU1TnQzb18zaWdacGhZUzg?oc=5",
+          "date": "Tue, 08 Dec 2026",
           "source": "Quantisnow"
-        },
-        {
-          "title": "Eightco Holdings' US$49m Market Cap Fall Books Insider Losses - Webull",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZRkNRbjhCejVzWFpoVVIyNkJHblMteEstSWI3Qjhvc2RoZnBlYzdnUEo5R0d2VEFQTmdIR1l5WjlSaUxTcE9sdmt5VGJtWE5KNHp2UWZpSVY?oc=5",
-          "date": "Sun, 22 Nov 2026",
-          "source": "Webull"
-        },
-        {
-          "title": "At a weighted average of $0.5798 each, the CEO of Eightco Holdings (ORBS) bought 50,000 shares. - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1NSSzJzemcyTFhUbWQwYzQySVlsVG9tNm9tcHdxSGY0b05lbGlzREVWUWNCTHhiM2N3VkIwcExxQU8xYzhQZEVQOTdNTnIyQUR1MDRlZTN2STZ5MzV2R2k4QmJrajY5Y0pZdi1tTHdFNDlvb0ZURGE4RVpPU0l5ZTAzRUtnVGtNaDg3bTdoclhVbTdpOFpqN3hmSVFkZjE2VTNWUndKT2FELWUwc3dzaHRPeno?oc=5",
-          "date": "Wed, 02 Dec 2026",
-          "source": "Stock Titan"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 6 days ago",
+        "label": "Recent \u2014 latest filing 7 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -1017,7 +1019,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -1030,10 +1031,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          12.1,
           12.02,
           11.86,
           12.08,
@@ -1046,13 +1047,14 @@
           12.86,
           12.64,
           13.18,
-          12.95
+          12.95,
+          13.03
         ]
       },
-      "price_now": 12.95,
+      "price_now": 13.03,
       "price_at_signal": 12.38,
-      "pct_since_signal": 4.6,
-      "pct_14d": 7.02,
+      "pct_since_signal": 5.25,
+      "pct_14d": 8.4,
       "deep": {
         "recent_filings": [
           {
@@ -1102,16 +1104,16 @@
       ],
       "news": [
         {
+          "title": "J&F S.A. Discloses Investment in JBS N.V. with 51.6% Stake - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVdHQkZaNlFua05uYm9KT0FTSEMwOXhUN3JxMFBZYUlHYlA0VWp6a0hNOXd4NUl0LWJQd01uWVVDeHB5NTlwZ09xTjgxWXRoY3hmWkVUZWxhejhvb2hQcVFpRDZLQmJlQ1M5cF9uZ0swM3FzNS1XejlLVG9MRnE1ZnhYMmJ3RnFRUGdyRXdhU0xZdjNyWjlKTGw2TDdzTlZ6RURRTGo0N29Md0lGT3IxcnluNkluWXRQ?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "TradingView"
+        },
+        {
           "title": "JBS NV (Z98.SG) interactive stock chart - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RMzhEOTI0ODZxeEhNVWZEVFd0b3dyUW16bkl4ZTVCbGV0TnZxUzFvaktJR0JDYW5pRkMtc09JbS1EMGpENUtPbk05QmVSeW9GWlgtV3RSVGU1d3Fs?oc=5",
           "date": "Fri, 04 Dec 2026",
           "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "JBS Stock Price and Chart \u2014 NYSE:JBS - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhMWNnMHdydVRHSGp4OFAxcmFCMGRIdG84TjQ1dkg5MDZUQU5ZOF9mUXFOSEtfUmFEd0dlUk5uNmMxWldBQVluWGY1ejdZUGxWMEc5aXQwWEg?oc=5",
-          "date": "Fri, 29 May 2026",
-          "source": "TradingView"
         },
         {
           "title": "JBS - JBS NV Stock Price and Quote - Finviz",
@@ -1120,10 +1122,10 @@
           "source": "Finviz"
         },
         {
-          "title": "Jbs N.v. Insider Bought Shares Worth $4,746,105, According to a Recent SEC Filing - www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRVoxT1JxUTU5ZEtlLTN3LTlqTHJKVjBpc1FKR3NWdmROX2RELWp6NFlISHlnTzFkYlU2OVpwRWp4R19fZGdWd1lzYkpDODhmWXQza19LbDV2bld0U3dJM2t2WDhUdlcxRE1aTTFZYW10QXpiaDdyQi0zeTh6SEJBbi1rQmtQSnlydy1fX25MbXRRbkhycUhkUlpZZ2ZVdUxxbmh4TlN0V1dBbDNzZUpyVnZ2WTJIcDNhcDlHZ2V3Q3Zlc0RMRnVEUVVOUQ?oc=5",
-          "date": "Fri, 04 Dec 2026",
-          "source": "www.marketscreener.com"
+          "title": "JBS NV-A (NYSE:JBS) Falls After Q3 Profit Miss and Rising Leverage - ChartMill",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc01GRGk4MkZ3TVhJbkw4bzRac0MxZlBCX2E4V3BhMUN6TmlDWGZ1Mi03Um1KTWtfcDV3X0NyeVFzNkxYYTNtalpYRUtDaTEtbEo2VmR6TUJrbmdDNnNLZXVKYXQwS2ZDUEJHQjlWUmJBTF84WjR0eVNYQWZ1VGNTQ1ZYR0V5T2xMM2FEaWlQeHJTQzVFczdNcHVSaFZIT0dEaVdMaUNsZTdQaFVZYXpHdHJoWms?oc=5",
+          "date": "Tue, 10 Nov 2026",
+          "source": "ChartMill"
         },
         {
           "title": "Batista brothers convert 241 million JBS shares into 10-vote stock - MLQ.ai",
@@ -1135,7 +1137,7 @@
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 7 days ago",
+        "label": "Recent \u2014 latest filing 8 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -1184,7 +1186,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -1197,10 +1198,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "closes": [
-          4.26,
           4.08,
           3.84,
           3.5,
@@ -1213,13 +1214,14 @@
           5.93,
           5.01,
           4.73,
-          4.92
+          4.92,
+          4.94
         ]
       },
-      "price_now": 4.92,
+      "price_now": 4.94,
       "price_at_signal": 5.93,
-      "pct_since_signal": -17.03,
-      "pct_14d": 15.49,
+      "pct_since_signal": -16.69,
+      "pct_14d": 21.08,
       "deep": {
         "recent_filings": [
           {
@@ -1275,18 +1277,6 @@
           "source": "TradingView"
         },
         {
-          "title": "Justin Mateen buys $2.1M in American Bitcoin shares - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRGVsRWQ4U1p0ZEdjTzJzaFBCOFdoUGFqNHhnSzB3QkVNX3RVVVlnTVNMVmdEVXU1SXZ6ZEFOSlQ5Wm85THNrQTUzMTEyZFZWMTBCNTl4QmxhdXhyaEpGT2lJdXByUkNQLXVfZ1lkdVd0dEVPeXpHS051TjNfdWpncXJqREQ0LVV6RDZJWHlBQUlCZjNyVDNXanZiZndzNDJ5NzMtaHcwbnJad0ZjQWh1cE5jaks?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Investing.com"
-        },
-        {
-          "title": "In two buys, American Bitcoin (ABTC) director Mateen paid averages of $5.06 and $4.74 per share. - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYW5KeFh3QTRwUHRYX1V3N1RMcGxWenhMZVl6dlZmNmpHU2hGY0hfXzBzTEVYN3ZhVnNvdTFScll5X1B1dnZ0WWRaZEREeU8tVUpObXRoOGg0YUNBZnc5cVdPcXRVaFdCS0laRkJRb3h3MUpGbUk3MmdvM0FkZXFnVDRyczRjZXc2OVFhVjV3UGRhaGZVMXd4TjZJa1ljWXJiX2dzS2h0WW5LV21ZalRJMmlVVzdKdw?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Stock Titan"
-        },
-        {
           "title": "American Bitcoin Corp. R (0IF0.HM) stock price, news, quote and history - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fZVp1RkZQUHU2N0k3eXZoZ3VpVVdFZ2VGTWRtXzlqTk1CS1Rkd0lxbXlMZWNQUUx3LXZQSFVyQWZ3M1NncU1JcnhtaTIxZmF6cVplUkZoR3R4SXVjSEZVWUF5dlIxQQ?oc=5",
           "date": "Wed, 02 Dec 2026",
@@ -1297,12 +1287,24 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5",
           "date": "Tue, 01 Dec 2026",
           "source": "Reuters"
+        },
+        {
+          "title": "Justin Mateen buys $2.1M in American Bitcoin shares - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRGVsRWQ4U1p0ZEdjTzJzaFBCOFdoUGFqNHhnSzB3QkVNX3RVVVlnTVNMVmdEVXU1SXZ6ZEFOSlQ5Wm85THNrQTUzMTEyZFZWMTBCNTl4QmxhdXhyaEpGT2lJdXByUkNQLXVfZ1lkdVd0dEVPeXpHS051TjNfdWpncXJqREQ0LVV6RDZJWHlBQUlCZjNyVDNXanZiZndzNDJ5NzMtaHcwbnJad0ZjQWh1cE5jaks?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Analysts Are Bullish on These Financial Stocks: KKR & Co (KKR), American Bitcoin Corp (ABTC) - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTy1neDFWMmJOQ3g2cmFlYzQxQjR6T1IwZVVBdnlsVnVnQ3NyUEJwU1FKb0NyMVRDQ0dGeEc5NHdPbGlxb0x4NkhZWExpUEs4SHdYMHI5Qm1zWkVEcDVWNDBINjNDME9pd0Q3VlFyR2hkNjZrZ1JqSnNxWHNscHJ2SHozSjNSQWpwalZLSllUb0RYN2FjQ2xTNWc4UnBnTzFYRWk5NTlBa2hkVm94OXZBZ3d4TnNxOENqdU84WE01MVBvY2o5LV81QmU3REVkamRtQlRYZHMxNW1ZRlZ6bi1seUg1RXlNbEtVVFBwOXE3Unp0SnBXMmlrRVBCbVJDNFk2?oc=5",
+          "date": "Thu, 03 Dec 2026",
+          "source": "The Globe and Mail"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 6 days ago",
+        "label": "Recent \u2014 latest filing 7 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
