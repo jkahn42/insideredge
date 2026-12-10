@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "signals": [
     {
       "ticker": "MSI",
-      "call": "SELL",
+      "call": "WATCH",
       "herd_pick": false,
       "short_candidate": false,
       "buy_score": 0.0,
       "sell_score": 60.0,
       "net_score": -60.0,
       "distinct_buyers": 0,
-      "distinct_sellers": 3,
+      "distinct_sellers": 1,
       "evidence": [
         "2026-12-03 CEO BROWN GREGORY Q SELL $942,096",
         "2026-12-03 CEO BROWN GREGORY Q SELL $942,096",
@@ -27,7 +27,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-18",
           "2026-11-19",
           "2026-11-20",
           "2026-11-23",
@@ -40,10 +39,10 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "closes": [
-          524.53,
           521.92,
           520.21,
           529.87,
@@ -56,13 +55,14 @@
           565.67,
           566.97,
           554.73,
-          553.33
+          553.33,
+          550.51
         ]
       },
-      "price_now": 553.33,
+      "price_now": 550.51,
       "price_at_signal": 565.67,
-      "pct_since_signal": -2.18,
-      "pct_14d": 5.49,
+      "pct_since_signal": -2.68,
+      "pct_14d": 5.48,
       "deep": {
         "recent_filings": [],
         "about": "Motorola Solutions, Inc., is an American technology company that provides safety and security products and services. Headquartered in Chicago, Illinois, the company provides critical communications, video security, and command center technologies, used by public safety agencies and enterprises. It was formed in 2011 by the division of Motorola, Inc., and is its legal successor; the former company's mobile phone divis"
@@ -72,36 +72,20 @@
           "name": "BROWN GREGORY Q",
           "kind": "CEO",
           "note": "218 Form 4 filings on record since 2003; 95 sales of MSI in this tracker's ledger"
-        },
-        {
-          "name": "YAZDI CYNTHIA",
-          "kind": "CEO",
-          "note": "57 Form 4 filings on record since 2018; 6 sales of MSI in this tracker's ledger"
-        },
-        {
-          "name": "WINKLER JASON J",
-          "kind": "CFO",
-          "note": "47 Form 4 filings on record since 2020; 4 sales of MSI in this tracker's ledger"
         }
       ],
       "news": [
+        {
+          "title": "Motorola Solutions, Inc. (MSI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yNDhXRzVST0hiQVJVeUZGdzBZWHEyTWZYcnFXSE5DczRNSTVQQ2F0SkNfUEdlWW5oeFBoT1ppck1ROXR6X0hVRzFhUThJNFVT?oc=5",
+          "date": "Mon, 07 Dec 2026",
+          "source": "Yahoo! Finance Canada"
+        },
         {
           "title": "Motorola Solutions Inc. stock outperforms competitors despite losses on the day - MarketWatch",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjRyTXAteW1DdUM4LUJzUkZkbkxpMVVLUkN2S1l3RUppc0doUVI4d1hGSG9SMlRUOXpsNlRiZ1U5QU4wNUJTRnpaTHhnTFZweUI3SzQ3SzFGd1UyVVhKN2t1d1RVeU05NHp0WnlQQVRndWNPc3RteVoyb2NVVHdNS0FQOGUxeDdteGU0Y3dMNW80d0dTY3FNMW5OSUFoVDhaaExRbG9WRDhOQ3NuOTI4cEVMRnQwWmJNMmhNcURQT3BPdHBWQUxfSzI5eGxTSUZCcktWVA?oc=5",
           "date": "Mon, 07 Dec 2026",
           "source": "MarketWatch"
-        },
-        {
-          "title": "Motorola Solutions Stock Is Up Nearly 48% This Year and Its Dividend Just Got an 11% Raise - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkg3WkJZQlhrV0xzYXBhckMxcEpZVERpN3l4bFpHV3h6VE9yOUUxZjMxaU96Qy1FZUNOZnNKTnBWdG43b3hUQ2o5WHJGcTFQNXRMc3JFd1BmTXNmSzVpbTZicHRqaTFhTjdPZ3lLWDJ6OU14bFNKLVhUUG9WSlc3MkhBdXNfMU9zQmlkRUlidlBDUzFPSFptQlBlNHJ1V2tlOFVsOHRuU2NITmRjclFDRi1oMVczc090NnBienlVcHdSX3Q0X3NHelgzWnk?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "24/7 Wall St."
-        },
-        {
-          "title": "Motorola Solutions downgraded to Neutral by Northcoast Research (MSI:NYSE) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSy0zME1fVlMwcWt6S0JuZnptNWVtUUtaVUdDU0hvSHVxSlByeHplaXZVVFhwVTFYN1M3TTFhTWRNcHQ2Ul9pbk1sV2JjV0h4bVdNbG1kbDRVcVBWVUU0cEJKOE1fZzA5MjA5bExkY0JLU3c0eDZlUi1ibVVvdE8tTS0xbzJaSFpEaU1TbmRLSXUzcXpUa01XdWxoOGR1a3pvNU5B?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Seeking Alpha"
         },
         {
           "title": "Motorola Solutions Stock Price Forecast. Should You Buy MSI? - StockInvest.us",
@@ -110,18 +94,22 @@
           "source": "StockInvest.us"
         },
         {
-          "title": "Motorola Solutions, Inc. (MSI) Stock Forecasts - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT29XbnNRRUJoTmpZME8wcThBVFhhNkNnT1o1ZDJvbG1NQU1Ba1l6NDM2V2laVWFFOXlQb1MyVXhCMzBZZk1JMjV6bjRoUE43dEg5a3pnMm9xclYxTW5ERFBINENoNUkwSmdFaHZ1dHl5RlJtaWVjdFNuLUQ1UXpjRGpPRnlhdV9pRjRDQ2ZR?oc=5",
-          "date": "Sat, 05 Dec 2026",
-          "source": "Yahoo Finance"
+          "title": "How Is Motorola Solutions\u2019 Stock Performance Compared to Other Telecommunication Stocks - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFFsaEpxcUlPZ1dMa2ZHSWFpSHgzelZqdllOWWVlVVNMSnAxNjl2NmZQTmZDTTBwc3Y1dTdoRHVUX2h5M1F4VDZqS3BwVUZGUTNuMXNiYXRlLUM4amhic1J1eVY2OU5MNU1CZllZR0VKZlZYN0JkZGY5bmpXMnplbVJRQWxaeXZ1cWFBQ1BnT2F0ekRJZ0o1ZUFIMGF0NEtfZlRObDY2d0pGdlA3VlppQzR6aGQ2Mkc2RkotT3hieFZJNVpJWXU1eGN3?oc=5",
+          "date": "Mon, 07 Dec 2026",
+          "source": "Barchart.com"
+        },
+        {
+          "title": "Motorola Solutions New (MSI) Stock Chart - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10M3BsYndRb2tKV3p3NEhnaVFWN3pHenRLQ3NIMmcxamdJcUdkVVRCTHNSU0txX3B1UUJDbWRIRkNlTlpxeTNTYzhkQzcxSmM?oc=5",
+          "date": "Wed, 09 Dec 2026",
+          "source": "StockTitan"
         }
       ],
-      "news_flags": [
-        "analyst downgrade"
-      ],
+      "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 6 days ago",
+        "label": "Recent \u2014 latest filing 7 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -154,8 +142,8 @@
       "herd_pick": false,
       "short_candidate": false,
       "buy_score": 60.0,
-      "sell_score": 0.7,
-      "net_score": 59.3,
+      "sell_score": 1.7,
+      "net_score": 58.3,
       "distinct_buyers": 1,
       "distinct_sellers": 1,
       "evidence": [
@@ -174,7 +162,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-18",
           "2026-11-19",
           "2026-11-20",
           "2026-11-23",
@@ -187,10 +174,10 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "closes": [
-          135.05,
           133.01,
           134.65,
           139.58,
@@ -203,13 +190,14 @@
           142.33,
           136.45,
           133.37,
-          139.53
+          139.53,
+          133.59
         ]
       },
-      "price_now": 139.53,
+      "price_now": 133.59,
       "price_at_signal": 142.33,
-      "pct_since_signal": -1.97,
-      "pct_14d": 3.32,
+      "pct_since_signal": -6.14,
+      "pct_14d": 0.44,
       "deep": {
         "recent_filings": [
           {
@@ -225,21 +213,15 @@
         {
           "name": "Cannon-Brookes Michael",
           "kind": "CEO",
-          "note": "873 Form 4 filings on record since 2016; 89 buys of TEAM in this tracker's ledger"
+          "note": "874 Form 4 filings on record since 2016; 89 buys of TEAM in this tracker's ledger"
         },
         {
           "name": "Farquhar Scott",
           "kind": "OTHER",
-          "note": "859 Form 4 filings on record since 2016; 5 sales of TEAM in this tracker's ledger"
+          "note": "860 Form 4 filings on record since 2016; 5 sales of TEAM in this tracker's ledger"
         }
       ],
       "news": [
-        {
-          "title": "Atlassian (TEAM) director Farquhar reports 10,574 shares sold, with reported prices of $133.56 to $141.04. - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUtaMlpZQi1qcXNXZDFTMXA5OHlaM2pXb0FPZ3lZdFlwZ0NvZ1EzRU1QMUZ0NDJPOTNHV2xQYTR4QTdaSUk4VDRfV2JCTzR0SmZISE9TaHhJSFo1NU5KWEkzdTR2OU1SRlRjRnFHQWo4R19UVGlQOEw2dzFDdFV3YjdFbzRyQ3BFOU5QWGlCTnRKOGo3TG5adTQzVklnMmJZVV81UFU3azFTVk1x?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Stock Titan"
-        },
         {
           "title": "Atlassian Stock Surges 30% After Earnings. So Much for the Software Slump. - Barron's",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03WUo2ZkZlb1k2anR6eDEyZEE4Nzc1N2J4Ry1xT1ByZEZmalVQcHRIZlh5NWEyZ0ZkS0VWcm0xWDM4a0hXWE9QcU5IYjBQYzBvSzRYTHJKSGppcXhTQUFPMjJBQjF1dU5GOHp3Tl9wWUJUYlNmZEgxU2F0cjQ?oc=5",
@@ -253,22 +235,28 @@
           "source": "Finviz"
         },
         {
-          "title": "Atlassian Earnings: Huge Quarter with Cloud Acceleration and AI Starting to Drive a Positive Impact - Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG1YTEE4eDlwdDJnQ21EbzNYTGx0aGpqNjAwUXk3TkZmc3pBOVNiajVOMVJtb3l1ckZ5d1RPQnFyZ19pYmZpNDhndEVyMUlFb0RyV0JvX1AzVUYxcXdwdVozQXE4QWRoN2tKd0Q5VUh5OHhEUDlYMngwR3Z4NEpBVjNhdk11S0JCT1ZRc2R0dWo2OC11ekdtdWxZYUhQZ0lfUTlLZ0RkSi1vVmNWcU14SzNhRGFYRXVVblhRS0hXaFhpZw?oc=5",
-          "date": "Fri, 07 Aug 2026",
-          "source": "Morningstar"
+          "title": "Atlassian (TEAM) director Farquhar reports 10,574 shares sold at average prices from $136.20 to $143.11. - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFFOYUZlbkxoZjJ0TXg5dU5BLUhIWDNTdU5Hb05JeHRKVUhCakFBMFRTOVdtVTV1Ni0tZXk4V1A5UWs4d0RSQ3VSREx0R1ZGNUJOdTgyckJ0bkhWLTNPV0ZDYkJzMmdaUXZoQ2IxeFFaUTFYcDZBdE1ZeDVwV0hVOElpU21FaGs0OXB6VzZOdzBERzZEMGdZS3N1aTVweVd6LU1JUW1VWHlrTnp4?oc=5",
+          "date": "Mon, 07 Dec 2026",
+          "source": "StockTitan"
         },
         {
           "title": "Atlassian shares fall 17% as slower subscription growth forecast overshadows earnings beat - SiliconANGLE",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcm1LTWVzaEFwUXZvd3Vqb3R1dE9wN19oQWpKdEpWZGlVTGlZQnBubG5ZSDJyX1VVbWdFMVdsbzg0SmswT0V5UU1XakFaakVrZWNZN2R3dW1OV2NtQU5TR0oyWUNFQjlOR1F1UUx1OG5OUU02RXZ5bW04VlpPZzQteFJkYWtpTklNck4yZFNGNUp3OWpkcllreWtfZWVrRzY5amZudW4zTWNmRWFTNnQzQkFicnNKNGNIVUVkdnptRjhNczg5?oc=5",
           "date": "Thu, 05 Nov 2026",
           "source": "SiliconANGLE"
+        },
+        {
+          "title": "Why Is Atlassian Stock Sinking Friday? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblRJRjRpTTBFTFJKWVUwUTVDMXloNDlKdXdkNTdFM1lrczU4V1hpNTBVRVRfTjZxTjItMnJreU5wXy1oY2VZRlkwVF9UYmdOTVFaYWJkYVl1aXNzMWFwN0paOXdyWU1ta1hvRk9ZQlBlbkF2VWpSczZ4eTJTdG84bjk0R1VOVVRUcW9BMEZaSmtETjJ1RW5tRWYtNTVmRTA?oc=5",
+          "date": "Fri, 06 Nov 2026",
+          "source": "Benzinga"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 6 days ago",
+        "label": "Recent \u2014 latest filing 7 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -296,32 +284,31 @@
       ]
     },
     {
-      "ticker": "GPRE",
+      "ticker": "PLBY",
       "call": "WATCH",
-      "herd_pick": true,
+      "herd_pick": false,
       "short_candidate": false,
-      "buy_score": 17.8,
+      "buy_score": 48.8,
       "sell_score": 0.0,
-      "net_score": 17.8,
-      "distinct_buyers": 5,
+      "net_score": 48.8,
+      "distinct_buyers": 1,
       "distinct_sellers": 0,
       "evidence": [
-        "2026-12-02 OFFICER Havasi Imre BUY $105,460",
-        "2026-12-02 OFFICER Havasi Imre BUY $105,460",
-        "2026-12-02 DIRECTOR Sweeney Patrick Francis BUY $105,840",
-        "2026-12-02 DIRECTOR Sweeney Patrick Francis BUY $105,840",
-        "2026-12-02 DIRECTOR GRASSI CARL J. BUY $116,900",
-        "2026-12-02 DIRECTOR GRASSI CARL J. BUY $116,900",
-        "2026-12-02 DIRECTOR Anderson James D BUY $59,350",
-        "2026-12-02 DIRECTOR Anderson James D BUY $59,350"
+        "2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257",
+        "2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257",
+        "2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257",
+        "2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257",
+        "2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257",
+        "2026-12-03 DIRECTOR Docler Holding S.a r.l. BUY $527,190",
+        "2026-12-03 DIRECTOR Docler Holding S.a r.l. BUY $527,190",
+        "2026-12-03 DIRECTOR Docler Holding S.a r.l. BUY $527,190"
       ],
       "company": {
-        "name": "Green Plains Inc.",
-        "industry": "Industrial Organic Chemicals"
+        "name": "Playboy, Inc.",
+        "industry": "Retail-Miscellaneous Retail"
       },
       "trend": {
         "dates": [
-          "2026-11-18",
           "2026-11-19",
           "2026-11-20",
           "2026-11-23",
@@ -334,161 +321,142 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "closes": [
-          11.62,
-          11.66,
-          11.27,
-          11.13,
-          10.74,
-          10.73,
-          10.85,
-          11.11,
-          11.08,
-          11.77,
-          12.06,
-          12.44,
-          12.41,
-          12.06
+          1.17,
+          1.13,
+          1.15,
+          1.15,
+          1.15,
+          1.3,
+          1.42,
+          1.38,
+          1.295,
+          1.26,
+          1.23,
+          1.31,
+          1.2,
+          1.36
         ]
       },
-      "price_now": 12.06,
-      "price_at_signal": 11.77,
-      "pct_since_signal": 2.46,
-      "pct_14d": 3.79,
+      "price_now": 1.36,
+      "price_at_signal": 1.26,
+      "pct_since_signal": 7.94,
+      "pct_14d": 16.24,
       "deep": {
         "recent_filings": [
           {
-            "form": "8-K",
-            "date": "2026-11-30",
-            "summary": "Company other notable events; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076129/gpre-20261106.htm"
-          },
-          {
             "form": "10-Q",
-            "date": "2026-11-06",
+            "date": "2026-11-05",
             "summary": "Quarterly report: unaudited quarterly financials.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026071356/gpre-20260930.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1803914/000162828026071130/ply-20260930.htm"
           },
           {
             "form": "8-K",
             "date": "2026-11-05",
             "summary": "Company announced results of operations (earnings); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026071049/gpre-20261105.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1803914/000162828026071091/ply-20261105.htm"
           },
           {
             "form": "8-K",
-            "date": "2026-10-30",
-            "summary": "Company entered a material agreement; Reg FD disclosure (investor materials); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026068462/gpre-20261029.htm"
+            "date": "2026-10-28",
+            "summary": "Company entered a material agreement; exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1803914/000162828026067885/ply-20261026.htm"
           },
           {
             "form": "10-Q",
-            "date": "2026-08-06",
+            "date": "2026-08-10",
             "summary": "Quarterly report: unaudited quarterly financials.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026054377/gpre-20260630.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1803914/000162828026055279/ply-20260630.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-08-10",
+            "summary": "Company announced results of operations (earnings); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1803914/000162828026055251/ply-20260810.htm"
           }
         ],
-        "about": "Green Plains Inc. is an American company based in Omaha, Nebraska that was founded in 2004. The company is the third largest ethanol fuel producer in North America. It was reported in early 2012 that the company ships approximately one billion gallons of ethanol per year. The company employs approximately 640 people, and was founded by Barry Ellsworth. Green Plains Inc. is listed on the NASDAQ Stock Exchange as GPRE."
+        "about": ""
       },
       "actors": [
         {
-          "name": "Anderson James D",
+          "name": "Docler Holding S.a r.l.",
           "kind": "DIRECTOR",
-          "note": "30 Form 4 filings on record since 2008; 1 buy of GPRE in this tracker's ledger"
-        },
-        {
-          "name": "GRASSI CARL J.",
-          "kind": "DIRECTOR",
-          "note": "6 Form 4 filings on record since 2020; 1 buy of GPRE in this tracker's ledger"
-        },
-        {
-          "name": "Osowski Chris",
-          "kind": "CEO",
-          "note": "16 Form 4 filings on record since 2022; 1 buy of GPRE in this tracker's ledger"
-        },
-        {
-          "name": "Havasi Imre",
-          "kind": "OFFICER",
-          "note": "8 Form 4 filings on record since 2025; 1 buy of GPRE in this tracker's ledger"
-        },
-        {
-          "name": "Sweeney Patrick Francis",
-          "kind": "DIRECTOR",
-          "note": "5 Form 4 filings on record since 2025; 1 buy of GPRE in this tracker's ledger"
+          "note": "8 Form 4 filings on record since 2024; 17 buys of PLBY in this tracker's ledger"
         }
       ],
       "news": [
         {
-          "title": "Green Plains director buys $105,840 in common stock - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1hWQ2NpM25lZTU5LWdrdVdJbzJDRlF5aE1mUXlVTTRGYkQwUXlBN2xpbHBQMnNUQ0prN2Q5YTRyb2ZEYzhxem9JYWRKRG5pamVCRFhnS3FDVzd6ZklVRmFPdlJmMENPby1fRkt3TlJtdGRWbEVRbU8tTE9GMndwQ0lqOWZ5NVhRd1FQRjRCckVybzZBX3BkTTBBZ2tDc1JhWjMxZDljSzJjek96RVo3ZF9wVUM?oc=5",
-          "date": "Sun, 06 Dec 2026",
-          "source": "Investing.com"
-        },
-        {
-          "title": "GREEN PLAINS INC (0J0P) Equity Price and Quote - London Stock Exchange",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mQ1ZBWWRra05LeDB1X2VlYndBZkdUa0FnaUUtTGhZNzJWNlduUjJNU2p3bkstd2tLS2taWmVpT0hpR3hjNlFReEsyUTZndjJvbkxCbTFobVZxQmFHcldiMlF2SWxMTHBFVWtIZzVKclN1QkZ6aE5vTDVjX3RvUQ?oc=5",
-          "date": "Sun, 06 Dec 2026",
-          "source": "London Stock Exchange"
-        },
-        {
-          "title": "Is Green Plains (GPRE) Outperforming Other Basic Materials Stocks This Year? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTJyckQwX29EdW9acXEtMVpsZW9QTnlXMVVRcTA4YUhHX0VnaXMyWlhtQ1NYV3NWMzd6cklsZjJyelVfVGZleVJWaUN4MGVSMEJheXVadEEzaWxLVkJwdHd3OW5lSUdDOW5YOGdiRjNIbDV4XzZsZGtzOFZXeEotN1dFODRCVmlYRndYZ3E4M3dRUE5ZUW9RUTktelRsd1dOYUhyMg?oc=5",
-          "date": "Thu, 12 Nov 2026",
+          "title": "Is It Too Late To Consider Buying Playboy, Inc. (NASDAQ:PLBY)? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakVGV081a1JmY3hKcVUyc09qZS1qU1hXcU5EWlRieU05UWpFRDFPY3pIbnN6V19UamFOV29pcXMwTjdVZF9oNW8yMkNDdnBmal9XSkxvV3JDZnNfM1JldkNMR1BiRlpJQURvWm9Zd2dTX0VvM0NKSEFrZExOTVJSUXdORkNTN2VWRGt5SWtiZnhhV3NNMGxKU2VJZmM?oc=5",
+          "date": "Wed, 06 May 2026",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Green Plains (GPRE) Stock Chart - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85anBJR09zUWhFUlJrMkU1YjRLNkJ1X3Izc2xLUUhsMW1WY2NOeERUZ3Z5X1VTWU9mRXVGUE1QUDBYeEprTW5pX2d6LWdkTVFM?oc=5",
-          "date": "Mon, 07 Dec 2026",
-          "source": "Stock Titan"
+          "title": "Playboy: Management And Licensee Risks Are Still Too Much - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlBkTzJqbVBPOW9MMl9Ba0tYQ2pPWGNfRVpwVktkRGR1UXVwX1Z3TFNEREtRa3M5X0V6U3dvMVNCSEhucjhBNG9Yek1JVHFoRG1hRlUwUGxYdzE5eGE0dlE5NWZtbmV0bjdFUzlXSnI3WVQyeVpKYXVWZDM1bjF0RHItRDZhamROMG8zV1JUSTh0dW1lSF9feHNfZU42UQ?oc=5",
+          "date": "Sat, 03 Oct 2026",
+          "source": "Seeking Alpha"
         },
         {
-          "title": "Green Plains Rings the Nasdaq Stock Market Opening Bell - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYVV2SkJZQ1QwZzl3TVJwaEYtWWZ3Y0xua2hnQmFQdDc5YUxqRXVEZzJYRzEyV0RjVUwtTlRId3FMV3JSZTFMZV9IaUZoekVJRFFXeGZZb0NhYU0yVmZGQ1VwODhBMHNCTjlaYUZucnROOURTRkwxQUxYaHBXYnBZZjhrNy1IWmst?oc=5",
-          "date": "Thu, 27 Aug 2026",
-          "source": "Nasdaq"
+          "title": "Docler Holding, Playboy director, buys $704,121 in PLBY stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV1dLSThFRFlRdnp2Rl9lSzJZMkxkbzFubE5hLWdMQ1FfRmJfbmVxejJJeDhyTWprcVQxOHJYSEhmdFhNcXFCTVNwRm04ejdXV1AwelByUDFqRXd4NjhXTHV4NXpNZUlaNWdvbHlaWVAwYm1rZW00c2p6b1AxYUFCSUg4MjJGcnlkeFZRSV9yUkZ1NFVqZld1bzE1am5LNDgxRmVpZmlJS0VXOGZ0RXkxQ0lHdUpDWDJQLV9oZVhMUQ?oc=5",
+          "date": "Sat, 21 Nov 2026",
+          "source": "Investing.com"
+        },
+        {
+          "title": "PLBY - Playboy Inc Stock Price and Quote - Finviz",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wdFdoRFZSZmlTZXYydldBWGFhdFpOSGxmS014UGRtazk5Rmk3WmF6WFpOSGZib2JYX2E2MW83cHNBRFU2aEE?oc=5",
+          "date": "Tue, 26 May 2026",
+          "source": "Finviz"
+        },
+        {
+          "title": "One investor and three entities report shared voting power over nearly 24 million Playboy (PLBY) shares. - Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXloU09KYm5RZmNjdTVBNXhUeXpkYXdFUm1XNU1VYWgwUTMweHhOd1hDTE8xRHNSeVB6OUt0ZnVWWjBnd3p2ZS00V0JsNGtYcmlHWHhBQTV6MzMtQkFfbld4NmtmZ2tzOTBFempuM0VfSHdhWW42SFVCcGlTVUl2SDF6U2RfaUxFM0R0a0RNLUYyVml0YlB6ejZBWVZ1ZTFuS0xIOGMzSFhxNV8xTmxjOG1WVmxwMjBTa0pSdFd3?oc=5",
+          "date": "Fri, 04 Dec 2026",
+          "source": "Stock Titan"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 7 days ago",
+        "label": "Recent \u2014 latest filing 6 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
       "legislation": [
         {
-          "label": "Bills mentioning \u201cGreen Plains\u201d",
+          "label": "Bills mentioning \u201cPlayboy\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Green%20Plains&source=legislation"
+          "url": "https://www.congress.gov/search?q=Playboy&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cGreen Plains\u201d",
+          "label": "Hearings mentioning \u201cPlayboy\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Green%20Plains&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=Playboy&source=committeemeetings"
         },
         {
-          "label": "Bills mentioning \u201cIndustrial Organic Chemicals\u201d",
+          "label": "Bills mentioning \u201cRetail-Miscellaneous Retail\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Industrial%20Organic%20Chemicals&source=legislation"
+          "url": "https://www.congress.gov/search?q=Retail-Miscellaneous%20Retail&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cIndustrial Organic Chemicals\u201d",
+          "label": "Hearings mentioning \u201cRetail-Miscellaneous Retail\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Industrial%20Organic%20Chemicals&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=Retail-Miscellaneous%20Retail&source=committeemeetings"
         }
       ]
     },
     {
       "ticker": "XRN",
       "call": "WATCH",
-      "herd_pick": true,
+      "herd_pick": false,
       "short_candidate": false,
-      "buy_score": 16.1,
+      "buy_score": 41.4,
       "sell_score": 0.0,
-      "net_score": 16.1,
+      "net_score": 41.4,
       "distinct_buyers": 3,
       "distinct_sellers": 0,
       "evidence": [
@@ -507,7 +475,6 @@
       },
       "trend": {
         "dates": [
-          "2026-11-18",
           "2026-11-19",
           "2026-11-20",
           "2026-11-23",
@@ -520,10 +487,10 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "closes": [
-          26.23,
           25.7,
           25.47,
           25.73,
@@ -536,13 +503,14 @@
           33.4,
           32.41,
           33.31,
-          33.25
+          33.25,
+          32.32
         ]
       },
-      "price_now": 33.25,
+      "price_now": 32.32,
       "price_at_signal": 32.75,
-      "pct_since_signal": 1.53,
-      "pct_14d": 26.76,
+      "pct_since_signal": -1.31,
+      "pct_14d": 25.76,
       "deep": {
         "recent_filings": [
           {
@@ -598,33 +566,33 @@
       "news": [
         {
           "title": "Chiron Real Estate Inc. XRN Stock Forecast & Price Target - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDl4R2xEclV5Z1JyTU9tZ0dhWEktZzRKTk04Mkg1X0VPMEVSYk5WaExSQjkyOEVBX0JHbHB5Y2F2RTVRQVFhUHFRZjUwaFVILV9zM2Y5NDJqUnJmdkJjMUFrSnNLcVNlOTVLaWhBQWYwbmhfSndkVnRKVlRUZVQ4SmhTaEpSbzQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVEZPXzlsa05ZOXcwUGhpa0gtakJsNzRaTGsxRG0yellrdDlFdnhuNGdfQ0haM25lYUVGVV9ValhxZXM3djdhUTNhODNvcnBHOHo2QXc0VVc5ZnNqYTU1SWhYeG8?oc=5",
           "date": "Tue, 08 Dec 2026",
           "source": "Yahoo Finance"
         },
         {
-          "title": "BMO Capital upgrades Chiron Real Estate stock to Outperform on SHOP strategy clarity - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRno4MHYwQ2VsR19wZlZRY0lBeFowWG5qSG5wU3FyVmZlcTVFUUtLdVc1YTRpckptNkRsUGxhYzNxOGpGdlZMVWJ6XzBVaURiTGlVSVhfWkVSc29KN2xwWkpRa3NSc0FYdFlSdURXenk2S0NKSHViWVMwaGxtMjZoQU5vMnF4TjhTMENJTGpOdXhVd0J6MThRT09CVncyZDNwZWcwVDNRN3ZlVTEtRWM4Z2VUUVU5eUZkWTZhS2hZS0JKemwxZlNQMDY5b2pUUndnUVlXV3A5VktTYl9k?oc=5",
-          "date": "Mon, 07 Dec 2026",
+          "title": "Huntington Raises Price Target on Chiron Real Estate to $34 From $31, Keeps Market Perform Rating - www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdFZyT1QtQzdHd09RZWFhZzBYSDh3em1BN0pWaHlHZVRyLU9vTU5tazB0SGswTXNWQ1A4N3JWb2FZeXY1NUZDRVpDUC05N2R0T3EybWp1a2d0dXIzd3Z1Ul9XT3VIMnc0c0hIeVJJZzlDRk4yQXI4U1hhVkg0UjREeGF3TTNpS3ZiYXVqQ2tGSjBJSUw3d1h0ZzNKWjRWN3czWmtnX05EdW5TYXRORDRLTGJ4ck5XSVVNMzJPeS05bVpEVUhiZy1SSDRQeGFqZ081a0pGMENRcTdJZG56Ujk1cA?oc=5",
+          "date": "Wed, 09 Dec 2026",
+          "source": "www.marketscreener.com"
+        },
+        {
+          "title": "Chiron Real Estate director acquires $1.3 million in stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWllER05aZDdwOUJfRzVQZjgyVnFBcUJrRUNaV3Vldkw2dGx1SFdIQzQyV1dpSUNtalhZaTVlSzMyRXJ3M19aUDFXN2lBSWhwaWwxV1Y0ZVRmaFJKX2VxYTVqYi1nM1lpR3haaUlBcE1RSEtGVEYtQjFzajZNVm82RWtmdWJGSEtrVlVYVFJOalBpb2dJQ0VQVGswMVNIWVdXeWUzN1BOX0JHRkJXUF9ZWUw3a0U4ek5PQWZVQ0xn?oc=5",
+          "date": "Sat, 05 Dec 2026",
           "source": "Investing.com"
+        },
+        {
+          "title": "Chiron Real Estate (XRN) Stock Chart & Technical Analysis - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TcDFNLWl1Tnkyclk1SktWb2l6aXNYSC1KRjY1X2JhR3BScV83UUgxT0FVNXJzNHowV0hQU184ZWxYLXVoWFVLd3dIaXdwWms?oc=5",
+          "date": "Wed, 09 Dec 2026",
+          "source": "StockTitan"
         },
         {
           "title": "Chiron Real Estate: Too Much Uncertainty, For Now (Rating Downgrade) - Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFVFdG1mWGFRQjVOWE9zYmhVSmNIWF9uejhnUUxPMkkyZ1ptR0wzeUU4TGN5LVhsX2pDVkYxdzJMMnI4YzRpQzhDQjhZc3NDTEUxajZlVkh6MGtibmtlMkdydXdzTkY0Y2Zna21UbEQtbF83ZF9HZUZLUHR4NTRMeHRSTFNvYmdTWXppaE9hTS1vd2RpUW9ZczNtTTd3YzNxR3B6SlVXNGI?oc=5",
           "date": "Fri, 04 Dec 2026",
           "source": "Seeking Alpha"
-        },
-        {
-          "title": "Chiron Real Estate Agrees to Acquire Nashville Senior Living Portfolio - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3JvWmhCaWxTVzVYcktoM1BEdE9vM212QWhxS2lubVdHeXI4aVBiRmU5ZEc4RURKc0p6bDZIX05SaUxsMVRieGtZWk5FbEJadnRtaWZ4LVdQSE9TMUhfVlQ0MGcwWWx4ZU1wY1NPYkR1TEtkMEgtUFh0UGVYdldXRzlEa3RFNUgtMFdxWHlpRGcwM1ZFckt6M1BHai1Dd19DeFVSTjRxTjI3aEU0WHBpZWpkWmhXSENNb0w4eWFibXRkX2JmLWFCWmp6Q3lzck5tYnZfZGtDSVlrTEVpZHZMOVJSXy1pdw?oc=5",
-          "date": "Wed, 02 Dec 2026",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Chiron Real Estate (XRN) Stock Chart - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TcDFNLWl1Tnkyclk1SktWb2l6aXNYSC1KRjY1X2JhR3BScV83UUgxT0FVNXJzNHowV0hQU184ZWxYLXVoWFVLd3dIaXdwWms?oc=5",
-          "date": "Mon, 07 Dec 2026",
-          "source": "Stock Titan"
         }
       ],
       "news_flags": [
@@ -632,7 +600,7 @@
       ],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 5 days ago",
+        "label": "Recent \u2014 latest filing 6 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -660,32 +628,31 @@
       ]
     },
     {
-      "ticker": "WKHS",
+      "ticker": "CTEV",
       "call": "WATCH",
-      "herd_pick": true,
+      "herd_pick": false,
       "short_candidate": false,
-      "buy_score": 8.0,
+      "buy_score": 40.7,
       "sell_score": 0.0,
-      "net_score": 8.0,
-      "distinct_buyers": 2,
+      "net_score": 40.7,
+      "distinct_buyers": 1,
       "distinct_sellers": 0,
       "evidence": [
-        "2026-12-01 10% OWNER MAGNESS GARY D BUY $77,314",
-        "2026-12-01 10% OWNER MAGNESS GARY D BUY $77,314",
-        "2026-11-30 DIRECTOR Savoie Paul Timothy BUY $30,100",
-        "2026-11-30 DIRECTOR Savoie Paul Timothy BUY $30,100",
-        "2026-11-30 10% OWNER MAGNESS GARY D BUY $38,102",
-        "2026-11-30 10% OWNER MAGNESS GARY D BUY $38,102",
-        "2026-11-30 10% OWNER MAGNESS GARY D BUY $34,015",
-        "2026-11-30 10% OWNER MAGNESS GARY D BUY $34,015"
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000",
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000",
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000",
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000",
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000",
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000",
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000",
+        "2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000"
       ],
       "company": {
-        "name": "Workhorse Group Inc.",
-        "industry": "Motor Vehicles & Passenger Car Bodies"
+        "name": "Claritev Corp",
+        "industry": "Services-Business Services, NEC"
       },
       "trend": {
         "dates": [
-          "2026-11-18",
           "2026-11-19",
           "2026-11-20",
           "2026-11-23",
@@ -698,636 +665,125 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "closes": [
-          1.89,
-          1.85,
-          1.75,
-          1.79,
-          1.87,
-          1.95,
-          2.0,
-          2.93,
-          3.6,
-          3.35,
-          3.48,
-          3.32,
-          3.2,
-          2.76
+          19.03,
+          18.28,
+          18.64,
+          20.0,
+          21.29,
+          23.14,
+          23.85,
+          25.59,
+          25.6,
+          23.47,
+          23.49,
+          23.17,
+          21.64,
+          21.68
         ]
       },
-      "price_now": 2.76,
-      "price_at_signal": 2.93,
-      "pct_since_signal": -5.8,
-      "pct_14d": 46.03,
+      "price_now": 21.68,
+      "price_at_signal": 25.6,
+      "pct_since_signal": -15.31,
+      "pct_14d": 13.93,
       "deep": {
         "recent_filings": [
           {
             "form": "10-Q",
-            "date": "2026-11-16",
+            "date": "2026-11-09",
             "summary": "Quarterly report: unaudited quarterly financials.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1425287/000162828026074170/wkhs-20260930.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1793229/000179322926000084/ctev-20260930.htm"
           },
           {
             "form": "8-K",
-            "date": "2026-11-16",
-            "summary": "Company announced results of operations (earnings); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1425287/000162828026074168/wkhs-20261116.htm"
+            "date": "2026-11-09",
+            "summary": "Company exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1793229/000179322926000080/ctev-20261103.htm"
           },
           {
             "form": "8-K",
-            "date": "2026-11-02",
-            "summary": "Company entered a material agreement; took on new debt or obligations; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1425287/000162828026068874/wkhs-20261027.htm"
+            "date": "2026-10-15",
+            "summary": "Company executive/director departure or appointment; Reg FD disclosure (investor materials); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1793229/000179322926000077/ctev-20261015.htm"
           },
           {
             "form": "8-K",
-            "date": "2026-10-29",
-            "summary": "Company entered a material agreement; Reg FD disclosure (investor materials); other notable events.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1425287/000162828026068250/wkhs-20261028.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-09-28",
-            "summary": "Company executive/director departure or appointment; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1425287/000162828026063719/wkhs-20260922.htm"
+            "date": "2026-09-15",
+            "summary": "Company executive/director departure or appointment; Reg FD disclosure (investor materials); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1793229/000179322926000071/ctev-20260914.htm"
           }
         ],
         "about": ""
       },
       "actors": [
         {
-          "name": "MAGNESS GARY D",
+          "name": "ARES MANAGEMENT LLC",
           "kind": "10% OWNER",
-          "note": "7 Form 4 filings on record since 1996; 6 buys of WKHS in this tracker's ledger"
-        },
-        {
-          "name": "Savoie Paul Timothy",
-          "kind": "DIRECTOR",
-          "note": "3 Form 4 filings on record since 2025; 1 buy of WKHS in this tracker's ledger"
+          "note": "373 Form 4 filings on record since 2003; 6 buys of CTEV in this tracker's ledger"
         }
       ],
       "news": [
         {
-          "title": "Workhorse Group Inc. stock outperforms competitors on strong trading day - MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEVvMTVuTTBYaXBXeXpTSjA4ck1OYlZqVUtrblhRWHRlYUpwZWJiN1pIUG1OSnNxUjZnU1FYMnlZUHFzandKRGFLZTZBeGhNZXdIVGJScktzZUQwNGNNSmxPMjBrXzQyaEdqczJ3UHJRaVN6OFFPQW9CWDNaT1RlSkVZZnJwZmxtdDdNc2p4d2E2OENMdURzNnd3Y19HZGdzbWNxOU9RNUN5NWZ0WVY1VFQzUG5oUWQ0OG1BN3NEZS10b1JxRkZfNEZoNA?oc=5",
-          "date": "Thu, 03 Dec 2026",
-          "source": "MarketWatch"
+          "title": "Ares Management buys $390,403 in Claritev Corp stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMml3MjgwUTdFLXVUUWlhZGl0LTNnVmtuMmMzVHVxYUZhR2ZLTmpkX1p2TXNJLXlKamFzZVZVMDl2VTFieW1GUUVqREFMYmhrWVJpSUlSajhfa0JtVU5rWnRIU3g1WEo4LVNHZkh6OWZKN1hwbWIyaUVDRDJBZnlOUXVOMW1Gb0xEZjhiaDEyeW92MjA2Ty0zREVJVUh3YTNFLTZvVW5oN1RYQW5xR2E2RXkxcUNFQQ?oc=5",
+          "date": "Fri, 27 Nov 2026",
+          "source": "Investing.com"
         },
         {
-          "title": "Workhorse Group Inc. Q2 2026 Earnings Call Summary - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFVQVk1VS1ZOOGhHMHJzTmRSUk81V1pCcW9weDc3NE1vQkpFZGhjLTRmZ2llMjh2ZWk1OEZrY0pQSG1iM3gtRUZLS3puYnRrUjFtOEFYMnZERmxJeW9lN2kxY1pVNHE1Vjh0djhabm40RElESjNKZ2ttcmVYanR6TVFLSnJSRy1sdGJaNU9XcER6Y1lnX0dZ?oc=5",
-          "date": "Fri, 14 Aug 2026",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Workhorse Group (WKHS) Stock Chart - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBueE9TREdqeXEtVmRmRERHU0JqVjVnalZkcFZfM0JHS2JfZy10U28zZVJ1Nlk5RjYxMy1CRTI2ejZLaEJ1ZHVaUFhNX2p5Qy1T?oc=5",
-          "date": "Mon, 07 Dec 2026",
+          "title": "A passive stake in Claritev (CTEV) exceeds 5% of its Class A shares, Jane Street Group reports. - Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1o1d3VmOXc2X1FibDdHVFgtM1RtSmdxcTJ5SmpCUnBIYWg0cFJmcDBFVWY2OFN3dEMyNVlaNExNTXFTOC1BSUdoVVFJRU0zbmVvRllHaU9BSGlBbnVsaHBMNU9SOF9nMERTYzJheElTQUM3U2Z1b18zUXg3RjB6cHZJTGNxVXJwNGpmZ2NvYndMRWF1NkF0Y3hJb1hzSXc4ZkVFZU5SRUhxeG5uZWNrekxhcXQ0cDF1aC10aQ?oc=5",
+          "date": "Tue, 08 Dec 2026",
           "source": "Stock Titan"
         },
         {
-          "title": "Major Workhorse Group shareholder Gary Magness buys $364k in stock - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeWVyYXU3M0E0anliTXNOVllrdVdPWHBzRVRyX3BhaVFoblpJWUI5SWhsOW9sVnBrOE96WWxhSlZOS0JhNWcxYnpyb3AwdVhHZkJ3YmZ1SlJQbDVOQ0ZKakh6Sk9kbGg3dTFwemswQUpPdng4SXcwZGRBOU1PM0tINkpXcFhtZld2Z3RodHRBVTl0d2o3enJzdTdHQlJRX0t0UE5QUFNGcWFVMWFvTFJyWmpWZlFtbGx4Nm9fdUNQZ2xNM0xuSDBjYkdB?oc=5",
-          "date": "Thu, 03 Dec 2026",
-          "source": "Investing.com"
-        },
-        {
-          "title": "WKHS - Workhorse Group Inc Stock Price and Quote - Finviz",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HQ2tuZjFvWnk3emNld3pFWlUyV1ZrTFdXanZjQ3MxQmw3QUF5WG9TWnotYnlQNDVfZ0IzLWlkVjZQSlRqR2c?oc=5",
+          "title": "CTEV - Claritev Corp Stock Price and Quote - Finviz",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RSjRGV3JULXhIQmg1RDM3eWFqNVBGdnhlRHM4TDNneXIyRXBDalVnMk1ua2toU0NKbGdiSlNKcEhVaXQzZHc?oc=5",
           "date": "Tue, 26 May 2026",
           "source": "Finviz"
-        }
-      ],
-      "news_flags": [],
-      "themes": [],
-      "timing": {
-        "label": "Recent \u2014 latest filing 8 days ago",
-        "cls": "mid"
-      },
-      "earnings_soon": false,
-      "legislation": [
-        {
-          "label": "Bills mentioning \u201cWorkhorse\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Workhorse&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cWorkhorse\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Workhorse&source=committeemeetings"
+          "title": "Claritev Corporation (CTEV) Reports Q1 Loss, Tops Revenue Estimates - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX29JQ1pTbGxjTUZoY1pISDBNRzlWZWw1V01nQXdqNEdqUWo1bWNXSXhyQi1ldGU2ZGtTSGZYMm5oVTRrdFVmTUtMRjVBVk05LTVxWnpNa1VVN3RtcTgzWEs3TEltLXFWbVdiVkMtZXlVR0R6V05SV3hTVTRBeTI2ZTlKUEM5RVBNQlBydFB5WXB2Tkc2amZpRm9faEFqTWZEQkFZ?oc=5",
+          "date": "Thu, 07 May 2026",
+          "source": "Yahoo Finance"
         },
         {
-          "label": "Bills mentioning \u201cMotor Vehicles & Passenger Car Bodies\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Motor%20Vehicles%20%26%20Passenger%20Car%20Bodies&source=legislation"
-        },
-        {
-          "label": "Hearings mentioning \u201cMotor Vehicles & Passenger Car Bodies\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Motor%20Vehicles%20%26%20Passenger%20Car%20Bodies&source=committeemeetings"
-        }
-      ]
-    },
-    {
-      "ticker": "ORBS",
-      "call": "WATCH",
-      "herd_pick": true,
-      "short_candidate": false,
-      "buy_score": 5.9,
-      "sell_score": 0.0,
-      "net_score": 5.9,
-      "distinct_buyers": 2,
-      "distinct_sellers": 0,
-      "evidence": [
-        "2026-12-02 CEO O'Donnell Kevin J BUY $28,990",
-        "2026-12-02 CEO O'Donnell Kevin J BUY $28,990",
-        "2026-12-01 DIRECTOR Lee Thomas Jong BUY $101,357",
-        "2026-12-01 DIRECTOR Lee Thomas Jong BUY $101,357"
-      ],
-      "company": {
-        "name": "Eightco Holdings Inc.",
-        "industry": "Finance Services"
-      },
-      "trend": {
-        "dates": [
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08"
-        ],
-        "closes": [
-          0.605,
-          0.625,
-          0.541,
-          0.564,
-          0.546,
-          0.568,
-          0.559,
-          0.545,
-          0.545,
-          0.574,
-          0.584,
-          0.543,
-          0.516,
-          0.4829
-        ]
-      },
-      "price_now": 0.4829,
-      "price_at_signal": 0.545,
-      "pct_since_signal": -11.39,
-      "pct_14d": -20.18,
-      "deep": {
-        "recent_filings": [
-          {
-            "form": "8-K",
-            "date": "2026-12-08",
-            "summary": "Company Reg FD disclosure (investor materials); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/form8-k.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-12-07",
-            "summary": "Company entered a material agreement; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055692/form8-k.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-11-27",
-            "summary": "Company listing/delisting notice.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226054465/form8-k.htm"
-          },
-          {
-            "form": "10-Q",
-            "date": "2026-11-13",
-            "summary": "Quarterly report: unaudited quarterly financials.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226051864/form10-q.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-10-29",
-            "summary": "Company Reg FD disclosure (investor materials); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226049192/form8-k.htm"
-          }
-        ],
-        "about": ""
-      },
-      "actors": [
-        {
-          "name": "Lee Thomas Jong",
-          "kind": "DIRECTOR",
-          "note": "7 Form 4 filings on record since 2025; 1 buy of ORBS in this tracker's ledger"
-        },
-        {
-          "name": "O'Donnell Kevin J",
-          "kind": "CEO",
-          "note": "13 Form 4 filings on record since 2019; 2 buys of ORBS in this tracker's ledger"
-        }
-      ],
-      "news": [
-        {
-          "title": "Eightco Holdings (NASDAQ: ORBS) Announces Expanded Strategic Engagement with ARK Capital Investments - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0I0RU90NGJaWG13U3kyM1FfTUZYOU1mUGY1WjVOOU40Q2tlS3M4SWluS190cDcwYk1kbkNpalV1Uk5BR3MtSGhrT3dMYlpyQXZmQVdSX2N1bUpUV3JQTGMxT3dCUnRjV0hrZEJNcGFUa3ZQN0s2ZDk2WkN6enFrcDdLRjlKSHFXcUlIbGJTbXp6NHFHRkY2ZEF1elhuRmJQc0gwckZSLVRBRXJGYlNFaktR?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Nasdaq"
-        },
-        {
-          "title": "Eightco Holdings Inc. (ORBS) Reports $303M Treasury and Expanded ARK Engagement - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRnE1NmdITDZjazBNbFZ3REROUFFtd2lLV3VMek40c1VrTWt1TEo3WWo4RzhtTThqQzZxTm5oZVpKQTFyM2toWS1QVnZSWUx6cE42d0hxU3hxdzFBbXNJeUtUR0JWdzlRdkNMWjRxWmY0WWFMRE5Md1gxOUE2b3dGY0hhWTF1OFBDY1VDRERqa0NXWjAxUVpJc0F2N19kaGVEWG15SGMwV2NNcFB6OEZXX1FuRnZnRTBNTHJKS1RXVEQzTVJxR212Njk4M0RYZEZSRTNj?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "TradingView"
-        },
-        {
-          "title": "Eightco Holdings Inc. Enters Into Amended and Restated Master Services Agreement with ARK Capital Investments LLC - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWdZNEdYRXJkMEd1aVp6V1BncWRXa1BleHJINUtpUGxVX2dhT3ZxSkdZR3d1SGtfRmdndWVTQ3d4MTIzeldnYnRwUE03UlZWeW5WNWR1OFllbkZ6cWtHQkZLTEpxNVpQRmNFcFZEVHNYZjNTR1V6SEpldXZtMm83TW1aZWJDZVZTOE9HTGtQRzNraGRZZmg4a0Z0OWZUWnZKMlg4QUxXMFpfUmtMWW1BNHBDblRnVnYyamc?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Nasdaq"
-        },
-        {
-          "title": "Form 8K Eightco Holdings Inc For: 8 December By Investing.com - Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWhfbWtSNXJhbnUyN1JPLUlKUmxyTDBOelJDNXRzdk5fZ2tFQy1sNTBFNldpMEpSb3dLSU13SDB2c09IVVNsZ1FJZVJSVEtDcGFHRVFXUVA4b1VfMVRuamxWSFdnUTVwUVFMdXRMZFpTdHlSblBJazJ6bzcyeEduYXNpQmxOd1NERWt6S1ZucUdvcDVNb1Z4R3hySW43a19PZE1vV3VEZw?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Investing.com UK"
-        },
-        {
-          "title": "ORBS: Eightco Holdings Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdEJDM2xvTlFZWTVjemVHcjAybjlrVFB4Q21Uem5JYzRkcVZ0RU9XTnA2bENnNzhMbmFCUmRIdzVDdHhrSml1VmhMeFYzTWtkMUtkRjBaVnQybjM5bU50clAtVTV1RGNVSDdianFRZExyV1cxeTg3VGlPa3ZsUkgteWdycDUteHFpM0RWc01vMi1nSzJCRTFPdkhISGU1TnQzb18zaWdacGhZUzg?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Quantisnow"
-        }
-      ],
-      "news_flags": [],
-      "themes": [],
-      "timing": {
-        "label": "Recent \u2014 latest filing 7 days ago",
-        "cls": "mid"
-      },
-      "earnings_soon": false,
-      "legislation": [
-        {
-          "label": "Bills mentioning \u201cEightco\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Eightco&source=legislation"
-        },
-        {
-          "label": "Hearings mentioning \u201cEightco\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Eightco&source=committeemeetings"
-        },
-        {
-          "label": "Bills mentioning \u201cFinance Services\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Finance%20Services&source=legislation"
-        },
-        {
-          "label": "Hearings mentioning \u201cFinance Services\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Finance%20Services&source=committeemeetings"
-        }
-      ]
-    },
-    {
-      "ticker": "JBS",
-      "call": "WATCH",
-      "herd_pick": true,
-      "short_candidate": false,
-      "buy_score": 5.5,
-      "sell_score": 0.0,
-      "net_score": 5.5,
-      "distinct_buyers": 2,
-      "distinct_sellers": 0,
-      "evidence": [
-        "2026-12-01 DIRECTOR Batista Wesley Mendonca BUY $4,746,105",
-        "2026-12-01 DIRECTOR Batista Wesley Mendonca BUY $4,746,105",
-        "2026-12-01 DIRECTOR Batista Joesley Mendonca BUY $4,746,105",
-        "2026-12-01 DIRECTOR Batista Joesley Mendonca BUY $4,746,105"
-      ],
-      "company": {
-        "name": "JBS N.V.",
-        "industry": "Meat Packing Plants"
-      },
-      "trend": {
-        "dates": [
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08"
-        ],
-        "closes": [
-          12.02,
-          11.86,
-          12.08,
-          11.77,
-          12.29,
-          12.23,
-          12.4,
-          12.77,
-          12.38,
-          12.86,
-          12.64,
-          13.18,
-          12.95,
-          13.03
-        ]
-      },
-      "price_now": 13.03,
-      "price_at_signal": 12.38,
-      "pct_since_signal": 5.25,
-      "pct_14d": 8.4,
-      "deep": {
-        "recent_filings": [
-          {
-            "form": "8-K",
-            "date": "2026-12-01",
-            "summary": "Company unregistered share sale; other notable events; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026125494/ea0314137-8k_jbsnv.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-11-24",
-            "summary": "Company Reg FD disclosure (investor materials); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026123726/ea0313447-8k_jbsnv.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-11-19",
-            "summary": "Company Reg FD disclosure (investor materials); other notable events; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026122280/ea0312976-8k_jbs.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-11-09",
-            "summary": "Company unregistered share sale; Reg FD disclosure (investor materials); other notable events.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026117580/ea0311486-8k_jbs.htm"
-          },
-          {
-            "form": "10-Q",
-            "date": "2026-11-09",
-            "summary": "Quarterly report: unaudited quarterly financials.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000011/jbsay-20260930.htm"
-          }
-        ],
-        "about": ""
-      },
-      "actors": [
-        {
-          "name": "Batista Joesley Mendonca",
-          "kind": "DIRECTOR",
-          "note": "12 Form 4 filings on record since 2010; 1 buy of JBS in this tracker's ledger"
-        },
-        {
-          "name": "Batista Wesley Mendonca",
-          "kind": "DIRECTOR",
-          "note": "12 Form 4 filings on record since 2010; 1 buy of JBS in this tracker's ledger"
-        }
-      ],
-      "news": [
-        {
-          "title": "J&F S.A. Discloses Investment in JBS N.V. with 51.6% Stake - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVdHQkZaNlFua05uYm9KT0FTSEMwOXhUN3JxMFBZYUlHYlA0VWp6a0hNOXd4NUl0LWJQd01uWVVDeHB5NTlwZ09xTjgxWXRoY3hmWkVUZWxhejhvb2hQcVFpRDZLQmJlQ1M5cF9uZ0swM3FzNS1XejlLVG9MRnE1ZnhYMmJ3RnFRUGdyRXdhU0xZdjNyWjlKTGw2TDdzTlZ6RURRTGo0N29Md0lGT3IxcnluNkluWXRQ?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "TradingView"
-        },
-        {
-          "title": "JBS NV (Z98.SG) interactive stock chart - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RMzhEOTI0ODZxeEhNVWZEVFd0b3dyUW16bkl4ZTVCbGV0TnZxUzFvaktJR0JDYW5pRkMtc09JbS1EMGpENUtPbk05QmVSeW9GWlgtV3RSVGU1d3Fs?oc=5",
-          "date": "Fri, 04 Dec 2026",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "JBS - JBS NV Stock Price and Quote - Finviz",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE52RDlYN1pkUmRoMDU4X1lFeUlyY3RQQ1dNUmZENEFOLUZ3a05MVklqMWhxU2dQZHRlTVBxUmxvMTFpSWot?oc=5",
-          "date": "Wed, 27 May 2026",
-          "source": "Finviz"
-        },
-        {
-          "title": "JBS NV-A (NYSE:JBS) Falls After Q3 Profit Miss and Rising Leverage - ChartMill",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc01GRGk4MkZ3TVhJbkw4bzRac0MxZlBCX2E4V3BhMUN6TmlDWGZ1Mi03Um1KTWtfcDV3X0NyeVFzNkxYYTNtalpYRUtDaTEtbEo2VmR6TUJrbmdDNnNLZXVKYXQwS2ZDUEJHQjlWUmJBTF84WjR0eVNYQWZ1VGNTQ1ZYR0V5T2xMM2FEaWlQeHJTQzVFczdNcHVSaFZIT0dEaVdMaUNsZTdQaFVZYXpHdHJoWms?oc=5",
-          "date": "Tue, 10 Nov 2026",
-          "source": "ChartMill"
-        },
-        {
-          "title": "Batista brothers convert 241 million JBS shares into 10-vote stock - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFI1TGFON2w0dzVFdFR4WmxNNXlkN0lzcUxReDRIaVEydk5ZWFkzWF9zS3NYTEpwSVlxU1NIdC1zb3lNU3JISkJQVEJ0MFNySFhaNEJKZVdfcW5iVFRMX1FLQThfbHJDS1lEQlhxUTYyNF8zZmZzTGMyY0RyNDhPamVZOE9IcHVQS3pEN2pjcHY?oc=5",
-          "date": "Fri, 04 Dec 2026",
-          "source": "MLQ.ai"
-        }
-      ],
-      "news_flags": [],
-      "themes": [],
-      "timing": {
-        "label": "Recent \u2014 latest filing 8 days ago",
-        "cls": "mid"
-      },
-      "earnings_soon": false,
-      "legislation": [
-        {
-          "label": "Bills mentioning \u201cJBS N.V\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=JBS%20N.V&source=legislation"
-        },
-        {
-          "label": "Hearings mentioning \u201cJBS N.V\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=JBS%20N.V&source=committeemeetings"
-        },
-        {
-          "label": "Bills mentioning \u201cMeat Packing Plants\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Meat%20Packing%20Plants&source=legislation"
-        },
-        {
-          "label": "Hearings mentioning \u201cMeat Packing Plants\u201d",
-          "browse": true,
-          "url": "https://www.congress.gov/search?q=Meat%20Packing%20Plants&source=committeemeetings"
-        }
-      ]
-    },
-    {
-      "ticker": "ABTC",
-      "call": "WATCH",
-      "herd_pick": true,
-      "short_candidate": false,
-      "buy_score": 3.6,
-      "sell_score": 0.0,
-      "net_score": 3.6,
-      "distinct_buyers": 2,
-      "distinct_sellers": 0,
-      "evidence": [
-        "2026-12-02 OTHER Mateen Justin BUY $4,038,592",
-        "2026-12-02 OTHER Mateen Justin BUY $4,038,592",
-        "2026-12-02 OTHER Busch Richard BUY $269,082",
-        "2026-12-02 OTHER Busch Richard BUY $269,082"
-      ],
-      "company": {
-        "name": "American Bitcoin Corp.",
-        "industry": "Finance Services"
-      },
-      "trend": {
-        "dates": [
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08"
-        ],
-        "closes": [
-          4.08,
-          3.84,
-          3.5,
-          4.07,
-          3.67,
-          3.7,
-          3.81,
-          4.03,
-          5.83,
-          5.93,
-          5.01,
-          4.73,
-          4.92,
-          4.94
-        ]
-      },
-      "price_now": 4.94,
-      "price_at_signal": 5.93,
-      "pct_since_signal": -16.69,
-      "pct_14d": 21.08,
-      "deep": {
-        "recent_filings": [
-          {
-            "form": "8-K",
-            "date": "2026-12-01",
-            "summary": "Company entered a material agreement; terminated a material agreement; Reg FD disclosure (investor materials).",
-            "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-11-23",
-            "summary": "Company entered a material agreement; took on new debt or obligations; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526470893/abtc-20261118.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-11-04",
-            "summary": "Company announced results of operations (earnings); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526447441/abtc-20261104.htm"
-          },
-          {
-            "form": "10-Q",
-            "date": "2026-11-04",
-            "summary": "Quarterly report: unaudited quarterly financials.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526447413/abtc-20260930.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-08-03",
-            "summary": "Company executive/director departure or appointment; exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526329645/abtc-20260730.htm"
-          }
-        ],
-        "about": ""
-      },
-      "actors": [
-        {
-          "name": "Mateen Justin",
-          "kind": "OTHER",
-          "note": "9 Form 4 filings on record since 2017; 3 buys of ABTC in this tracker's ledger"
-        },
-        {
-          "name": "Busch Richard",
-          "kind": "OTHER",
-          "note": "9 Form 4 filings on record since 2025; 1 buy of ABTC in this tracker's ledger"
-        }
-      ],
-      "news": [
-        {
-          "title": "Justin Mateen Discloses 6.1% Stake in American Bitcoin Corp. - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVowNnNOai1KU09yX29kbngwcnlWOUx3ZXYyNmxuRm5CUW4xMVFfRzMyLWZlay1VRlY0V2lacWtuQzRFY0J6ODZ1V3pxbWtXTHJtTy1lSDl3dlA2d3lkVVBMWnJsVUZRRDlKNUxUT1RmQWJQMHNmcnZlY0I2ZU5wSngyWDc3dHNJZ0YzNDZBdTdQTTN3bjFjSllMSjRwcU5naXV5X0VvU3ItRnlsdFBxZEhMWEdITlBRVFYydA?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "TradingView"
-        },
-        {
-          "title": "American Bitcoin Corp. R (0IF0.HM) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fZVp1RkZQUHU2N0k3eXZoZ3VpVVdFZ2VGTWRtXzlqTk1CS1Rkd0lxbXlMZWNQUUx3LXZQSFVyQWZ3M1NncU1JcnhtaTIxZmF6cVplUkZoR3R4SXVjSEZVWUF5dlIxQQ?oc=5",
-          "date": "Wed, 02 Dec 2026",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5",
-          "date": "Tue, 01 Dec 2026",
-          "source": "Reuters"
-        },
-        {
-          "title": "Justin Mateen buys $2.1M in American Bitcoin shares - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRGVsRWQ4U1p0ZEdjTzJzaFBCOFdoUGFqNHhnSzB3QkVNX3RVVVlnTVNMVmdEVXU1SXZ6ZEFOSlQ5Wm85THNrQTUzMTEyZFZWMTBCNTl4QmxhdXhyaEpGT2lJdXByUkNQLXVfZ1lkdVd0dEVPeXpHS051TjNfdWpncXJqREQ0LVV6RDZJWHlBQUlCZjNyVDNXanZiZndzNDJ5NzMtaHcwbnJad0ZjQWh1cE5jaks?oc=5",
-          "date": "Tue, 08 Dec 2026",
+          "title": "Ares Management LLC, director, buys $390,403 of Claritev Corp stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbEI3QjJkZWhrNmRTcFFPdTFXWG9KVHVZU280TVdZOTk2QnlNNHNoQzZLSFRlX3ZJR29zVTNDX25FbHJRVVkyYjFFN1E2V2JGNVg4WWN0NGZtMVZ1YzY5cUZTTXNKR0haSDNqa3AwYjdmNlRqUzRJSVE2eGNuV1NjNXd3cWJtZ2d4TTZVbmVneXFzV2EtSF9DTUI4OGpHNTAwVkhmMHFIb0J4eV9TMXQ0dFF4anNzZkpQZWVZVWdFMUhuZUFGOUZn?oc=5",
+          "date": "Mon, 16 Nov 2026",
           "source": "Investing.com"
-        },
-        {
-          "title": "Analysts Are Bullish on These Financial Stocks: KKR & Co (KKR), American Bitcoin Corp (ABTC) - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTy1neDFWMmJOQ3g2cmFlYzQxQjR6T1IwZVVBdnlsVnVnQ3NyUEJwU1FKb0NyMVRDQ0dGeEc5NHdPbGlxb0x4NkhZWExpUEs4SHdYMHI5Qm1zWkVEcDVWNDBINjNDME9pd0Q3VlFyR2hkNjZrZ1JqSnNxWHNscHJ2SHozSjNSQWpwalZLSllUb0RYN2FjQ2xTNWc4UnBnTzFYRWk5NTlBa2hkVm94OXZBZ3d4TnNxOENqdU84WE01MVBvY2o5LV81QmU3REVkamRtQlRYZHMxNW1ZRlZ6bi1seUg1RXlNbEtVVFBwOXE3Unp0SnBXMmlrRVBCbVJDNFk2?oc=5",
-          "date": "Thu, 03 Dec 2026",
-          "source": "The Globe and Mail"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 7 days ago",
+        "label": "Recent \u2014 latest filing 8 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
       "legislation": [
         {
-          "label": "Bills mentioning \u201cAmerican Bitcoin\u201d",
+          "label": "Bills mentioning \u201cClaritev\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=American%20Bitcoin&source=legislation"
+          "url": "https://www.congress.gov/search?q=Claritev&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cAmerican Bitcoin\u201d",
+          "label": "Hearings mentioning \u201cClaritev\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=American%20Bitcoin&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=Claritev&source=committeemeetings"
         },
         {
-          "label": "Bills mentioning \u201cFinance Services\u201d",
+          "label": "Bills mentioning \u201cServices-Business Services, NEC\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Finance%20Services&source=legislation"
+          "url": "https://www.congress.gov/search?q=Services-Business%20Services%2C%20NEC&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cFinance Services\u201d",
+          "label": "Hearings mentioning \u201cServices-Business Services, NEC\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Finance%20Services&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=Services-Business%20Services%2C%20NEC&source=committeemeetings"
         }
       ]
     }

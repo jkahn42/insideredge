@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InsiderEdge — Thursday, December 10, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1F7F3;--card:#FFFFFF;--ink:#183B31;--mut:#5F7A6E;
+--line:#DCE8DF;--brand:#0E8F6E;--buy:#17A374;--sell:#E15A72;
+--watch:#CE8A1B}
+@media (prefers-color-scheme:dark){
+:root{--bg:#0E1F1A;--card:#163028;--ink:#E9F2EC;--mut:#93AC9F;
+--line:#25443A;--brand:#4FC79E;--buy:#3BC48F;--sell:#F2848F;--watch:#E4B45C}
+.card,.kpi,.panel{box-shadow:0 1px 2px rgba(0,0,0,.28),0 10px 28px rgba(0,0,0,.24)}
+body{-webkit-font-smoothing:antialiased}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);
+font:15.5px/1.6 Nunito,system-ui,sans-serif;padding:1.1rem;
+-webkit-font-smoothing:antialiased}
+.wrap{max-width:1060px;margin:0 auto}
+.masthead{display:flex;align-items:center;gap:.8rem;padding:.4rem 0 1.1rem}
+.logo{font:700 1.35rem 'Quicksand',sans-serif;letter-spacing:-.02em}
+.logo b{color:var(--brand)}
+.date{color:var(--mut);font-size:.85rem}
+.arch{margin-left:auto;font-size:.82rem;font-weight:600;color:var(--brand);
+text-decoration:none;background:color-mix(in srgb,var(--brand) 10%,var(--card));
+padding:.4rem .8rem;border-radius:999px}
+.num{font-family:'Quicksand',sans-serif;font-variant-numeric:tabular-nums}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+gap:.7rem;margin-bottom:1.4rem}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:20px;
+padding:.85rem 1rem;display:flex;flex-direction:column;gap:.1rem;
+box-shadow:0 1px 2px rgba(23,32,43,.05)}
+.kpi .big{font-size:1.7rem;font-weight:700;color:var(--c)}
+.kpi .lbl{color:var(--mut);font-size:.76rem;text-transform:uppercase;
+letter-spacing:.07em;font-weight:600}
+section{margin:0 0 1.8rem}
+h2{font:700 1.02rem 'Quicksand',sans-serif;margin:0 0 .8rem;
+letter-spacing:-.01em}
+.cnt{color:var(--mut);font-weight:500;font-size:.9rem}
+.grid{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;
+box-shadow:0 1px 2px rgba(23,32,43,.05),0 10px 28px rgba(23,32,43,.05);
+overflow:hidden}
+.head{display:flex;align-items:center;gap:.7rem;padding:.85rem 1rem;
+background:color-mix(in srgb,var(--c) 7%,var(--card));
+border-bottom:1px solid color-mix(in srgb,var(--c) 18%,var(--line))}
+.pill{background:var(--c);color:#fff;font:700 .72rem Nunito;
+padding:.28rem .65rem;border-radius:999px;white-space:nowrap}
+.title{display:flex;flex-direction:column;min-width:0}
+.tk{font:700 1.12rem 'Quicksand',sans-serif;letter-spacing:-.01em}
+.co{color:var(--mut);font-size:.78rem;white-space:nowrap;overflow:hidden;
+text-overflow:ellipsis}
+.net{margin-left:auto;color:var(--mut);font-size:.82rem}
+.body{padding:.95rem 1rem 1.05rem}
+.ind{font-size:.78rem;margin-bottom:.35rem}
+.about{font-size:.85rem;color:color-mix(in srgb,var(--ink) 82%,var(--mut));margin:.2rem 0 .65rem}
+.stats{display:flex;gap:1.15rem;flex-wrap:wrap;margin:.4rem 0 .5rem}
+.stat{display:flex;flex-direction:column;gap:.05rem}
+.lbl{font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;
+color:var(--mut);font-weight:600}
+.val{font-size:.98rem;font-weight:500}
+.up{color:var(--buy)}.dn{color:var(--sell)}
+.spark{width:100%;height:52px;margin:.25rem 0;display:block}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{font:700 .72rem Nunito;padding:.3rem .6rem;border-radius:999px}
+.chip-short{background:color-mix(in srgb,var(--sell) 12%,var(--card));color:var(--sell)}
+.chip-earn{background:color-mix(in srgb,var(--watch) 14%,var(--card));color:var(--watch)}
+.meta{font-size:.8rem;margin:.45rem 0 .1rem}
+.mut{color:var(--mut)}
+.tiny{font-size:.73rem;margin-top:.3rem}
+.btns{display:flex;gap:.5rem;margin:.7rem 0 .1rem;flex-wrap:wrap}
+.btn{font:800 .84rem Nunito;text-decoration:none;padding:.55rem 1rem;
+border-radius:14px;flex:1;text-align:center;min-width:96px}
+.bt-buy{background:color-mix(in srgb,var(--buy) 13%,var(--card));color:var(--buy)}
+.bt-sell{background:color-mix(in srgb,var(--sell) 12%,var(--card));color:var(--sell)}
+.bt-skip{background:color-mix(in srgb,var(--mut) 12%,var(--card));color:var(--mut)}
+.bt-ask{background:var(--brand);color:#fff}
+.browse-head{margin-top:.55rem;text-transform:uppercase;letter-spacing:.07em;
+font-size:.66rem;font-weight:700;list-style:none}
+.browse a{font-weight:400;font-size:.8rem;color:var(--mut)}
+.chartpanel{margin-bottom:1rem}
+.bigchart{width:100%;height:auto;display:block}
+.legend{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.5rem;font-size:.82rem}
+.lg{display:inline-flex;align-items:center;gap:.35rem}
+.lg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.chip-herd{background:color-mix(in srgb,var(--brand) 9%,var(--card));
+color:var(--brand);border:1px dashed color-mix(in srgb,var(--brand) 45%,var(--card))}
+.mtk{color:var(--brand);font-weight:700;text-decoration:none}
+html{scroll-behavior:smooth}
+.chip-theme{background:color-mix(in srgb,var(--brand) 12%,var(--card));color:var(--brand)}
+.mrow{margin:.55rem 0}
+.mtop{display:flex;justify-content:space-between;gap:.8rem;align-items:baseline;flex-wrap:wrap}
+.mname{font-weight:700;font-size:.9rem}
+.chip-fresh{background:color-mix(in srgb,var(--buy) 13%,var(--card));color:var(--buy)}
+.chip-mid{background:color-mix(in srgb,var(--watch) 14%,var(--card));color:var(--watch)}
+.chip-spent{background:color-mix(in srgb,var(--mut) 14%,var(--card));color:var(--mut)}
+.chip-news{background:color-mix(in srgb,var(--sell) 10%,var(--card));
+color:var(--sell);border:1px dashed color-mix(in srgb,var(--sell) 45%,var(--card))}
+.btn:focus-visible,summary:focus-visible{outline:2px solid var(--brand);
+outline-offset:2px}
+details{border-top:1px solid var(--line);margin-top:.7rem;padding-top:.6rem}
+summary{cursor:pointer;font-size:.86rem;font-weight:600;color:var(--brand);
+list-style:none;display:flex;align-items:center;gap:.4rem}
+summary::before{content:"›";display:inline-block;transition:transform .15s;
+font-size:1rem;color:var(--mut)}
+details[open] summary::before{transform:rotate(90deg)}
+.mono li{font-family:'Quicksand',sans-serif;font-size:.76rem;margin:.3rem 0}
+.mono,.list{margin:.5rem 0 0 1.15rem;font-size:.83rem;padding:0}
+.list li{margin:.4rem 0}
+.list a{color:var(--ink);font-weight:500}
+.empty{padding:.4rem 0}
+.banner{background:color-mix(in srgb,var(--watch) 12%,var(--card));
+border:1px solid color-mix(in srgb,var(--watch) 40%,var(--card));border-radius:14px;
+padding:.75rem 1rem;color:color-mix(in srgb,var(--watch) 70%,var(--ink));font-size:.88rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;
+padding:1rem 1.1rem;box-shadow:0 1px 2px rgba(23,32,43,.05)}
+.verdict{font-size:.92rem;margin-bottom:.7rem}
+.tablewrap{overflow-x:auto}
+.sc{width:100%;border-collapse:collapse;font-size:.82rem}
+.sc th{text-align:left;color:var(--mut);font-weight:600;font-size:.68rem;
+text-transform:uppercase;letter-spacing:.07em;padding:.35rem .55rem;
+border-bottom:1px solid var(--line)}
+.sc td{padding:.42rem .55rem;border-bottom:1px solid var(--line)}
+.tkr{font-weight:600}
+.prog{height:6px;background:color-mix(in srgb,var(--mut) 12%,var(--card));border-radius:999px;margin:.2rem 0 .6rem;
+overflow:hidden}
+.prog i{display:block;height:100%;background:var(--c);border-radius:999px}
+.slim .body{padding-top:.7rem}
+footer{border-top:1px solid var(--line);padding-top:1rem;margin-top:1.5rem;
+color:var(--mut);font-size:.76rem}
+@media (prefers-reduced-motion:no-preference){
+.card{transition:box-shadow .18s,transform .18s}
+.card:hover{box-shadow:0 2px 4px rgba(23,32,43,.06),0 16px 36px rgba(23,32,43,.09)}}
+</style></head><body><div class="wrap">
+<header class="masthead"><span class="logo">Insider<b>Edge</b></span>
+<span class="date">Thursday, December 10, 2026 · 3 hidden by your not-interested list</span>
+<a class="arch" href="archive/">Archive</a></header>
+<div class="strip"><div class="kpi" style="--c:#17A374"><span class="num big">0</span><span class="lbl">buy</span></div><div class="kpi" style="--c:#E15A72"><span class="num big">0</span><span class="lbl">sell / avoid</span></div><div class="kpi" style="--c:#CE8A1B"><span class="num big">5</span><span class="lbl">watchlist</span></div><div class="kpi" style="--c:var(--brand)"><span class="num big">27.3%</span><span class="lbl">beat SPY</span></div></div><section><h2>Where insiders are herding</h2><div class="panel"><p class="mut tiny" style="margin-bottom:.6rem">Industries with the heaviest unplanned insider cluster-buying this window — bottom-up trend detection from the people who know first.</p><div class="mrow"><div class="mtop"><span class="mname">Real Estate Investment Trusts</span><span class="mut tiny">3 distinct buyers · <a class="mtk" href="#c-XRN">XRN</a></span></div><div class="prog"><i style="width:100%;background:var(--brand)"></i></div></div></div></section><section><h2>Buy signals <span class="cnt">0</span></h2><div class="grid"><p class="mut empty">No names met the threshold today. Sitting out is a position.</p></div></section><section><h2>Sell / avoid <span class="cnt">0</span></h2><div class="grid"><p class="mut empty">No names met the threshold today. Sitting out is a position.</p></div></section><section><h2>Watchlist <span class="cnt">5</span></h2><div class="grid">
+<article class="card" id="c-MSI" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">MSI</span>
+      <span class="co">Motorola Solutions, Inc.</span></div>
+    <span class="net num">net -60.0</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Radio &amp; Tv Broadcasting &amp; Communications Equipment</p>
+    <p class="about">Motorola Solutions, Inc., is an American technology company that provides safety and security products and services. Headquartered in Chicago, Illinois, the company provides critical communications, video security, and command center technologies, used by public safety agencies and enterprises. It was formed in 2011 by the division of Motorola, Inc., and is its legal successor; the former company&#x27;s mobile phone divis</p>
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$550.51</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$565.67</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num dn">-2.7%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+5.5%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g22689" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,44.5 15.4,46.0 30.8,37.7 46.2,37.6 61.5,28.2 76.9,24.9 92.3,23.3 107.7,23.8 123.1,11.9 138.5,7.1 153.8,6.0 169.2,16.5 184.6,17.7 200.0,20.1 200,52" fill="url(#g22689)"/><polyline points="0.0,44.5 15.4,46.0 30.8,37.7 46.2,37.6 61.5,28.2 76.9,24.9 92.3,23.3 107.7,23.8 123.1,11.9 138.5,7.1 153.8,6.0 169.2,16.5 184.6,17.7 200.0,20.1" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 7 days ago</span></div>
+    <p class="mut meta">0 buyer(s) · 1 seller(s) · score 0.0 / 60.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+MSI&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+MSI&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20MSI%20%28Motorola%20Solutions%2C%20Inc.%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%280%20buyers%2C%201%20sellers%2C%20net%20score%20-60.0%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+MSI&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yNDhXRzVST0hiQVJVeUZGdzBZWHEyTWZYcnFXSE5DczRNSTVQQ2F0SkNfUEdlWW5oeFBoT1ppck1ROXR6X0hVRzFhUThJNFVT?oc=5" target="_blank" rel="noopener">Motorola Solutions, Inc. (MSI) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada</a><div class="mut tiny">Yahoo! Finance Canada · Mon, 07 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjRyTXAteW1DdUM4LUJzUkZkbkxpMVVLUkN2S1l3RUppc0doUVI4d1hGSG9SMlRUOXpsNlRiZ1U5QU4wNUJTRnpaTHhnTFZweUI3SzQ3SzFGd1UyVVhKN2t1d1RVeU05NHp0WnlQQVRndWNPc3RteVoyb2NVVHdNS0FQOGUxeDdteGU0Y3dMNW80d0dTY3FNMW5OSUFoVDhaaExRbG9WRDhOQ3NuOTI4cEVMRnQwWmJNMmhNcURQT3BPdHBWQUxfSzI5eGxTSUZCcktWVA?oc=5" target="_blank" rel="noopener">Motorola Solutions Inc. stock outperforms competitors despite losses on the day - MarketWatch</a><div class="mut tiny">MarketWatch · Mon, 07 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySjdtc2RZSWc2UVlqVEdNU2pheDhmQzlIck5oVzJtUUZzSk9vcnpUS085UnBYQy1COC01dF9EY0tUV25ERUQ0?oc=5" target="_blank" rel="noopener">Motorola Solutions Stock Price Forecast. Should You Buy MSI? - StockInvest.us</a><div class="mut tiny">StockInvest.us · Fri, 04 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFFsaEpxcUlPZ1dMa2ZHSWFpSHgzelZqdllOWWVlVVNMSnAxNjl2NmZQTmZDTTBwc3Y1dTdoRHVUX2h5M1F4VDZqS3BwVUZGUTNuMXNiYXRlLUM4amhic1J1eVY2OU5MNU1CZllZR0VKZlZYN0JkZGY5bmpXMnplbVJRQWxaeXZ1cWFBQ1BnT2F0ekRJZ0o1ZUFIMGF0NEtfZlRObDY2d0pGdlA3VlppQzR6aGQ2Mkc2RkotT3hieFZJNVpJWXU1eGN3?oc=5" target="_blank" rel="noopener">How Is Motorola Solutions’ Stock Performance Compared to Other Telecommunication Stocks - Barchart.com</a><div class="mut tiny">Barchart.com · Mon, 07 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE10M3BsYndRb2tKV3p3NEhnaVFWN3pHenRLQ3NIMmcxamdJcUdkVVRCTHNSU0txX3B1UUJDbWRIRkNlTlpxeTNTYzhkQzcxSmM?oc=5" target="_blank" rel="noopener">Motorola Solutions New (MSI) Stock Chart - StockTitan</a><div class="mut tiny">StockTitan · Wed, 09 Dec 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-03 CEO BROWN GREGORY Q SELL $942,096</li><li>2026-12-03 CEO BROWN GREGORY Q SELL $942,096</li><li>2026-12-03 CEO BROWN GREGORY Q SELL $694,520</li><li>2026-12-03 CEO BROWN GREGORY Q SELL $694,520</li><li>2026-12-03 CEO BROWN GREGORY Q SELL $673,574</li><li>2026-12-03 CEO BROWN GREGORY Q SELL $673,574</li><li>2026-12-03 CEO BROWN GREGORY Q SELL $5,508,761</li><li>2026-12-03 CEO BROWN GREGORY Q SELL $5,508,761</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">1</span></summary>
+      <ul class="list"><li><b>BROWN GREGORY Q</b> <span class="mut">(CEO)</span><div class="mut tiny">218 Form 4 filings on record since 2003; 95 sales of MSI in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li class="mut">None fetched.</li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Motorola%20Solutions&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Motorola Solutions”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Motorola%20Solutions&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Motorola Solutions”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Radio%20%26%20Tv%20Broadcasting%20%26%20Communications%20Equipment&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Radio &amp; Tv Broadcasting &amp; Communications Equipment”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Radio%20%26%20Tv%20Broadcasting%20%26%20Communications%20Equipment&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Radio &amp; Tv Broadcasting &amp; Communications Equipment”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-TEAM" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">TEAM</span>
+      <span class="co">Atlassian Corp</span></div>
+    <span class="net num">net +58.3</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Services-Prepackaged Software</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$133.59</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$142.33</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num dn">-6.1%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+0.4%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g15229" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,46.0 15.4,41.0 30.8,26.0 46.2,22.2 61.5,11.3 76.9,6.5 92.3,9.5 107.7,6.0 123.1,10.1 138.5,17.6 153.8,35.5 169.2,44.9 184.6,26.1 200.0,44.2 200,52" fill="url(#g15229)"/><polyline points="0.0,46.0 15.4,41.0 30.8,26.0 46.2,22.2 61.5,11.3 76.9,6.5 92.3,9.5 107.7,6.0 123.1,10.1 138.5,17.6 153.8,35.5 169.2,44.9 184.6,26.1 200.0,44.2" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 7 days ago</span></div>
+    <p class="mut meta">1 buyer(s) · 1 seller(s) · score 60.0 / 1.7</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+TEAM&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+TEAM&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20TEAM%20%28Atlassian%20Corp%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%281%20buyers%2C%201%20sellers%2C%20net%20score%20%2B58.3%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+TEAM&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE03WUo2ZkZlb1k2anR6eDEyZEE4Nzc1N2J4Ry1xT1ByZEZmalVQcHRIZlh5NWEyZ0ZkS0VWcm0xWDM4a0hXWE9QcU5IYjBQYzBvSzRYTHJKSGppcXhTQUFPMjJBQjF1dU5GOHp3Tl9wWUJUYlNmZEgxU2F0cjQ?oc=5" target="_blank" rel="noopener">Atlassian Stock Surges 30% After Earnings. So Much for the Software Slump. - Barron&#x27;s</a><div class="mut tiny">Barron&#x27;s · Fri, 07 Aug 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIdlhDNHJ5ajB2ZTNXSmg5dFRzVEQ1ei1aSlpCY0U1YXotdjJ1TWZ1RjdGWGd1a0psNE1DcGc0SDhrN1p1N1E?oc=5" target="_blank" rel="noopener">TEAM - Atlassian Corp Stock Price and Quote - Finviz</a><div class="mut tiny">Finviz · Wed, 27 May 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFFOYUZlbkxoZjJ0TXg5dU5BLUhIWDNTdU5Hb05JeHRKVUhCakFBMFRTOVdtVTV1Ni0tZXk4V1A5UWs4d0RSQ3VSREx0R1ZGNUJOdTgyckJ0bkhWLTNPV0ZDYkJzMmdaUXZoQ2IxeFFaUTFYcDZBdE1ZeDVwV0hVOElpU21FaGs0OXB6VzZOdzBERzZEMGdZS3N1aTVweVd6LU1JUW1VWHlrTnp4?oc=5" target="_blank" rel="noopener">Atlassian (TEAM) director Farquhar reports 10,574 shares sold at average prices from $136.20 to $143.11. - StockTitan</a><div class="mut tiny">StockTitan · Mon, 07 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQcm1LTWVzaEFwUXZvd3Vqb3R1dE9wN19oQWpKdEpWZGlVTGlZQnBubG5ZSDJyX1VVbWdFMVdsbzg0SmswT0V5UU1XakFaakVrZWNZN2R3dW1OV2NtQU5TR0oyWUNFQjlOR1F1UUx1OG5OUU02RXZ5bW04VlpPZzQteFJkYWtpTklNck4yZFNGNUp3OWpkcllreWtfZWVrRzY5amZudW4zTWNmRWFTNnQzQkFicnNKNGNIVUVkdnptRjhNczg5?oc=5" target="_blank" rel="noopener">Atlassian shares fall 17% as slower subscription growth forecast overshadows earnings beat - SiliconANGLE</a><div class="mut tiny">SiliconANGLE · Thu, 05 Nov 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPblRJRjRpTTBFTFJKWVUwUTVDMXloNDlKdXdkNTdFM1lrczU4V1hpNTBVRVRfTjZxTjItMnJreU5wXy1oY2VZRlkwVF9UYmdOTVFaYWJkYVl1aXNzMWFwN0paOXdyWU1ta1hvRk9ZQlBlbkF2VWpSczZ4eTJTdG84bjk0R1VOVVRUcW9BMEZaSmtETjJ1RW5tRWYtNTVmRTA?oc=5" target="_blank" rel="noopener">Why Is Atlassian Stock Sinking Friday? - Benzinga</a><div class="mut tiny">Benzinga · Fri, 06 Nov 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-03 OTHER Farquhar Scott SELL $832,170 (10b5-1 planned sale — discounted)</li><li>2026-12-03 OTHER Farquhar Scott SELL $832,170 (10b5-1 planned sale — discounted)</li><li>2026-12-03 OTHER Farquhar Scott SELL $266,512 (10b5-1 planned sale — discounted)</li><li>2026-12-03 OTHER Farquhar Scott SELL $266,512 (10b5-1 planned sale — discounted)</li><li>2026-12-03 OTHER Farquhar Scott SELL $151,631 (10b5-1 planned sale — discounted)</li><li>2026-12-03 OTHER Farquhar Scott SELL $151,631 (10b5-1 planned sale — discounted)</li><li>2026-12-03 OTHER Farquhar Scott SELL $125,008 (10b5-1 planned sale — discounted)</li><li>2026-12-03 OTHER Farquhar Scott SELL $125,008 (10b5-1 planned sale — discounted)</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">2</span></summary>
+      <ul class="list"><li><b>Cannon-Brookes Michael</b> <span class="mut">(CEO)</span><div class="mut tiny">874 Form 4 filings on record since 2016; 89 buys of TEAM in this tracker&#x27;s ledger</div></li><li><b>Farquhar Scott</b> <span class="mut">(OTHER)</span><div class="mut tiny">860 Form 4 filings on record since 2016; 5 sales of TEAM in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li><a href="https://www.sec.gov/Archives/edgar/data/1650372/000165037226000056/team-20261201.htm" target="_blank" rel="noopener">8-K · 2026-12-03</a><div class="mut tiny">Company shareholder vote results.</div></li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Atlassian&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Atlassian”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Atlassian&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Atlassian”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Prepackaged%20Software&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Services-Prepackaged Software”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Prepackaged%20Software&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Services-Prepackaged Software”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-PLBY" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">PLBY</span>
+      <span class="co">Playboy, Inc.</span></div>
+    <span class="net num">net +48.8</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Retail-Miscellaneous Retail</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$1.36</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$1.26</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num up">+7.9%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+16.2%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g55507" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,40.5 15.4,46.0 30.8,43.2 46.2,43.2 61.5,43.2 76.9,22.6 92.3,6.0 107.7,11.5 123.1,23.2 138.5,28.1 153.8,32.2 169.2,21.2 184.6,36.3 200.0,14.3 200,52" fill="url(#g55507)"/><polyline points="0.0,40.5 15.4,46.0 30.8,43.2 46.2,43.2 61.5,43.2 76.9,22.6 92.3,6.0 107.7,11.5 123.1,23.2 138.5,28.1 153.8,32.2 169.2,21.2 184.6,36.3 200.0,14.3" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 6 days ago</span></div>
+    <p class="mut meta">1 buyer(s) · 0 seller(s) · score 48.8 / 0.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+PLBY&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+PLBY&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20PLBY%20%28Playboy%2C%20Inc.%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%281%20buyers%2C%200%20sellers%2C%20net%20score%20%2B48.8%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+PLBY&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPakVGV081a1JmY3hKcVUyc09qZS1qU1hXcU5EWlRieU05UWpFRDFPY3pIbnN6V19UamFOV29pcXMwTjdVZF9oNW8yMkNDdnBmal9XSkxvV3JDZnNfM1JldkNMR1BiRlpJQURvWm9Zd2dTX0VvM0NKSEFrZExOTVJSUXdORkNTN2VWRGt5SWtiZnhhV3NNMGxKU2VJZmM?oc=5" target="_blank" rel="noopener">Is It Too Late To Consider Buying Playboy, Inc. (NASDAQ:PLBY)? - Yahoo Finance</a><div class="mut tiny">Yahoo Finance · Wed, 06 May 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPVlBkTzJqbVBPOW9MMl9Ba0tYQ2pPWGNfRVpwVktkRGR1UXVwX1Z3TFNEREtRa3M5X0V6U3dvMVNCSEhucjhBNG9Yek1JVHFoRG1hRlUwUGxYdzE5eGE0dlE5NWZtbmV0bjdFUzlXSnI3WVQyeVpKYXVWZDM1bjF0RHItRDZhamROMG8zV1JUSTh0dW1lSF9feHNfZU42UQ?oc=5" target="_blank" rel="noopener">Playboy: Management And Licensee Risks Are Still Too Much - Seeking Alpha</a><div class="mut tiny">Seeking Alpha · Sat, 03 Oct 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNV1dLSThFRFlRdnp2Rl9lSzJZMkxkbzFubE5hLWdMQ1FfRmJfbmVxejJJeDhyTWprcVQxOHJYSEhmdFhNcXFCTVNwRm04ejdXV1AwelByUDFqRXd4NjhXTHV4NXpNZUlaNWdvbHlaWVAwYm1rZW00c2p6b1AxYUFCSUg4MjJGcnlkeFZRSV9yUkZ1NFVqZld1bzE1am5LNDgxRmVpZmlJS0VXOGZ0RXkxQ0lHdUpDWDJQLV9oZVhMUQ?oc=5" target="_blank" rel="noopener">Docler Holding, Playboy director, buys $704,121 in PLBY stock - Investing.com</a><div class="mut tiny">Investing.com · Sat, 21 Nov 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wdFdoRFZSZmlTZXYydldBWGFhdFpOSGxmS014UGRtazk5Rmk3WmF6WFpOSGZib2JYX2E2MW83cHNBRFU2aEE?oc=5" target="_blank" rel="noopener">PLBY - Playboy Inc Stock Price and Quote - Finviz</a><div class="mut tiny">Finviz · Tue, 26 May 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXloU09KYm5RZmNjdTVBNXhUeXpkYXdFUm1XNU1VYWgwUTMweHhOd1hDTE8xRHNSeVB6OUt0ZnVWWjBnd3p2ZS00V0JsNGtYcmlHWHhBQTV6MzMtQkFfbld4NmtmZ2tzOTBFempuM0VfSHdhWW42SFVCcGlTVUl2SDF6U2RfaUxFM0R0a0RNLUYyVml0YlB6ejZBWVZ1ZTFuS0xIOGMzSFhxNV8xTmxjOG1WVmxwMjBTa0pSdFd3?oc=5" target="_blank" rel="noopener">One investor and three entities report shared voting power over nearly 24 million Playboy (PLBY) shares. - Stock Titan</a><div class="mut tiny">Stock Titan · Fri, 04 Dec 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257</li><li>2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257</li><li>2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257</li><li>2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257</li><li>2026-12-04 DIRECTOR Docler Holding S.a r.l. BUY $516,257</li><li>2026-12-03 DIRECTOR Docler Holding S.a r.l. BUY $527,190</li><li>2026-12-03 DIRECTOR Docler Holding S.a r.l. BUY $527,190</li><li>2026-12-03 DIRECTOR Docler Holding S.a r.l. BUY $527,190</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">1</span></summary>
+      <ul class="list"><li><b>Docler Holding S.a r.l.</b> <span class="mut">(DIRECTOR)</span><div class="mut tiny">8 Form 4 filings on record since 2024; 17 buys of PLBY in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li><a href="https://www.sec.gov/Archives/edgar/data/1803914/000162828026071130/ply-20260930.htm" target="_blank" rel="noopener">10-Q · 2026-11-05</a><div class="mut tiny">Quarterly report: unaudited quarterly financials.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1803914/000162828026071091/ply-20261105.htm" target="_blank" rel="noopener">8-K · 2026-11-05</a><div class="mut tiny">Company announced results of operations (earnings); exhibits/financial statements attached.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1803914/000162828026067885/ply-20261026.htm" target="_blank" rel="noopener">8-K · 2026-10-28</a><div class="mut tiny">Company entered a material agreement; exhibits/financial statements attached.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1803914/000162828026055279/ply-20260630.htm" target="_blank" rel="noopener">10-Q · 2026-08-10</a><div class="mut tiny">Quarterly report: unaudited quarterly financials.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1803914/000162828026055251/ply-20260810.htm" target="_blank" rel="noopener">8-K · 2026-08-10</a><div class="mut tiny">Company announced results of operations (earnings); exhibits/financial statements attached.</div></li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Playboy&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Playboy”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Playboy&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Playboy”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Retail-Miscellaneous%20Retail&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Retail-Miscellaneous Retail”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Retail-Miscellaneous%20Retail&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Retail-Miscellaneous Retail”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-XRN" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">XRN</span>
+      <span class="co">Chiron Real Estate Inc.</span></div>
+    <span class="net num">net +41.4</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Real Estate Investment Trusts</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$32.32</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$32.75</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num dn">-1.3%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+25.8%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g77241" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,44.8 15.4,46.0 30.8,44.7 46.2,38.3 61.5,36.4 76.9,36.3 92.3,16.1 107.7,16.2 123.1,9.3 138.5,6.0 153.8,11.0 169.2,6.5 184.6,6.8 200.0,11.4 200,52" fill="url(#g77241)"/><polyline points="0.0,44.8 15.4,46.0 30.8,44.7 46.2,38.3 61.5,36.4 76.9,36.3 92.3,16.1 107.7,16.2 123.1,9.3 138.5,6.0 153.8,11.0 169.2,6.5 184.6,6.8 200.0,11.4" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 6 days ago</span><span class="chip chip-news">⚠ News: analyst downgrade</span></div>
+    <p class="mut meta">3 buyer(s) · 0 seller(s) · score 41.4 / 0.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+XRN&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+XRN&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20XRN%20%28Chiron%20Real%20Estate%20Inc.%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%283%20buyers%2C%200%20sellers%2C%20net%20score%20%2B41.4%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+XRN&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVEZPXzlsa05ZOXcwUGhpa0gtakJsNzRaTGsxRG0yellrdDlFdnhuNGdfQ0haM25lYUVGVV9ValhxZXM3djdhUTNhODNvcnBHOHo2QXc0VVc5ZnNqYTU1SWhYeG8?oc=5" target="_blank" rel="noopener">Chiron Real Estate Inc. XRN Stock Forecast &amp; Price Target - Yahoo Finance</a><div class="mut tiny">Yahoo Finance · Tue, 08 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdFZyT1QtQzdHd09RZWFhZzBYSDh3em1BN0pWaHlHZVRyLU9vTU5tazB0SGswTXNWQ1A4N3JWb2FZeXY1NUZDRVpDUC05N2R0T3EybWp1a2d0dXIzd3Z1Ul9XT3VIMnc0c0hIeVJJZzlDRk4yQXI4U1hhVkg0UjREeGF3TTNpS3ZiYXVqQ2tGSjBJSUw3d1h0ZzNKWjRWN3czWmtnX05EdW5TYXRORDRLTGJ4ck5XSVVNMzJPeS05bVpEVUhiZy1SSDRQeGFqZ081a0pGMENRcTdJZG56Ujk1cA?oc=5" target="_blank" rel="noopener">Huntington Raises Price Target on Chiron Real Estate to $34 From $31, Keeps Market Perform Rating - www.marketscreener.com</a><div class="mut tiny">www.marketscreener.com · Wed, 09 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNWllER05aZDdwOUJfRzVQZjgyVnFBcUJrRUNaV3Vldkw2dGx1SFdIQzQyV1dpSUNtalhZaTVlSzMyRXJ3M19aUDFXN2lBSWhwaWwxV1Y0ZVRmaFJKX2VxYTVqYi1nM1lpR3haaUlBcE1RSEtGVEYtQjFzajZNVm82RWtmdWJGSEtrVlVYVFJOalBpb2dJQ0VQVGswMVNIWVdXeWUzN1BOX0JHRkJXUF9ZWUw3a0U4ek5PQWZVQ0xn?oc=5" target="_blank" rel="noopener">Chiron Real Estate director acquires $1.3 million in stock - Investing.com</a><div class="mut tiny">Investing.com · Sat, 05 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TcDFNLWl1Tnkyclk1SktWb2l6aXNYSC1KRjY1X2JhR3BScV83UUgxT0FVNXJzNHowV0hQU184ZWxYLXVoWFVLd3dIaXdwWms?oc=5" target="_blank" rel="noopener">Chiron Real Estate (XRN) Stock Chart &amp; Technical Analysis - StockTitan</a><div class="mut tiny">StockTitan · Wed, 09 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFVFdG1mWGFRQjVOWE9zYmhVSmNIWF9uejhnUUxPMkkyZ1ptR0wzeUU4TGN5LVhsX2pDVkYxdzJMMnI4YzRpQzhDQjhZc3NDTEUxajZlVkh6MGtibmtlMkdydXdzTkY0Y2Zna21UbEQtbF83ZF9HZUZLUHR4NTRMeHRSTFNvYmdTWXppaE9hTS1vd2RpUW9ZczNtTTd3YzNxR3B6SlVXNGI?oc=5" target="_blank" rel="noopener">Chiron Real Estate: Too Much Uncertainty, For Now (Rating Downgrade) - Seeking Alpha</a><div class="mut tiny">Seeking Alpha · Fri, 04 Dec 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-04 OFFICER Whitlock Matthew Fitzsimmons BUY $33,530</li><li>2026-12-04 OFFICER Whitlock Matthew Fitzsimmons BUY $33,530</li><li>2026-12-03 DIRECTOR Fitzgerald Charles BUY $299,209</li><li>2026-12-03 DIRECTOR Fitzgerald Charles BUY $299,209</li><li>2026-12-02 DIRECTOR Fitzgerald Charles BUY $1,003,017</li><li>2026-12-02 DIRECTOR Fitzgerald Charles BUY $1,003,017</li><li>2026-12-02 CEO Decker Mark Okey Jr BUY $96,551</li><li>2026-12-02 CEO Decker Mark Okey Jr BUY $96,551</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">3</span></summary>
+      <ul class="list"><li><b>Decker Mark Okey Jr</b> <span class="mut">(CEO)</span><div class="mut tiny">84 Form 4 filings on record since 2016; 3 buys of XRN in this tracker&#x27;s ledger</div></li><li><b>Fitzgerald Charles</b> <span class="mut">(DIRECTOR)</span><div class="mut tiny">16 Form 4 filings on record since 2005; 4 buys of XRN in this tracker&#x27;s ledger</div></li><li><b>Whitlock Matthew Fitzsimmons</b> <span class="mut">(OFFICER)</span><div class="mut tiny">4 Form 4 filings on record since 2026; 1 buy of XRN in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li><a href="https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204.htm" target="_blank" rel="noopener">8-K · 2026-12-08</a><div class="mut tiny">Company entered a material agreement; completed acquisition or disposal of assets; took on new debt or obligations.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1533615/000162828026076537/xrn-20261127.htm" target="_blank" rel="noopener">8-K · 2026-12-01</a><div class="mut tiny">Company entered a material agreement.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1533615/000162828026075993/xrn-20261124.htm" target="_blank" rel="noopener">8-K · 2026-11-25</a><div class="mut tiny">Company executive/director departure or appointment.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1533615/000162828026071748/xrn-20260930.htm" target="_blank" rel="noopener">10-Q · 2026-11-06</a><div class="mut tiny">Quarterly report: unaudited quarterly financials.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1533615/000162828026070231/xrn-20261104.htm" target="_blank" rel="noopener">8-K · 2026-11-04</a><div class="mut tiny">Company announced results of operations (earnings); exhibits/financial statements attached.</div></li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Chiron%20Real%20Estate&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Chiron Real Estate”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Chiron%20Real%20Estate&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Chiron Real Estate”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Real%20Estate%20Investment%20Trusts&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Real Estate Investment Trusts”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Real%20Estate%20Investment%20Trusts&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Real Estate Investment Trusts”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-CTEV" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">CTEV</span>
+      <span class="co">Claritev Corp</span></div>
+    <span class="net num">net +40.7</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Services-Business Services, NEC</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$21.68</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$25.60</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num dn">-15.3%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+13.9%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g40" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,41.9 15.4,46.0 30.8,44.0 46.2,36.6 61.5,29.6 76.9,19.4 92.3,15.6 107.7,6.1 123.1,6.0 138.5,17.6 153.8,17.5 169.2,19.3 184.6,27.6 200.0,27.4 200,52" fill="url(#g40)"/><polyline points="0.0,41.9 15.4,46.0 30.8,44.0 46.2,36.6 61.5,29.6 76.9,19.4 92.3,15.6 107.7,6.1 123.1,6.0 138.5,17.6 153.8,17.5 169.2,19.3 184.6,27.6 200.0,27.4" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 8 days ago</span></div>
+    <p class="mut meta">1 buyer(s) · 0 seller(s) · score 40.7 / 0.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+CTEV&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+CTEV&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20CTEV%20%28Claritev%20Corp%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%281%20buyers%2C%200%20sellers%2C%20net%20score%20%2B40.7%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+CTEV&body=Decision+from+portal+on+2026-12-10.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOMml3MjgwUTdFLXVUUWlhZGl0LTNnVmtuMmMzVHVxYUZhR2ZLTmpkX1p2TXNJLXlKamFzZVZVMDl2VTFieW1GUUVqREFMYmhrWVJpSUlSajhfa0JtVU5rWnRIU3g1WEo4LVNHZkh6OWZKN1hwbWIyaUVDRDJBZnlOUXVOMW1Gb0xEZjhiaDEyeW92MjA2Ty0zREVJVUh3YTNFLTZvVW5oN1RYQW5xR2E2RXkxcUNFQQ?oc=5" target="_blank" rel="noopener">Ares Management buys $390,403 in Claritev Corp stock - Investing.com</a><div class="mut tiny">Investing.com · Fri, 27 Nov 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1o1d3VmOXc2X1FibDdHVFgtM1RtSmdxcTJ5SmpCUnBIYWg0cFJmcDBFVWY2OFN3dEMyNVlaNExNTXFTOC1BSUdoVVFJRU0zbmVvRllHaU9BSGlBbnVsaHBMNU9SOF9nMERTYzJheElTQUM3U2Z1b18zUXg3RjB6cHZJTGNxVXJwNGpmZ2NvYndMRWF1NkF0Y3hJb1hzSXc4ZkVFZU5SRUhxeG5uZWNrekxhcXQ0cDF1aC10aQ?oc=5" target="_blank" rel="noopener">A passive stake in Claritev (CTEV) exceeds 5% of its Class A shares, Jane Street Group reports. - Stock Titan</a><div class="mut tiny">Stock Titan · Tue, 08 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RSjRGV3JULXhIQmg1RDM3eWFqNVBGdnhlRHM4TDNneXIyRXBDalVnMk1ua2toU0NKbGdiSlNKcEhVaXQzZHc?oc=5" target="_blank" rel="noopener">CTEV - Claritev Corp Stock Price and Quote - Finviz</a><div class="mut tiny">Finviz · Tue, 26 May 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPX29JQ1pTbGxjTUZoY1pISDBNRzlWZWw1V01nQXdqNEdqUWo1bWNXSXhyQi1ldGU2ZGtTSGZYMm5oVTRrdFVmTUtMRjVBVk05LTVxWnpNa1VVN3RtcTgzWEs3TEltLXFWbVdiVkMtZXlVR0R6V05SV3hTVTRBeTI2ZTlKUEM5RVBNQlBydFB5WXB2Tkc2amZpRm9faEFqTWZEQkFZ?oc=5" target="_blank" rel="noopener">Claritev Corporation (CTEV) Reports Q1 Loss, Tops Revenue Estimates - Yahoo Finance</a><div class="mut tiny">Yahoo Finance · Thu, 07 May 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPbEI3QjJkZWhrNmRTcFFPdTFXWG9KVHVZU280TVdZOTk2QnlNNHNoQzZLSFRlX3ZJR29zVTNDX25FbHJRVVkyYjFFN1E2V2JGNVg4WWN0NGZtMVZ1YzY5cUZTTXNKR0haSDNqa3AwYjdmNlRqUzRJSVE2eGNuV1NjNXd3cWJtZ2d4TTZVbmVneXFzV2EtSF9DTUI4OGpHNTAwVkhmMHFIb0J4eV9TMXQ0dFF4anNzZkpQZWVZVWdFMUhuZUFGOUZn?oc=5" target="_blank" rel="noopener">Ares Management LLC, director, buys $390,403 of Claritev Corp stock - Investing.com</a><div class="mut tiny">Investing.com · Mon, 16 Nov 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li><li>2026-12-02 10% OWNER ARES MANAGEMENT LLC BUY $4,100,000</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">1</span></summary>
+      <ul class="list"><li><b>ARES MANAGEMENT LLC</b> <span class="mut">(10% OWNER)</span><div class="mut tiny">373 Form 4 filings on record since 2003; 6 buys of CTEV in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li><a href="https://www.sec.gov/Archives/edgar/data/1793229/000179322926000084/ctev-20260930.htm" target="_blank" rel="noopener">10-Q · 2026-11-09</a><div class="mut tiny">Quarterly report: unaudited quarterly financials.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1793229/000179322926000080/ctev-20261103.htm" target="_blank" rel="noopener">8-K · 2026-11-09</a><div class="mut tiny">Company exhibits/financial statements attached.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1793229/000179322926000077/ctev-20261015.htm" target="_blank" rel="noopener">8-K · 2026-10-15</a><div class="mut tiny">Company executive/director departure or appointment; Reg FD disclosure (investor materials); exhibits/financial statements attached.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1793229/000179322926000071/ctev-20260914.htm" target="_blank" rel="noopener">8-K · 2026-09-15</a><div class="mut tiny">Company executive/director departure or appointment; Reg FD disclosure (investor materials); exhibits/financial statements attached.</div></li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Claritev&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Claritev”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Claritev&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Claritev”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Business%20Services%2C%20NEC&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Services-Business Services, NEC”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Business%20Services%2C%20NEC&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Services-Business Services, NEC”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article></div></section><section><h2>Signal scorecard</h2><div class="panel"><p class="verdict">11 buy signals issued · 11 scored · <b>27.3% beat SPY</b> · avg excess -17.54%</p><div class="tablewrap"><table class="sc"><thead><tr><th>Ticker</th><th>Issued</th><th>Age</th><th>Return</th><th>SPY</th><th>Excess</th></tr></thead><tbody><tr><td class="tkr">ETRA</td><td>2026-11-09</td><td class="num">31d</td><td class="num">+12.4%</td><td class="num">-3.7%</td><td class="num up">+16.1%</td></tr><tr><td class="tkr">ASPE</td><td>2026-11-03</td><td class="num">37d</td><td class="num">+22.6%</td><td class="num">-3.9%</td><td class="num up">+26.5%</td></tr><tr><td class="tkr">RENT</td><td>2026-10-26</td><td class="num">45d</td><td class="num">-40.1%</td><td class="num">-5.2%</td><td class="num dn">-34.9%</td></tr><tr><td class="tkr">DX</td><td>2026-10-22</td><td class="num">49d</td><td class="num">-11.3%</td><td class="num">-5.0%</td><td class="num dn">-6.3%</td></tr><tr><td class="tkr">AGMB</td><td>2026-10-12</td><td class="num">59d</td><td class="num">-39.0%</td><td class="num">-6.9%</td><td class="num dn">-32.2%</td></tr><tr><td class="tkr">BBD</td><td>2026-09-24</td><td class="num">77d</td><td class="num">-26.8%</td><td class="num">-5.5%</td><td class="num dn">-21.4%</td></tr><tr><td class="tkr">XBP</td><td>2026-09-18</td><td class="num">83d</td><td class="num">-31.5%</td><td class="num">-4.6%</td><td class="num dn">-27.0%</td></tr><tr><td class="tkr">INBX</td><td>2026-09-10</td><td class="num">91d</td><td class="num">-30.6%</td><td class="num">-4.5%</td><td class="num dn">-26.1%</td></tr><tr><td class="tkr">CDNL</td><td>2026-08-18</td><td class="num">114d</td><td class="num">-86.3%</td><td class="num">-5.7%</td><td class="num dn">-80.7%</td></tr><tr><td class="tkr">BRVE</td><td>2026-08-12</td><td class="num">120d</td><td class="num">+10.9%</td><td class="num">-6.3%</td><td class="num up">+17.1%</td></tr><tr><td class="tkr">GBFH</td><td>2026-08-08</td><td class="num">124d</td><td class="num">-30.5%</td><td class="num">-6.3%</td><td class="num dn">-24.2%</td></tr></tbody></table></div></div></section>
+<footer>Form 4 filings lag trades by up to 2 business days; congressional
+disclosures by up to 45 days; 13D filings within 5 business days of crossing
+5%. Political amounts are range midpoints. “Since signal” measures drift
+after the earliest disclosed trade — a big positive number means the edge is
+partly spent. Research tooling, not financial advice.</footer>
+</div></body></html>
