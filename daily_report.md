@@ -1,6 +1,6 @@
-# InsiderEdge Daily Report — 2026-12-23
+# InsiderEdge Daily Report — 2026-12-24
 
-Signals: **0 BUY** / **1 SELL** / **8 WATCH**
+Signals: **0 BUY** / **1 SELL** / **10 WATCH**
 
 ## BUY
 _None today — no cluster met the threshold. That is a feature, not a bug._
@@ -17,17 +17,27 @@ _None today — no cluster met the threshold. That is a feature, not a bug._
 - 2026-12-22 OTHER Lightspeed Venture Partners X, L.P. SELL $100,943
 
 ## WATCHLIST
-### TEAM  (net +56.9 | buy 60.0 / sell 3.1 | 1 buyers, 2 sellers)
-- 2026-12-21 OTHER Farquhar Scott SELL $537,894 (10b5-1 planned sale — discounted)
-- 2026-12-21 OTHER Farquhar Scott SELL $537,894 (10b5-1 planned sale — discounted)
-- 2026-12-21 OTHER Farquhar Scott SELL $232,332 (10b5-1 planned sale — discounted)
-- 2026-12-21 OTHER Farquhar Scott SELL $232,332 (10b5-1 planned sale — discounted)
-- 2026-12-21 OTHER Farquhar Scott SELL $210,176 (10b5-1 planned sale — discounted)
-- 2026-12-21 OTHER Farquhar Scott SELL $210,176 (10b5-1 planned sale — discounted)
-- 2026-12-21 CEO Cannon-Brookes Michael BUY $63,766
-- 2026-12-21 CEO Cannon-Brookes Michael BUY $63,766
+### TEAM  (net +56.6 | buy 59.0 / sell 2.4 | 1 buyers, 1 sellers)
+- 2026-12-22 OTHER Farquhar Scott SELL $974,842 (10b5-1 planned sale — discounted)
+- 2026-12-22 OTHER Farquhar Scott SELL $974,842 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Cannon-Brookes Michael BUY $817,702
+- 2026-12-22 CEO Cannon-Brookes Michael BUY $817,702
+- 2026-12-22 CEO Cannon-Brookes Michael BUY $795,818
+- 2026-12-22 CEO Cannon-Brookes Michael BUY $795,818
+- 2026-12-22 CEO Cannon-Brookes Michael BUY $103,588
+- 2026-12-22 CEO Cannon-Brookes Michael BUY $103,588
 
-### NNI  (net +24.2 | buy 57.8 / sell 33.6 | 1 buyers, 1 sellers)
+### CRWD  (net -55.8 | buy 0.0 / sell 55.8 | 0 buyers, 5 sellers)
+- 2026-12-22 CEO Kurtz George SELL $648,762 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Kurtz George SELL $648,762 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Kurtz George SELL $51,160 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Kurtz George SELL $51,160 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Kurtz George SELL $469,009 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Kurtz George SELL $469,009 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Kurtz George SELL $180,720 (10b5-1 planned sale — discounted)
+- 2026-12-22 CEO Kurtz George SELL $180,720 (10b5-1 planned sale — discounted)
+
+### NNI  (net +26.4 | buy 60.0 / sell 33.6 | 1 buyers, 1 sellers)
 - 2026-12-17 OFFICER DUNLAP MICHAEL S SELL $85,772,549
 - 2026-12-17 OFFICER DUNLAP MICHAEL S SELL $85,772,549
 - 2026-12-17 OFFICER DUNLAP MICHAEL S SELL $8,218,037
@@ -37,7 +47,17 @@ _None today — no cluster met the threshold. That is a feature, not a bug._
 - 2026-12-17 OFFICER DUNLAP MICHAEL S SELL $8,218,037
 - 2026-12-17 OFFICER DUNLAP MICHAEL S SELL $8,218,037
 
-### CMCT  (net +6.7 | buy 6.7 / sell 0.0 | 3 buyers, 0 sellers)
+### PRLD  (net +13.7 | buy 13.7 / sell 0.0 | 2 buyers, 0 sellers)
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $3,000,000
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $3,000,000
+- 2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $3,000,000
+
+### CMCT  (net +7.0 | buy 7.0 / sell 0.0 | 3 buyers, 0 sellers)
 - 2026-12-18 DIRECTOR Shemesh Avraham BUY $2,533,601
 - 2026-12-18 DIRECTOR Shemesh Avraham BUY $2,533,601
 - 2026-12-18 DIRECTOR RESSLER RICHARD S BUY $2,533,601
@@ -45,7 +65,7 @@ _None today — no cluster met the threshold. That is a feature, not a bug._
 - 2026-12-18 DIRECTOR Kuba Shaul BUY $2,533,601
 - 2026-12-18 DIRECTOR Kuba Shaul BUY $2,533,601
 
-### BORR  (net +6.2 | buy 9.4 / sell 3.3 | 3 buyers, 2 sellers)
+### BORR  (net +6.5 | buy 9.8 / sell 3.3 | 3 buyers, 2 sellers)
 - 2026-12-21 DIRECTOR Troim Tor Olav BUY $2,499,250
 - 2026-12-21 DIRECTOR Troim Tor Olav BUY $2,499,250
 - 2026-12-17 OFFICER Mawjee Jehan SELL $240,000
@@ -55,15 +75,16 @@ _None today — no cluster met the threshold. That is a feature, not a bug._
 - 2026-12-17 COO Snowling Harvey Edward SELL $714,435
 - 2026-12-17 COO Snowling Harvey Edward SELL $714,435
 
-### TMCR  (net +6.1 | buy 6.1 / sell 0.0 | 2 buyers, 0 sellers)
-- 2026-12-17 CEO Paes-Braga Brian BUY $136,015
-- 2026-12-17 CEO Paes-Braga Brian BUY $136,015
-- 2026-12-16 DIRECTOR O'Neill Brian Thomas BUY $54,606
-- 2026-12-16 DIRECTOR O'Neill Brian Thomas BUY $54,606
-- 2026-12-16 CEO Paes-Braga Brian BUY $74,743
-- 2026-12-16 CEO Paes-Braga Brian BUY $74,743
+### ELUT  (net +5.8 | buy 5.8 / sell 0.0 | 2 buyers, 0 sellers)
+- 2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000
+- 2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000
+- 2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000
+- 2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000
+- 2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000
+- 2026-12-17 CFO Ferguson Matthew BUY $71,400
+- 2026-12-17 CFO Ferguson Matthew BUY $71,400
 
-### ZVIA  (net +5.4 | buy 5.4 / sell 0.0 | 2 buyers, 0 sellers)
+### ZVIA  (net +5.6 | buy 5.6 / sell 0.0 | 2 buyers, 0 sellers)
 - 2026-12-18 OTHER Topline Capital Management, LLC BUY $624,644
 - 2026-12-18 OTHER Topline Capital Management, LLC BUY $624,644
 - 2026-12-18 OTHER Topline Capital Management, LLC BUY $624,644
@@ -73,11 +94,11 @@ _None today — no cluster met the threshold. That is a feature, not a bug._
 - 2026-12-17 OTHER Topline Capital Management, LLC BUY $531,798
 - 2026-12-17 OTHER Topline Capital Management, LLC BUY $531,798
 
-### CMCL  (net +2.7 | buy 2.7 / sell 0.0 | 2 buyers, 0 sellers)
-- 2026-12-16 DIRECTOR Gapare Victor BUY $249,998
-- 2026-12-16 DIRECTOR Gapare Victor BUY $249,998
-- 2026-12-15 OFFICER Chester Adam David Mark BUY $31,286
-- 2026-12-15 OFFICER Chester Adam David Mark BUY $31,286
+### FBLG  (net +2.9 | buy 2.9 / sell 0.0 | 2 buyers, 0 sellers)
+- 2026-12-17 OFFICER Khoja Hamid BUY $50,570
+- 2026-12-17 OFFICER Khoja Hamid BUY $50,570
+- 2026-12-17 DIRECTOR Lewis Jon Slade BUY $157,700
+- 2026-12-17 DIRECTOR Lewis Jon Slade BUY $157,700
 
 ### SPTX  (net +0.0 | buy 0.0 / sell 0.0 | 4 buyers, 0 sellers)
 - 2026-05-04 OTHER Torres Denice BUY $49,986

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "signals": [
     {
       "ticker": "NAVN",
@@ -27,8 +27,6 @@
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -40,11 +38,11 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          30.18,
-          29.73,
           29.21,
           28.75,
           33.84,
@@ -56,13 +54,15 @@
           31.69,
           34.04,
           31.79,
-          32.575
+          32.17,
+          32.36,
+          32.7
         ]
       },
-      "price_now": 32.575,
-      "price_at_signal": 32.575,
-      "pct_since_signal": 0.0,
-      "pct_14d": 7.94,
+      "price_now": 32.7,
+      "price_at_signal": 32.17,
+      "pct_since_signal": 1.65,
+      "pct_14d": 11.95,
       "deep": {
         "recent_filings": [
           {
@@ -132,40 +132,40 @@
       ],
       "news": [
         {
+          "title": "Trade Alert: Co-Founder Of Navan Ariel Cohen Has Sold Stock - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSEVxazRPcTVLWVlHaGNFTlk2ZF9sVWVPYUQ5Y2FZMUg2T2liV19zdFFEQkZzVTJ4WmtfWUVjYmdCSmo3RVk4OHVHMDZjTjF6T3Nfb21jNHFrcGdaVG5SbEtVZW1ucDVhb3Q1aVNlQ09keTBYbjQ3NWdKTWJ0YU1HWHJzb0g4ZlFtWkJuTUVxU0VaNFY2VS1USld5ejBTdU5jTF83T3VVcHVvX1NJcWpTT2lRWDdGbjExZXY1RGRkS1pTZmtETDJ2eWRxd9IB0AFBVV95cUxPc3I4QjJHdXZiemRuUm1VTFphR25sSmZYaENLWTNjemhka1RQWjFKY1diel9SNzBzRjZJX1R3Q2VoZ2xMakVKSTdLMHhZLVZIank3TmFjamFmbUxOZkJQaHlLQ3l3RGg3UlpwZXNaNFJaX09xQkZSRzBIdWdNbGlSN3l0d2MtX01iNmVSd0poSWV6TFlRWldqZkNLQWxlNEE0RXdISzJ5U2xBcVJzNkZoSXd1cXdhOTVGczFPd3UwcjRkRmxFUFBJajRuaDlETnd1?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Simply Wall St"
+        },
+        {
           "title": "Lightspeed entity sells $100,943 in Navan stock - Investing.com",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd05hbmNiVzJzekJmWFV5VGdJRlBCaFJ1amFfeEdVY0pVbjlCXzdVRktLYTFROExkaXRzdlJ0WGpIRzdoSzRzS2xEV21QV0xQdXdtWEZ1bENwbkgydHF4dHVjRTdGSTlsUzNQMk9rYXFRbHM5bVBmbDJoUFVpWDVQUnl1TjlHUVluNXN1RnJPdjJ5cDFLQ1lZYnV6dWtmX3JwMEpNODZEMDh5a2pFU3JB?oc=5",
           "date": "Wed, 23 Dec 2026",
           "source": "Investing.com"
         },
         {
-          "title": "Navan (NAVN) Q3 Earnings and Revenues Surpass Estimates - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzROSFYwWHZxVmtLV2FPMGRHTVN3WXFpZzRCUnQzek1SR2ljRnhoVE96TG14UFE4UDhCalBvOFB6WThXYWhZYmJhei1LQl9jek1JVnkyR2RnbjFWZk9HN1A3QzItMXRSYWRjV3VCeTVDN2JBTUpkeFNrOUVZTk43cXgyUVJaczlIYzJvNEZ3?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Nasdaq"
-        },
-        {
-          "title": "Navan: Priced For Perfection, With M&A A Potential Distraction - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaWs5VW9lYUVVdHhZa3c5d3FaVHdHVnZFTlhSaENLaTJKX2JleGltakVxVTBfYmxWOVRwY1QtbjBSUzhidDdaRHU4TEpTOXZleEVlZDFQUTdjLUdGUmx6djI5dkxDS01PWkk5Qzk4ZldUeWVhVnBjVmdEQVJVRlU4bVl2QkxGbFNUVG5yQ0txNG1pa0JqMVdVbThXRWNneDNna0xGb19lTXU?oc=5",
-          "date": "Thu, 10 Sep 2026",
-          "source": "Seeking Alpha"
-        },
-        {
-          "title": "Is Navan, Inc. (NAVN) A Good Stock To Buy Now? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXkzaGd0QUpOVF9jQnRYRm9HRnBLOXZDNzhZdUlOaUtHRDVyN2FnQ0NQQ3FvY0l2NF9UWWNGV25MUFhidkwtQTFNQW85M1ZBVXlJUDh2Z3JYcFM2c0ViOGN4U1E2eGduVWc2cHdhMndhMkdQeWVvMXVGUG45b2R3QVV5cjZIaERqRGh3UjFQNFd2ems1?oc=5",
-          "date": "Sun, 03 May 2026",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Navan Isn\u2019t Getting Squeezed by AI. In Fact, Margins at the Travel Platform Rose Because of AI. - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2UmxuUVRNdVg5cC1xcV9GaWY5d0kzWGdvME5xWUpDT0lNSXVpUExsNUxaMWFfaVVUeENwT3hUMkVONTVHRVhjNS1pOWJxWDM0UXNuaFcxQUF1VDY0cGg0Y3pHQVNIaV9NWmtlTDZWcC1CUnRNTTNicm9Ndw?oc=5",
+          "title": "Navan, Inc. Stock 12\u2011Month Price Target Raised to $39.27, Implies 37% Upside - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdDVXRGl3N2trUlZld2kzTTNoOWd3eXdWVk5TNDg0Ukk2MkNpRGJsakpudVBmR2lFdjE0UGE4TkpiXzVDRDhyeUJYR0s3MHBHSWxPZ2sxUEpzU1lhODVqSWxZVG9PbmIwNC1ZcGx1enl3aFFnZm5fMUo3N043eVg4bVpBQlBCQ0oyajVZaUNKa1JEY252UUtuSEY5ZFVnaWxXVUs1cUpYUlBiN1ZrbUJjUW9kNDl5Sk4tZlFaLWlYTzVrdjNPMm5UaThRaW9BZw?oc=5",
           "date": "Wed, 09 Dec 2026",
-          "source": "Barron's"
+          "source": "TradingView"
+        },
+        {
+          "title": "E10.SG Interactive Stock Chart | Navan Inc. Stock - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VVVZkY2hMdmljbThucG9nY2lTQXA0WTNVcnQ0bmc5d19lSGo4UmQxS1VpTTd2OU5QUFB1Z21xT1pUS3JraDllWVV1UDBJU1NqQ1Jz?oc=5",
+          "date": "Sun, 20 Dec 2026",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Navan, Inc. 2027 Q3 - Results - Earnings Call Presentation (NAVN) 2026-12-10 - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTFNERS1SZUZaUXZJVG81R2NpRGFrOG9fdjloMTBzZUpCREE5RnhxQWZXbk02QWFDNWNmZWU3b0EtNlJEdlY0WEh6aHQ3RHpTSE1fREZtNW5Pa1FlWnBlYjdzTTdLUGZ6QmVRNnU3bVlJWG5Qa2FiT1VWeGxneGVwN0pndmJSbU9VY3dpTEE5WlVLVW54N1h3Mw?oc=5",
+          "date": "Thu, 10 Dec 2026",
+          "source": "Seeking Alpha"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Fresh \u2014 latest filing 1 day(s) ago",
+        "label": "Fresh \u2014 latest filing 2 day(s) ago",
         "cls": "fresh"
       },
       "earnings_soon": false,
@@ -197,20 +197,20 @@
       "call": "WATCH",
       "herd_pick": false,
       "short_candidate": false,
-      "buy_score": 60.0,
-      "sell_score": 3.1,
-      "net_score": 56.9,
+      "buy_score": 59.0,
+      "sell_score": 2.4,
+      "net_score": 56.6,
       "distinct_buyers": 1,
-      "distinct_sellers": 2,
+      "distinct_sellers": 1,
       "evidence": [
-        "2026-12-21 OTHER Farquhar Scott SELL $537,894 (10b5-1 planned sale \u2014 discounted)",
-        "2026-12-21 OTHER Farquhar Scott SELL $537,894 (10b5-1 planned sale \u2014 discounted)",
-        "2026-12-21 OTHER Farquhar Scott SELL $232,332 (10b5-1 planned sale \u2014 discounted)",
-        "2026-12-21 OTHER Farquhar Scott SELL $232,332 (10b5-1 planned sale \u2014 discounted)",
-        "2026-12-21 OTHER Farquhar Scott SELL $210,176 (10b5-1 planned sale \u2014 discounted)",
-        "2026-12-21 OTHER Farquhar Scott SELL $210,176 (10b5-1 planned sale \u2014 discounted)",
-        "2026-12-21 CEO Cannon-Brookes Michael BUY $63,766",
-        "2026-12-21 CEO Cannon-Brookes Michael BUY $63,766"
+        "2026-12-22 OTHER Farquhar Scott SELL $974,842 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 OTHER Farquhar Scott SELL $974,842 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Cannon-Brookes Michael BUY $817,702",
+        "2026-12-22 CEO Cannon-Brookes Michael BUY $817,702",
+        "2026-12-22 CEO Cannon-Brookes Michael BUY $795,818",
+        "2026-12-22 CEO Cannon-Brookes Michael BUY $795,818",
+        "2026-12-22 CEO Cannon-Brookes Michael BUY $103,588",
+        "2026-12-22 CEO Cannon-Brookes Michael BUY $103,588"
       ],
       "company": {
         "name": "Atlassian Corp",
@@ -218,8 +218,6 @@
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -231,11 +229,11 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          142.33,
-          136.45,
           133.37,
           139.53,
           133.59,
@@ -247,13 +245,15 @@
           128.94,
           127.69,
           129.55,
-          126.0
+          127.43,
+          125.33,
+          128.68
         ]
       },
-      "price_now": 126.0,
-      "price_at_signal": 129.55,
-      "pct_since_signal": -2.74,
-      "pct_14d": -11.47,
+      "price_now": 128.68,
+      "price_at_signal": 127.43,
+      "pct_since_signal": 0.98,
+      "pct_14d": -3.52,
       "deep": {
         "recent_filings": [
           {
@@ -269,17 +269,12 @@
         {
           "name": "Cannon-Brookes Michael",
           "kind": "CEO",
-          "note": "883 Form 4 filings on record since 2016; 146 buys of TEAM in this tracker's ledger"
+          "note": "884 Form 4 filings on record since 2016; 149 buys of TEAM in this tracker's ledger"
         },
         {
           "name": "Farquhar Scott",
           "kind": "OTHER",
-          "note": "869 Form 4 filings on record since 2016; 44 sales of TEAM in this tracker's ledger"
-        },
-        {
-          "name": "DUFFY BRIAN",
-          "kind": "OFFICER",
-          "note": "20 Form 4 filings on record since 2025; 17 sales of TEAM in this tracker's ledger"
+          "note": "870 Form 4 filings on record since 2016; 45 sales of TEAM in this tracker's ledger"
         }
       ],
       "news": [
@@ -290,28 +285,28 @@
           "source": "Benzinga"
         },
         {
+          "title": "Atlassian shares fall 17% as slower subscription growth forecast overshadows earnings beat - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcm1LTWVzaEFwUXZvd3Vqb3R1dE9wN19oQWpKdEpWZGlVTGlZQnBubG5ZSDJyX1VVbWdFMVdsbzg0SmswT0V5UU1XakFaakVrZWNZN2R3dW1OV2NtQU5TR0oyWUNFQjlOR1F1UUx1OG5OUU02RXZ5bW04VlpPZzQteFJkYWtpTklNck4yZFNGNUp3OWpkcllreWtfZWVrRzY5amZudW4zTWNmRWFTNnQzQkFicnNKNGNIVUVkdnptRjhNczg5?oc=5",
+          "date": "Thu, 05 Nov 2026",
+          "source": "SiliconANGLE"
+        },
+        {
           "title": "Atlassian Stock Surges 30% After Earnings. So Much for the Software Slump. - Barron's",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03WUo2ZkZlb1k2anR6eDEyZEE4Nzc1N2J4Ry1xT1ByZEZmalVQcHRIZlh5NWEyZ0ZkS0VWcm0xWDM4a0hXWE9QcU5IYjBQYzBvSzRYTHJKSGppcXhTQUFPMjJBQjF1dU5GOHp3Tl9wWUJUYlNmZEgxU2F0cjQ?oc=5",
           "date": "Fri, 07 Aug 2026",
           "source": "Barron's"
         },
         {
-          "title": "Atlassian Corp (TEAM) Stock Down 4.1% -- Now Undervalued? GF Score: 79/100 - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1lzZ09neTJGZG9HZkZsSmppWUFZTEQyRUNSUG9CTW0tekdZT2NqLWRUQ3ZVWHZndGVJbEpnWjRlcmVMb1JhTDJwLWxRN0NvMkxNOVBnYThVT3ZTcGI2VmJxUWRPVUlTQUFjM1ljeUd1UGNTMWdFX0owbXZYVnczdk9QWHBWa2pwSHVkeml5UzNib1FRcl9RQXNneVdrb1RXWEVSZU1B?oc=5",
-          "date": "Fri, 04 Dec 2026",
-          "source": "GuruFocus"
+          "title": "Atlassian Director Farquhar Reports Sale of 7,574 Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUndkTm96bkVfWXBoY28zNDhmTFdud3gtS05nNnpPWEk2aVJUMU5GNXdXLUVLVTIweTNSU3Q3ZnlOa0NULXBKaFlqQXFLMlF4UnBFOXZ5RzlqVzZHS3BkVlc4bWpodW83NV9xeGFXYmgzSHdkWGlXeGJ1TVdHX3hHUUR5LTFQVUxwVkYtU1lFMnpoaUxCQ1ZCX2pYZG5Kd004TFZIUDMtU2hrdE9K?oc=5",
+          "date": "Wed, 23 Dec 2026",
+          "source": "StockTitan"
         },
         {
-          "title": "Atlassian tumbles as cautious outlook offsets strong quarterly beat - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY25jQ1l4cmg2YUlOdkJkUGZCSXYwSEZqU0dYa0RXSmVnN040b2hkS1dvdF9IZDVEWUdjSnlxZXVkU3FBOFFsd0pyeHNjZENNbmxHdkQ1bDdudUZmUHpQSlNNVWxJNEZmNmo2UkNVbGVqSl9sbmRGWkpLeXVlbjNjZ294NmM3NlB2cGhPV184YmVvUVRCQ1RxanhUdFlYck5YTW5oZVROX3BMOWVseVR5ZVZDam9mQQ?oc=5",
-          "date": "Thu, 05 Nov 2026",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Atlassian shares fall 17% as slower subscription growth forecast overshadows earnings beat - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcm1LTWVzaEFwUXZvd3Vqb3R1dE9wN19oQWpKdEpWZGlVTGlZQnBubG5ZSDJyX1VVbWdFMVdsbzg0SmswT0V5UU1XakFaakVrZWNZN2R3dW1OV2NtQU5TR0oyWUNFQjlOR1F1UUx1OG5OUU02RXZ5bW04VlpPZzQteFJkYWtpTklNck4yZFNGNUp3OWpkcllreWtfZWVrRzY5amZudW4zTWNmRWFTNnQzQkFicnNKNGNIVUVkdnptRjhNczg5?oc=5",
-          "date": "Thu, 05 Nov 2026",
-          "source": "SiliconANGLE"
+          "title": "Atlassian\u2019s Shares Slide After Revenue Outlook Disappoints - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM2tiRDY5cHdDWkJZeG54WWNLTHlIZ3d3anJLdWM3SFV4ZVMxQUdjdzNxWTdINEtwNGtIUmtzQXItSU1uZzRPZzNldlB0WHNnUG9kQkliVTM1ejNyZ29ucWJEdGF4Q0tyMUxTUUg3cmc4YzZIVFRqNC1Sa18wb3BZVnFBTVBtcHZCWW9sVnd0dGFqV3BMenFid2tJLWNqdGJ2NUlyV1lYcjFSaHBsOWc?oc=5",
+          "date": "Fri, 06 Nov 2026",
+          "source": "Bloomberg.com"
         }
       ],
       "news_flags": [],
@@ -345,13 +340,175 @@
       ]
     },
     {
+      "ticker": "CRWD",
+      "call": "WATCH",
+      "herd_pick": false,
+      "short_candidate": false,
+      "buy_score": 0.0,
+      "sell_score": 55.8,
+      "net_score": -55.8,
+      "distinct_buyers": 0,
+      "distinct_sellers": 5,
+      "evidence": [
+        "2026-12-22 CEO Kurtz George SELL $648,762 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Kurtz George SELL $648,762 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Kurtz George SELL $51,160 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Kurtz George SELL $51,160 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Kurtz George SELL $469,009 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Kurtz George SELL $469,009 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Kurtz George SELL $180,720 (10b5-1 planned sale \u2014 discounted)",
+        "2026-12-22 CEO Kurtz George SELL $180,720 (10b5-1 planned sale \u2014 discounted)"
+      ],
+      "company": {
+        "name": "CrowdStrike Holdings, Inc.",
+        "industry": "Services-Prepackaged Software"
+      },
+      "trend": {
+        "dates": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
+        ],
+        "closes": [
+          245.47,
+          257.23,
+          246.37,
+          234.57,
+          231.4,
+          227.34,
+          231.75,
+          235.13,
+          241.1,
+          255.14,
+          256.12,
+          253.46,
+          257.07,
+          259.64
+        ]
+      },
+      "price_now": 259.64,
+      "price_at_signal": 253.46,
+      "pct_since_signal": 2.44,
+      "pct_14d": 5.77,
+      "deep": {
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "date": "2026-12-23",
+            "summary": "Company executive/director departure or appointment; exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm"
+          }
+        ],
+        "about": ""
+      },
+      "actors": [
+        {
+          "name": "Kurtz George",
+          "kind": "CEO",
+          "note": "223 Form 4 filings on record since 2019; 1001 sales of CRWD in this tracker's ledger"
+        },
+        {
+          "name": "Podbere Burt W.",
+          "kind": "CFO",
+          "note": "93 Form 4 filings on record since 2019; 19 sales of CRWD in this tracker's ledger"
+        },
+        {
+          "name": "Saha Anurag",
+          "kind": "OFFICER",
+          "note": "31 Form 4 filings on record since 2022; 9 sales of CRWD in this tracker's ledger"
+        },
+        {
+          "name": "Sentonas Michael",
+          "kind": "PRESIDENT",
+          "note": "33 Form 4 filings on record since 2023; 9 sales of CRWD in this tracker's ledger"
+        },
+        {
+          "name": "OLEARY DENIS",
+          "kind": "OTHER",
+          "note": "143 Form 4 filings on record since 2003; 4 sales of CRWD in this tracker's ledger"
+        }
+      ],
+      "news": [
+        {
+          "title": "What's Going On With CrowdStrike Stock Thursday? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVdRSTRUbkFoVlhWSjlaaHJvczZKQmJJU2lhMUNFaXdXcXQzdk15NXRHcUd2N0VrazNaWVJQdVRtTTJCYUZpYVNYLXh3XzJtYzM5a1BVLV96TDNIdmxROXJYZzdzQTRyQy0xU2h0XzJsMzg4aXFrOE8tZkFCalNabDhNOVVyUmNZRk5ObndGRUNIbGpKTllWUnZzbEh6OUlrT21R?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Benzinga"
+        },
+        {
+          "title": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlBMQWgtS3U5WVpER3F5RjByRktsaXdBWUZjeTd6Q3I1WlhqZW5qU0c1c1ozQ05VanNFb09BXy1laDlMdWVaTUhyaUdCVHlnUlJjTnNiNmFDa19HazV5eEU2M0JpanlQcmFUVTZXd3VhcHU2SDJ1S190OHNmNndmQV82UU1yTXZGOTctTnl1bm90WnhOUF9WMTNnTGdUZlJKamxaekdmUWV4bkVOSk9V?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Nasdaq"
+        },
+        {
+          "title": "CrowdStrike Holdings Inc. Cl A stock rises Tuesday, outperforms market - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPREJRczdVcVRuSWtaY1ZrcFZmaDBKNF93NkczcDRMcFgxVEQ5bDRDajdKZzE5MGNhNlRkSmlTaTE3d2FKU1Mxbk9YVGZkSFFtb3M3ZTNVcFRyLUUwaXF1RTZLcjZaYjJSem5KcmVTblNkajg5ZzRUdmdzeFU1a0pFT053dmJESV9wcW96Skk5VmtQaFdTUGxabDB2VlM1Y2g2cWd0dHhDTTZRbm1EZkdubmF0V2dPNE4tRFZTaHZnLWFpY2VLVUR3?oc=5",
+          "date": "Tue, 08 Dec 2026",
+          "source": "MarketWatch"
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: Anurag Saha (CHIEF ACCOUNTING OFFICER) For: 21 December - Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdGs0WFhoUS1mMWgwQ0VwY3B5OVNLZXVLeDNKSzF5R01JaHV6TTB1TVNxdm5Cb19vbTlZbGs0SjZuU1pUMzNLNlpFUGFLZGFXcHlOTk11YU5NbHZ3ckxjSkRjaUd6a3d0ODJRMm4tSFhPZVR6WjBRdmduWk9JNVZ2dXRSVnRxVEw3YnQ1Y1NxTG9YeXIyaUY1MmNNWENyWHV3TmlhR2ZURUVBZUltNHRxcldPZ1d6NXRXUTVCMmpfNVV1dWdhbFVCYnp5Z1hKWERERUVMeWE0azU3WVE4OEE?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Investing.com Nigeria"
+        },
+        {
+          "title": "CrowdStrike Holdings Inc Stock | Price | Dividend | News (A2PK2R, US22788C1053) - extraETF",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VRmQzMllGb1lIaWoycVFWZFFkX21YRnVJbWc1NHlGZHMwWXp0cThjckJ5LWQwM2lOazlRR3ZxMWtxb0VpSmI4amY5STdlY3lQc0V6R0kxMURQV2pfb0E0?oc=5",
+          "date": "Tue, 15 Dec 2026",
+          "source": "extraETF"
+        }
+      ],
+      "news_flags": [],
+      "themes": [],
+      "timing": {
+        "label": "Fresh \u2014 latest filing 2 day(s) ago",
+        "cls": "fresh"
+      },
+      "earnings_soon": false,
+      "legislation": [
+        {
+          "label": "Bills mentioning \u201cCrowdStrike\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=CrowdStrike&source=legislation"
+        },
+        {
+          "label": "Hearings mentioning \u201cCrowdStrike\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=CrowdStrike&source=committeemeetings"
+        },
+        {
+          "label": "Bills mentioning \u201cServices-Prepackaged Software\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=Services-Prepackaged%20Software&source=legislation"
+        },
+        {
+          "label": "Hearings mentioning \u201cServices-Prepackaged Software\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=Services-Prepackaged%20Software&source=committeemeetings"
+        }
+      ]
+    },
+    {
       "ticker": "NNI",
       "call": "WATCH",
       "herd_pick": false,
       "short_candidate": false,
-      "buy_score": 57.8,
+      "buy_score": 60.0,
       "sell_score": 33.6,
-      "net_score": 24.2,
+      "net_score": 26.4,
       "distinct_buyers": 1,
       "distinct_sellers": 1,
       "evidence": [
@@ -370,8 +527,6 @@
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -383,11 +538,11 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          120.3,
-          119.86,
           117.91,
           118.45,
           119.12,
@@ -399,13 +554,15 @@
           109.09,
           110.36,
           110.08,
-          114.31
+          114.06,
+          114.21,
+          114.4
         ]
       },
-      "price_now": 114.31,
+      "price_now": 114.4,
       "price_at_signal": 109.09,
-      "pct_since_signal": 4.79,
-      "pct_14d": -4.98,
+      "pct_since_signal": 4.87,
+      "pct_14d": -2.98,
       "deep": {
         "recent_filings": [
           {
@@ -450,6 +607,12 @@
       ],
       "news": [
         {
+          "title": "Nelnet, Inc. (NNI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lRjFtVUdmcDJhM3FjS21TSElOcVBxNWxEdGhPelRlRkNZSVRwdWJ3Nkxwemd6bGEtaUJhcGlDUS1kTkV5cjJscUZVemdmbEdu?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
           "title": "Nelnet, Inc. (NNI) stock price, news, quote and history - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qS013LVpjZUpUbHNvbEhwT2RiNm1ld2kzbDJ6dmpPbEJjeUpoZ1BTd0FENE5SSXFLSkVSeC04Vm1MVTNYdjRZT056Vjh6QXRX?oc=5",
           "date": "Wed, 23 Dec 2026",
@@ -472,18 +635,12 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDFueWMwYkJxSFNEYWw5RWRJUWNzTW5VNXRUaGpzTjdIZ1NZQTFiWkhITkFaWFNJS0lSTjBmYVF4dl96R0R3UFUyaURyRGN6ckpvQzNWWXBXVXUwSjBOQy1BcEs0M0x4RXhoVVNtRWM1YXgyUF9BZm12Tmltajc5am5GbFRzb29lY3pLZTF5Znl3YnJjUnRTVEFFZm1iV1gzVG9ONg?oc=5",
           "date": "Thu, 10 Dec 2026",
           "source": "Investing.com"
-        },
-        {
-          "title": "Nelnet Chair Dunlap Sells 50% of Union Financial Services - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHp2S1B1RU1pRUt0WGZZc19zZ1RYcU42N1J5SDAyNlJkM1pjOENDVXNrd3dRcTY5aF9aNU5COTljUldtSjIxa09VaFV0RGZwcWd0VkRjZVNjbTYwZnZZLTluWGdJbTVlMEhSZ3FFbkZpakgwenVFVkUzQlkzWHpEUmQtSTN0VGRSaWJ5Qjd4ekI3ZXJuaEZHcEFsbXZyWEcyRjIyWTdB?oc=5",
-          "date": "Mon, 21 Dec 2026",
-          "source": "StockTitan"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Recent \u2014 latest filing 6 days ago",
+        "label": "Recent \u2014 latest filing 7 days ago",
         "cls": "mid"
       },
       "earnings_soon": false,
@@ -511,13 +668,186 @@
       ]
     },
     {
+      "ticker": "PRLD",
+      "call": "WATCH",
+      "herd_pick": true,
+      "short_candidate": false,
+      "buy_score": 13.7,
+      "sell_score": 0.0,
+      "net_score": 13.7,
+      "distinct_buyers": 2,
+      "distinct_sellers": 0,
+      "evidence": [
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000",
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000",
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000",
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000",
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $5,000,000",
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $3,000,000",
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $3,000,000",
+        "2026-12-21 DIRECTOR ORBIMED ADVISORS LLC BUY $3,000,000"
+      ],
+      "company": {
+        "name": "Prelude Therapeutics Inc",
+        "industry": "Pharmaceutical Preparations"
+      },
+      "trend": {
+        "dates": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
+        ],
+        "closes": [
+          4.11,
+          3.76,
+          3.83,
+          3.55,
+          3.71,
+          3.855,
+          4.05,
+          4.11,
+          4.18,
+          4.8,
+          4.89,
+          4.43,
+          4.28,
+          4.35
+        ]
+      },
+      "price_now": 4.35,
+      "price_at_signal": 4.89,
+      "pct_since_signal": -11.04,
+      "pct_14d": 5.84,
+      "deep": {
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "date": "2026-12-18",
+            "summary": "Company entered a material agreement; other notable events; exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503436/d140953d8k.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-12-17",
+            "summary": "Company Reg FD disclosure (investor materials); other notable events; exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526501323/d209967d8k.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-12-14",
+            "summary": "Company Reg FD disclosure (investor materials); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526495236/prld-20261214.htm"
+          },
+          {
+            "form": "10-Q",
+            "date": "2026-11-16",
+            "summary": "Quarterly report: unaudited quarterly financials.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462062/prld-20260930.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-11-16",
+            "summary": "Company announced results of operations (earnings); Reg FD disclosure (investor materials); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/prld-20261116.htm"
+          }
+        ],
+        "about": ""
+      },
+      "actors": [
+        {
+          "name": "Bonita David P",
+          "kind": "DIRECTOR",
+          "note": "80 Form 4 filings on record since 2013; 2 buys of PRLD in this tracker's ledger"
+        },
+        {
+          "name": "ORBIMED ADVISORS LLC",
+          "kind": "DIRECTOR",
+          "note": "288 Form 4 filings on record since 2018; 2 buys of PRLD in this tracker's ledger"
+        }
+      ],
+      "news": [
+        {
+          "title": "OrbiMed Advisors buys $8M in Prelude Therapeutics stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXY2amw4LVlkWkR1Tk5GSDMtcjU5T3l3RG1TdzZEaHlRQ29uQ3lDb2ZvMnpFalpkaHZ3aVpZTFhGRmtPVUZDMzB4Y3d4Q1JYTXFyOVZIMm5HQmt3VTI3eHQyRjBwakJOR1ZfWXZVUkdibHl5MlVhNFREQUpyWEk5WEE2Tmo4ZEFJTElmNy1rX1dua25MQ2ZvTVJjdlpzTjFrNkhKb3lGSGRBNTloTkhSZzlMZXBOWnN3U0Vj?oc=5",
+          "date": "Wed, 23 Dec 2026",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Prelude Therapeutics Prices $35 Million Stock Offering, Expected to Extend Runway Into Q3 2028 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkxPQWk0b0VrMlNKWWp1TGJCUlJETF9qQmVZY1M5SkFaY3Jqc1gtcmVoQ3R2c002YmxUczdsNzRsYTRnNGNOTXVyQVZJUGVLblRPd0kyRXVYbzUtY1dHX1lkY3EyS1J0LUJxTVN0dmExRDdsU3ZvN2t2Uk1vSGc4OUo0eUlybWl0U0lXdERYSFBWVFFpLThyNnhrQXg5aXBHTDdFb3V2TkRMVnVqOVVVbF9ESWdlSHFlTldMRDhDSFIxLXpEdVVYZnk5TXlwT3NjZTFyVkdtMXdDUk5LYkdsY2tWX0ptOWlRc3c?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "TradingView"
+        },
+        {
+          "title": "BlackBerry Posts Upbeat Q3 Results, Joins Prelude Therapeutics, Carmax And Other Big Stocks Moving Higher - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNU2hSZXlsVnYzUDRPaEI5em1rM1hDZWYzbzVseWtEd2trS0d2eU5QMTQzQVhiVUk5dG5rTFVkQkVVZmVSZVpIQkRxNGtWcFR6U2hiRF84S2JWNmQ3eXNST01fZm9zcTc4WjdfNVlGUmFqM0p0Mld3d3MyQTljWEhYSmFUVDc2R05VNS1tSTNFdF96cl9zX24wNzV0U05TUmZpVzBoYUlSbW04T205VEtBWGhCSU5YWTg2T1RXYkk1NTl1UWNTQ09hQm1rbDR3andQVGkzcVlNVDF0YV94ejVLVGNVWm5hV2pQOVh3bEZqSEQ1NXJrcUFnY1FoVUR1RUstcG4tbQ?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "Benzinga"
+        },
+        {
+          "title": "Prelude Therapeutics director David Bonita buys $8M in stock By Investing.com - Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVhkT1E4aEJ1N3NoYm14Sm1NTzd4WG4zcllRZ0NlNUlxS1BOVExoaFJhNE5ucFJtaTBzNXlQck4wZm1xQjc1MmwyV3VpZkV5SDFRNjl3cWZPdHZoWXRFeHZtWFJKTUwwR0FSZHdWZ3p5SUxqdG1uVGdaRlVqMHNYdFNfQVNlRkpSMW9ESHNOaHdNX25XMGxDTS13U0Z3dk5kY2NrU3FiWkVNdnU4dEozenFJb042YnBBcHBraw?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Investing.com Nigeria"
+        },
+        {
+          "title": "BlackBerry Posts Upbeat Q3 Results, Joins Prelude Therapeutics, Carmax And Other Big Stocks Moving Higher On Friday - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZkI3cURSNjFoV3AtbDNTRHhZVHMtVDRVYy1jMDNLTExhMy1aSGlKTGxVd1lPWEhCZTlyaHFrSEhtOFd0OXNuY2djdWotWG1Mcm4wMWhmNTlENmtoLWdHQ0tPTjlrQUtrenkwQ1ZRVjVoV1k2bloyOWVXT0s5d1FSamdQeWh2Ukt0SlVOSVEzZmlXWnItZUF2U3V2WjhYeWQyQi1RQXVJZ3E0RUFFTG9XeGNGcTlxWDFpQm4xRE90SnlFSjI5c2I3VFhRS1N1ekZRT250VW1UazEtZGdvNGpQdlFfRkFySDhQQ1ppdlM4Q0U1Q2p4TDBoTTlmX2VsUQ?oc=5",
+          "date": "Sun, 20 Dec 2026",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "news_flags": [
+        "share offering (dilution)"
+      ],
+      "themes": [],
+      "timing": {
+        "label": "Fresh \u2014 latest filing 3 day(s) ago",
+        "cls": "fresh"
+      },
+      "earnings_soon": false,
+      "legislation": [
+        {
+          "label": "Bills mentioning \u201cPrelude Therapeutics\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=Prelude%20Therapeutics&source=legislation"
+        },
+        {
+          "label": "Hearings mentioning \u201cPrelude Therapeutics\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=Prelude%20Therapeutics&source=committeemeetings"
+        },
+        {
+          "label": "Bills mentioning \u201cPharmaceutical Preparations\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=Pharmaceutical%20Preparations&source=legislation"
+        },
+        {
+          "label": "Hearings mentioning \u201cPharmaceutical Preparations\u201d",
+          "browse": true,
+          "url": "https://www.congress.gov/search?q=Pharmaceutical%20Preparations&source=committeemeetings"
+        }
+      ]
+    },
+    {
       "ticker": "CMCT",
       "call": "WATCH",
       "herd_pick": true,
       "short_candidate": false,
-      "buy_score": 6.7,
+      "buy_score": 7.0,
       "sell_score": 0.0,
-      "net_score": 6.7,
+      "net_score": 7.0,
       "distinct_buyers": 3,
       "distinct_sellers": 0,
       "evidence": [
@@ -534,8 +864,6 @@
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -547,11 +875,11 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          6.93,
-          6.3,
           4.69,
           4.58,
           4.7,
@@ -563,13 +891,15 @@
           4.88,
           5.1,
           6.1,
-          6.7
+          5.63,
+          6.83,
+          7.17
         ]
       },
-      "price_now": 6.7,
+      "price_now": 7.17,
       "price_at_signal": 5.1,
-      "pct_since_signal": 31.37,
-      "pct_14d": -3.32,
+      "pct_since_signal": 40.59,
+      "pct_14d": 52.88,
       "deep": {
         "recent_filings": [
           {
@@ -636,28 +966,28 @@
           "source": "TradingView"
         },
         {
-          "title": "CMCT Declares Preferred Stock Dividends - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWmRKckJJNVIyY2xuQW43NXQ2d3RWVkREN0VaT3E1WTk1eWlFa3hIdUJoM3oxN2dhZ2o3LXIxSjFCWk5sdWc2cDdlV0xBNGd0TmNuWlMtdEFiUzZOT2U3UFA1RUNwWDdZSUVQTDR6RlAtZlptSk1PYUQ0MVpMMi0tMnN0eUt5VHFSdlRsVXU4NGhiaEJNaktISURZMnB5cXUwRnAw?oc=5",
-          "date": "Fri, 18 Dec 2026",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Creative Media & Community Trust Director Ressler Reports Buys - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUF9iSlBYRXZfc2Jxalg3TkFDMmttZ04wQ3diLUQ2VDk3dGVKN3Zramd3NDVIeHZvZWh1d0RVb1JEYVBoSllVNVVSYjB2Q2ZrSHB4U3pGbW9DcmtvX0ZNbTRZY0hIQ1VjQldFcldRbWxsU2RaQk52LVNGdVJ2dnJiWVI5aDNncEFzdXhmRFhSRXlvTXhuQTc5ZTBKSzlDT3BxSjBBblFJek15M193dEw3SVRtVFNEczN6YTIwWlhobUJFOV9MRDloTA?oc=5",
-          "date": "Wed, 23 Dec 2026",
+          "title": "Creative Media & Community Trust Closes $2.53M Private Placement - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQXhkOExub254UWpzR2lqNFIxR3ZiYzFDUFVSNFhDVW41ZFBQeVdBc3BsSllqeEQ4THllZUk0WWI4bmg2cGoxbEVPLXRCRlRDTHpDQVdzemFwMmYxX1c1cXRVbTNVX1hBZEN3T3ZfRWV6XzNlcmswY0dqNERobHJpRnc4VDZ1QTNKYVo1SDJJQ29aNWxDYV9MMTg4SHkyZTlmQnlmbmZSNW9FYU5MbTNYZllFb1dGN1ZwZE1rVDRSMWNHZw?oc=5",
+          "date": "Mon, 21 Dec 2026",
           "source": "StockTitan"
         },
         {
-          "title": "Creative Media & Community Trust (CMCT) director Shemesh bought 438,712 shares for $2.55M at an average $5.82 - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUNRa1Bncm4xal9vZi1IalNKSFUyWGpDOXJiSlpERE03azZMUW9EVWFuTlBlQUpTTW5IZWdsMzM0SjA4Q3pjZ0oxclhiUU1uVWRzS1pBRzZWc3hRLWRXYjF1TFBUNWp3dzJYWnlwdWdTOFo4azROUl9jVUlOcUx4STRWWUhoeHVPYUJyOHZuUjhTVUhseHNRNld6QnJ0RjhSbGtKVDRzb1h3XzV4V1pMcg?oc=5",
-          "date": "Wed, 23 Dec 2026",
-          "source": "Quantisnow"
+          "title": "CMCT Declares Preferred Stock Dividends - Finviz",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iVFpsWW9EM2M3d3ZZSjEzYTA4NWdNYTlBMTdxZFFRdlU4QjZwdHFaQ3J2R0tJc3VVTVh3ZGpGUWtwVk5nNXNEWS1wM1JuRE1xSHFrQURYcnktdElNckFkbTBoZ0NMR0tNZEpCTXpUSFR6OFpFbUlqdkhB?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "Finviz"
+        },
+        {
+          "title": "Creative Media & Community Trust director buys $16,378 in stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnZVTjdSRjJiY2NpM2hIcXdtLU90VlpnVUEwUW1YNzlyZ1Zhb2VsOHdtdGE4QTlVMy1rSlVRQjRpN1hTYjNaUk82VGNMd082alpnNDZxRmYwc2RZeG5hakRzLVN0ZHVDZzQ2eHZVUEFWSkp6ckRBQ2ljM1BfUTNnbnR1dzY3QUgzZkx5b1VwX2ItTVBJZFFWQm1PZ1hKOVZ3dmVZUWlySHJ0N2ZYTkR5UU16bW94VW9XRHhEQkIxTXFfbXM?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "Investing.com"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Edge partly spent \u2014 already +31% since disclosure",
+        "label": "Edge partly spent \u2014 already +41% since disclosure",
         "cls": "spent"
       },
       "earnings_soon": false,
@@ -689,9 +1019,9 @@
       "call": "WATCH",
       "herd_pick": true,
       "short_candidate": false,
-      "buy_score": 9.4,
+      "buy_score": 9.8,
       "sell_score": 3.3,
-      "net_score": 6.2,
+      "net_score": 6.5,
       "distinct_buyers": 3,
       "distinct_sellers": 2,
       "evidence": [
@@ -710,8 +1040,6 @@
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -723,11 +1051,11 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          4.54,
-          4.61,
           4.6,
           4.37,
           4.28,
@@ -739,13 +1067,15 @@
           4.65,
           4.87,
           4.99,
-          4.915
+          4.93,
+          4.92,
+          4.81
         ]
       },
-      "price_now": 4.915,
+      "price_now": 4.81,
       "price_at_signal": 4.65,
-      "pct_since_signal": 5.7,
-      "pct_14d": 8.26,
+      "pct_since_signal": 3.44,
+      "pct_14d": 4.57,
       "deep": {
         "recent_filings": [],
         "about": ""
@@ -754,7 +1084,7 @@
         {
           "name": "Troim Tor Olav",
           "kind": "DIRECTOR",
-          "note": "20 Form 4 filings on record since 2017; 16 buys of BORR in this tracker's ledger"
+          "note": "21 Form 4 filings on record since 2017; 16 buys of BORR in this tracker's ledger"
         },
         {
           "name": "Mawjee Jehan",
@@ -769,22 +1099,22 @@
       ],
       "news": [
         {
-          "title": "Borr Drilling (BORR) COO Harvey Snowling Buys 150,000 Shares - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0lvM2EtbzNkd245T3FnV1dlNFRPTTZmNGd6SVJlTEpYdTdZbmtQT1B2SUE5U256YzdoZklWWENxVkJBQjlRWTlRWUdBTi05MzdUcXFSU2N3RkxnTVVzWi14YWhmNEZkOGlrZHUxM0xvbldMX1ViSkpDT191bXBKOWlYa3NBOTRIRVFtWnQ4d1IwWGk4RGtyU2xQVE8?oc=5",
-          "date": "Fri, 18 Dec 2026",
-          "source": "GuruFocus"
-        },
-        {
           "title": "BORR DRILLING LTD (NYSE:BORR) Posts Mixed Q3 2026 Results: Revenue In Line, EPS Loss Wider Than Expected - ChartMill",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcHBGZmxscGZTeTZ1a0h0R0R6R045OVhsZ1VCX1pNYXNqYTRNLUV6VFJOVUlJdWM0OXF1dEFkZ0RiTzFEcm12U0V4MlNnc1djS1VyLWxHTXVxbXFFZTdJM0NTNWhyWFVOSk1OdmRNQXBmSWc4RFk0UVBmYkhRZktnVUJHQnltbV9XSTZLQmhLN0VpamM0dHBYSnltSl9nRmlYR0tkcDNGNHJZc0hXTlNrY1NCWUdTWjVzVVNLaVJRYjJTbEZhRkpJVVNzWU1xYTNKMFh5X0RPLWlxakp6MVowby02Q2VEUQ?oc=5",
           "date": "Wed, 18 Nov 2026",
           "source": "ChartMill"
         },
         {
-          "title": "Borr Drilling Limited (BORR) Stock Price and Data - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yR2ZIRW1GaXQ1dHRGUUtQcDI3V1pRdHVjeXNzWlhkaUNOS1ItUWtlb0JJcFBXbkJNaHl2aUM2UVVDN1dNOHF3RHVPT2g1ZklaT2ZOTk9BUTZReXVRRTZIRnZXSVB4YTY0?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Business Insider"
+          "title": "Borr Drilling (BORR) COO Harvey Snowling Buys 150,000 Shares - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0lvM2EtbzNkd245T3FnV1dlNFRPTTZmNGd6SVJlTEpYdTdZbmtQT1B2SUE5U256YzdoZklWWENxVkJBQjlRWTlRWUdBTi05MzdUcXFSU2N3RkxnTVVzWi14YWhmNEZkOGlrZHUxM0xvbldMX1ViSkpDT191bXBKOWlYa3NBOTRIRVFtWnQ4d1IwWGk4RGtyU2xQVE8?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "GuruFocus"
+        },
+        {
+          "title": "Borr Drilling (BORR) Powers Through Market Chaos With a Strong Rally - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHEtVjlMQ0ZpTTJPcmtGWHZRUDREYzd6TDlfeklqcGcwMjk0SVp6NHZPb1B0and6LWt2blFkV3ZKVERzbVY4TTBMYXo2b05JcVB0NXllUVJtWkduZE9DNXBGemQ3M2ZBdkZuODVYeHZKTXJGS29teG03NHlqQzlabW1RTE5QaU9ZNDd0THBGQ242by1feUVpV20tX29yZw?oc=5",
+          "date": "Fri, 20 Nov 2026",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Form 4 Borr Drilling Ltd: Jehan Mawjee (Chief Accounting Officer) For: 16 December - Investing.com Australia",
@@ -793,16 +1123,16 @@
           "source": "Investing.com Australia"
         },
         {
-          "title": "Insider Stock Purchases: October 13, 2026 - Quiver Quantitative",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaVZvaGx0cXVGcmlmX3JzaU9vcWV4M04wcDVHbnpCcEMzcmpsYXJrdU1tdTJpaUZTN3ZXYlEyS2tKU2s1X09nTm5ibWR2cU1rZUFYVUlUSzFybl9TNHh4VmlRM09WNkFmVWFUUHdKbzBBR0lENkczOW5fX2Nvd1ByZ0NuNTQzRHhBZ0szYWJwdmVBUDlKWVE?oc=5",
-          "date": "Tue, 22 Dec 2026",
-          "source": "Quiver Quantitative"
+          "title": "Borr Drilling\u2019s Mawjee Sells 100K Shares to Cover Costs - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc01yaE5wdklmaDQ2MmNnbHc5emE1QjY1anNQOGh2RWtrQ2NUakN4VzlYckEwOXJETDNtcXFDLVU5eF9WVG53alU4U2JqdU9UVUt1dXRUNWlLUlNCVXgyVlBIc3c2d3hwa1VfRk1od28yZ2ZUY21KTUJzLW5lN2xZa1RsMXpEbS1YUUlROFNTQm1oSS1sbUVfdm1CeTdmUzEweHliNVd0M0FQR0M1bHJEaA?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "StockTitan"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Fresh \u2014 latest filing 2 day(s) ago",
+        "label": "Fresh \u2014 latest filing 3 day(s) ago",
         "cls": "fresh"
       },
       "earnings_soon": false,
@@ -830,31 +1160,30 @@
       ]
     },
     {
-      "ticker": "TMCR",
+      "ticker": "ELUT",
       "call": "WATCH",
       "herd_pick": true,
       "short_candidate": false,
-      "buy_score": 6.1,
+      "buy_score": 5.8,
       "sell_score": 0.0,
-      "net_score": 6.1,
+      "net_score": 5.8,
       "distinct_buyers": 2,
       "distinct_sellers": 0,
       "evidence": [
-        "2026-12-17 CEO Paes-Braga Brian BUY $136,015",
-        "2026-12-17 CEO Paes-Braga Brian BUY $136,015",
-        "2026-12-16 DIRECTOR O'Neill Brian Thomas BUY $54,606",
-        "2026-12-16 DIRECTOR O'Neill Brian Thomas BUY $54,606",
-        "2026-12-16 CEO Paes-Braga Brian BUY $74,743",
-        "2026-12-16 CEO Paes-Braga Brian BUY $74,743"
+        "2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000",
+        "2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000",
+        "2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000",
+        "2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000",
+        "2026-12-17 DIRECTOR RAKIN KEVIN BUY $321,000",
+        "2026-12-17 CFO Ferguson Matthew BUY $71,400",
+        "2026-12-17 CFO Ferguson Matthew BUY $71,400"
       ],
       "company": {
-        "name": "Metals Royalty Co Inc.",
-        "industry": "Gold and Silver Ores"
+        "name": "ELUTIA INC.",
+        "industry": "Biological Products, (No Diagnostic Substances)"
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -866,73 +1195,106 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          2.01,
-          1.9,
-          1.76,
-          1.69,
-          1.79,
-          1.48,
-          1.35,
-          1.28,
-          1.33,
-          1.97,
-          2.67,
-          2.68,
-          2.4,
-          2.455
+          0.94,
+          1.0,
+          1.02,
+          0.91,
+          0.851,
+          1.0,
+          0.994,
+          1.0,
+          1.02,
+          1.03,
+          1.15,
+          1.13,
+          1.08,
+          1.09
         ]
       },
-      "price_now": 2.455,
-      "price_at_signal": 1.97,
-      "pct_since_signal": 24.62,
-      "pct_14d": 22.14,
+      "price_now": 1.09,
+      "price_at_signal": 1.02,
+      "pct_since_signal": 6.86,
+      "pct_14d": 15.96,
       "deep": {
-        "recent_filings": [],
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "date": "2026-12-14",
+            "summary": "Company Reg FD disclosure (investor materials); other notable events; exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1708527/000110465926136765/elut-20261210x8k.htm"
+          },
+          {
+            "form": "10-Q",
+            "date": "2026-11-10",
+            "summary": "Quarterly report: unaudited quarterly financials.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1708527/000110465926125317/elut-20260930x10q.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-11-05",
+            "summary": "Company announced results of operations (earnings); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1708527/000110465926123316/elut-20261105x8k.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-08-21",
+            "summary": "Company completed acquisition or disposal of assets; Reg FD disclosure (investor materials); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1708527/000110465926099731/elut-20260817x8k.htm"
+          },
+          {
+            "form": "10-Q",
+            "date": "2026-08-14",
+            "summary": "Quarterly report: unaudited quarterly financials.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1708527/000110465926097292/elut-20260630x10q.htm"
+          }
+        ],
         "about": ""
       },
       "actors": [
         {
-          "name": "Paes-Braga Brian",
-          "kind": "CEO",
-          "note": "3 Form 4 filings on record since 2026; 2 buys of TMCR in this tracker's ledger"
+          "name": "RAKIN KEVIN",
+          "kind": "DIRECTOR",
+          "note": "73 Form 4 filings on record since 2003; 1 buy of ELUT in this tracker's ledger"
         },
         {
-          "name": "O'Neill Brian Thomas",
-          "kind": "DIRECTOR",
-          "note": "2 Form 4 filings on record since 2026; 1 buy of TMCR in this tracker's ledger"
+          "name": "Ferguson Matthew",
+          "kind": "CFO",
+          "note": "72 Form 4 filings on record since 2004; 1 buy of ELUT in this tracker's ledger"
         }
       ],
       "news": [
         {
-          "title": "Metals Royalty Director O'Neill Buys 30,000 Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ1FMazlHaDh6Z1BYT1JDcGZhenBsazVKTGVaVi11MWtGUUdNREgtbG9HMUN6RHd3Vm1qLWdfcE85LXZweXEtRmNzR0RLb2h5aVZ3QS05TFpvSERFbE8xX0dFU2tTSmg5eWtmQUg1RTdMbjFXWlJ1bG1yT05aQVpGbmhjQVFuOVhpMVZpSXpwY1ZPQi10bFVGR0NSUF8ta25faTVGMTNMTllDellrYVJmZHA1WXNlZw?oc=5",
+          "title": "Elutia Inc. (ELUT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XdmpLZy1CbXA5a2NpaFNMTVp4OWdFM3JuVmxLUUxBT29mMnprdFVUTldXSVdIdm9LYmRRd09FWlp2MUxOVUl6SXhhNjA5cnlLWmc?oc=5",
           "date": "Fri, 18 Dec 2026",
-          "source": "StockTitan"
+          "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "symbol__ Stock Quote Price and Forecast - CNN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtYWZGLXcyODBZU3VXWXZkQlloMnkwcnQ4akI5WFRwd2IyZEp0c1BHU095OGpUT3JUTjlocUN0RHRxeFNtLXhYSkc2NGVsSDNv?oc=5",
-          "date": "Tue, 17 Mar 2026",
-          "source": "CNN"
+          "title": "Elutia director Kevin Rakin buys $321,000 in common stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUER6c1NMRmd5S0lzUTNPcUpabFhrNHA2elhtUmxQMWV0OG5vTEx1MkVxcTc2cDdDWElldlZvbFh2NHN3LXRYNm1SM0FLQV9VVjMwRkhrZDBScjNmaWpTME8xZHRLZ2dBb3B3c2VhSEV4OHlPdHRQajVYVXhoUjBGZXZYZHptU3p6UFNCNTdQV01LWWRXU3dMdXRwYWRUQlZubVhEcU1UNDItYjJfQXVZWVNySXdFSlI5UjhRNQ?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "Investing.com"
         },
         {
-          "title": "TMCR Stock Price and Chart \u2014 NASDAQ:TMCR - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1UDRwcW12eU0yRDRVaFZyVHBOVXNiWTUxaVJ3MXRabmlnbWJ3M3BsdVU2T1FRbnE1OTUzUndDVThWRFJhSW51SmR2Ry1jcS1DZjJyUk1VSzl4dXNq?oc=5",
-          "date": "Fri, 06 Mar 2026",
-          "source": "TradingView"
+          "title": "Elutia Inc. Reports Third Quarter 2026 Results and Plans NXT-41x FDA Submission - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOME8wRlQ2dDdQcC1jczQ4OGJVbWJWMFRtLWtzQ1RRTGRxQ1NtRE92ajBMS01wUWlPM1BLd1dDRFRYRkE3eGZ0Z0RBc0RRNEdZSXVsMVd6eDhWQXAwUHVrcTJBREhnZ19scUNobGJBQWFrUTNiRldld2dUcldpaHh1X2hNVTJtU0d2d2NTcmZFWmhLdEFxbHVJWlp1cXFGQjFaNEJEdVB4YTMyMkhIT004?oc=5",
+          "date": "Fri, 06 Nov 2026",
+          "source": "Nasdaq"
         },
         {
-          "title": "TMCR: The Metals Royalty Company Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBURVNyYnN6Slh6cVhKX2NCeG9UX3VqRzZNV2tkZnFlUG5LcWE4c2xFcXBiNFEzLWZtbUQtdW5IcGdYUF9YejZfbjl3?oc=5",
-          "date": "Thu, 26 Mar 2026",
-          "source": "Stocktwits"
+          "title": "Elutia Gains 10%, Insider Trades Reap Benefit - Webull",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1WFFodU42UEhTeklQZDZEMWlKVG9MTWQwUm9fOHYwQnpCZzRoZzNHYUttUk0yT0xzWDFjWmZ3UUdPLWY1c2hkbnNZSzl6eXVfRFZEMTFKODY?oc=5",
+          "date": "Fri, 04 Dec 2026",
+          "source": "Webull"
         },
         {
-          "title": "Metals Royalty CEO Paes-Braga Reports Indirect Purchases - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc0hYenQ5NGE3Q3ozV0NHN3lwTXZHNEZUYVpsRmltX2RUVlRGelg5MFN4cDFUQWZ2TTJmMkhPVWlEYWVacElidEpiOXByMlhjSDV0dzA1YVRGR0Yxd1drY2R6OWliUjlXNDBXcXBxYmVCelExYTFkc3Itajg0Y3VndGNIdEVPRzItLWFYMDhSM3o2N0k0a2FMZGFaYm9SQVprei1XVnJhd2pFa016UTVHNmc3cjdBdw?oc=5",
+          "title": "Elutia Director Rakin and Co-Filers Report 300K-Share Buy - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdnVET3JISnNGNTZQbUFvTUQtR0RiUTFxcEhPZTNuR01HSVpPc1NhT0Eyb3poLWRhdWxIdDVxSVRjRjBFanViclA0RGI5M1NaVTF6eHNTTDNOU1pmay00ZXp3VWZNMUJKRHlaZ3ZVa0ZJaVJDYTFtOVNPajBYTVJFeUItQWZuTzhGOVR3UDBlcUM4dHJ1eHVEWFpDb2ozZlRpdGJobGpUcw?oc=5",
           "date": "Fri, 18 Dec 2026",
           "source": "StockTitan"
         }
@@ -940,30 +1302,30 @@
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Edge partly spent \u2014 already +25% since disclosure",
-        "cls": "spent"
+        "label": "Recent \u2014 latest filing 7 days ago",
+        "cls": "mid"
       },
       "earnings_soon": false,
       "legislation": [
         {
-          "label": "Bills mentioning \u201cMetals Royalty\u201d",
+          "label": "Bills mentioning \u201cELUTIA\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Metals%20Royalty&source=legislation"
+          "url": "https://www.congress.gov/search?q=ELUTIA&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cMetals Royalty\u201d",
+          "label": "Hearings mentioning \u201cELUTIA\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Metals%20Royalty&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=ELUTIA&source=committeemeetings"
         },
         {
-          "label": "Bills mentioning \u201cGold and Silver Ores\u201d",
+          "label": "Bills mentioning \u201cBiological Products, (No Diagnostic Substances)\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Gold%20and%20Silver%20Ores&source=legislation"
+          "url": "https://www.congress.gov/search?q=Biological%20Products%2C%20%28No%20Diagnostic%20Substances%29&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cGold and Silver Ores\u201d",
+          "label": "Hearings mentioning \u201cBiological Products, (No Diagnostic Substances)\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Gold%20and%20Silver%20Ores&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=Biological%20Products%2C%20%28No%20Diagnostic%20Substances%29&source=committeemeetings"
         }
       ]
     },
@@ -972,9 +1334,9 @@
       "call": "WATCH",
       "herd_pick": true,
       "short_candidate": false,
-      "buy_score": 5.4,
+      "buy_score": 5.6,
       "sell_score": 0.0,
-      "net_score": 5.4,
+      "net_score": 5.6,
       "distinct_buyers": 2,
       "distinct_sellers": 0,
       "evidence": [
@@ -993,8 +1355,6 @@
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -1006,11 +1366,11 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          0.879,
-          0.873,
           0.852,
           0.83,
           0.839,
@@ -1022,15 +1382,23 @@
           0.781,
           0.837,
           1.02,
-          0.975
+          1.02,
+          0.97,
+          1.02
         ]
       },
-      "price_now": 0.975,
+      "price_now": 1.02,
       "price_at_signal": 0.781,
-      "pct_since_signal": 24.84,
-      "pct_14d": 10.92,
+      "pct_since_signal": 30.6,
+      "pct_14d": 19.72,
       "deep": {
         "recent_filings": [
+          {
+            "form": "8-K",
+            "date": "2026-12-23",
+            "summary": "Company listing/delisting notice; exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1854139/000143774926040700/zvia20261223_8k.htm"
+          },
           {
             "form": "10-Q",
             "date": "2026-11-04",
@@ -1054,12 +1422,6 @@
             "date": "2026-08-05",
             "summary": "Quarterly report: unaudited quarterly financials.",
             "url": "https://www.sec.gov/Archives/edgar/data/1854139/000143774926025925/zvia20260630c_10q.htm"
-          },
-          {
-            "form": "8-K",
-            "date": "2026-08-05",
-            "summary": "Company announced results of operations (earnings); exhibits/financial statements attached.",
-            "url": "https://www.sec.gov/Archives/edgar/data/1854139/000143774926025920/zvia20260609_8k.htm"
           }
         ],
         "about": ""
@@ -1078,40 +1440,40 @@
       ],
       "news": [
         {
+          "title": "Zevia PBC Receives NYSE Continued Listing Standard Notice - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTEptdW8yZGRiUWpFVy11NXRGMml3V3ZRZXFnU1U5dnN4eUZ1aHBLOXI0ZG1JZEZZZDFfYXVXRDNPVzVEN3NPcGlWYXlHa0lwTGFFbVJjRFIxT2tqNGNwTWtVTUpCWjZLZzNYS0ZUbnYtcVBnVFA2S1FZTDlKNGVhQ3dobl9URTRPWGpPRWp3Y0puQjg?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Nasdaq"
+        },
+        {
+          "title": "Zevia Gets NYSE Notice over Low Share Price, Enters Six-Month Cure Period - Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGFLNW1Xa21VWGdoRnpsbUptaVZTUUE2RDlVdTlJcFBQdFpVY1Z6a2NxNlRCbWdZYi11OEZacVVNbWFOOUVnMFd3UjFTZGpfbXB4cWdJZXVLcXI1Q2FYX1RSVHppRloxbE5GRXFRNUEtU25PUGFpRDlzYTBwdndzWS11MnVJcWN3MDdSaGhNNnZCZw?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Briefs Finance"
+        },
+        {
           "title": "Topline Capital buys $1.16 million in Zevia PBC stock - Investing.com",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU05rNmt1by1udDU3RThfNmhua2FBTHNabnUyOEkxX0ZDTGhTUnRqcjBrRmQyaEFGbWhCUlNfQVY1VVUtbm4zbVBSSG96Vm1tQVNkQ0tVTHVNSHNDZXd5eUJ0N1pOQ2lpcG1oajM2ZmMzQmZzR0lpNmR2enZwdmQxd28talNqaEtUVUZ0WkZLRG5ydHNzNlVjOEU1cFl1SmNrV0hNcTVEeDdveHM1TC1ONXhLUTMtTlU?oc=5",
           "date": "Sat, 19 Dec 2026",
           "source": "Investing.com"
         },
         {
+          "title": "Zevia Receives Continued Listing Standard Notice from NYSE - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGpvVmdBRVQxYkl3WE1zdmNzb2wtdDl1T3hMMDVrQ1J0dWRmaldQY25PY2lZTXFkU2QzMk9TRE81OGlpUzZFbWxrX3o0b0oxTG5LbzlIbzRiTDZQZHI4NmNRTVBSdUlKV0g3dURESExOZ1dlLVVBUTRrbXdMMGNjSmUtS1l3X3NXeUZaWEhva3hCbnFkWnVoZ2tuRW9kWWNUT3pZ?oc=5",
+          "date": "Wed, 23 Dec 2026",
+          "source": "Quantisnow"
+        },
+        {
           "title": "Topline Capital Management Buys Zevia PBC (ZVIA) - GuruFocus",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTdQTC1waTZpWHNPZktIbzc0MnN5bjlEUHNWTVhVdkRjTk95T1NTZVhHcHVoLUloRS1YclFNdHV3anZuU3dQZVBqZlRKSEI5M0ZUMDlMYml2RDZROVYwb29pRlhfTldSS2tIVWQwTXV1TWVkVGZjZmo1dU9KcDQwckl4SGl0bzNMX09oMDZ3?oc=5",
           "date": "Sat, 19 Dec 2026",
           "source": "GuruFocus"
-        },
-        {
-          "title": "Topline Capital buys $1.16 million in Zevia PBC stock - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanhyU2RTb29oa3ZuY2hDY3lKWUtWRVFDX0lsWktuRncyYVVUd1VpTGxCV0pnSzNEb3Y4WmstMGU5WDExVEpZWjloeW5IM0N4NkFJaVR3LVBadlFFakdWWDliZW5sQ3E0cF9iN0w2dkRjbUxxYXVraTk1ajRYOERqeFhtc25hRUYzUWpVSFhFanNXb00tNXlXNnJhZjRpUW1NeXZBYkVKQkZ0SW9XTEFPZVZNMFFDTXc?oc=5",
-          "date": "Sat, 19 Dec 2026",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Zevia (ZVIA) Stock Sinks As Margin Pressure Deepens Loss Concerns - Webull",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dmVPWUdCM3NmM0l6NFA1RFdiR3J5bzZsWS1tb1NPT01TMGVrd2lJRXVVY25Namt5RGpPdXdRZUl3NGVIb2VCbGkzQW5GQzN0Ry01a2RxeXA?oc=5",
-          "date": "Thu, 06 Aug 2026",
-          "source": "Webull"
-        },
-        {
-          "title": "Zevia: The Fanbase Nobody Can Find (NYSE:ZVIA) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYXU1TFl2U0RwaWViTE9tYmtTVllmRmhFSnotUEd3cGdWLU5QanFZX1o3R1l4WnIyUlNoWFRJeWp6Y1NlSGt4d2MzRmZxendJTHROX0ZmODNmWnFLYVVhTTlSSWVJOEVMbmM3YXh6ZktxWTdOR3pOUkpwMGN1bXA2allB?oc=5",
-          "date": "Sun, 09 Aug 2026",
-          "source": "Seeking Alpha"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Edge partly spent \u2014 already +25% since disclosure",
+        "label": "Edge partly spent \u2014 already +31% since disclosure",
         "cls": "spent"
       },
       "earnings_soon": false,
@@ -1139,29 +1501,27 @@
       ]
     },
     {
-      "ticker": "CMCL",
+      "ticker": "FBLG",
       "call": "WATCH",
       "herd_pick": true,
       "short_candidate": false,
-      "buy_score": 2.7,
+      "buy_score": 2.9,
       "sell_score": 0.0,
-      "net_score": 2.7,
+      "net_score": 2.9,
       "distinct_buyers": 2,
       "distinct_sellers": 0,
       "evidence": [
-        "2026-12-16 DIRECTOR Gapare Victor BUY $249,998",
-        "2026-12-16 DIRECTOR Gapare Victor BUY $249,998",
-        "2026-12-15 OFFICER Chester Adam David Mark BUY $31,286",
-        "2026-12-15 OFFICER Chester Adam David Mark BUY $31,286"
+        "2026-12-17 OFFICER Khoja Hamid BUY $50,570",
+        "2026-12-17 OFFICER Khoja Hamid BUY $50,570",
+        "2026-12-17 DIRECTOR Lewis Jon Slade BUY $157,700",
+        "2026-12-17 DIRECTOR Lewis Jon Slade BUY $157,700"
       ],
       "company": {
-        "name": "Caledonia Mining Corp Plc",
-        "industry": "Gold and Silver Ores"
+        "name": "FibroBiologics, Inc.",
+        "industry": "Pharmaceutical Preparations"
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -1173,78 +1533,113 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          18.15,
-          18.95,
-          19.02,
-          18.55,
-          19.37,
-          18.33,
-          18.59,
-          18.15,
-          17.8,
-          17.52,
-          18.29,
-          18.23,
-          18.17,
-          18.3
+          0.647,
+          0.595,
+          0.53,
+          0.312,
+          0.12,
+          0.106,
+          0.065,
+          0.053,
+          0.042,
+          0.039,
+          0.04,
+          0.026,
+          0.02,
+          0.0316
         ]
       },
-      "price_now": 18.3,
-      "price_at_signal": 17.8,
-      "pct_since_signal": 2.81,
-      "pct_14d": 0.83,
+      "price_now": 0.0316,
+      "price_at_signal": 0.042,
+      "pct_since_signal": -24.76,
+      "pct_14d": -95.12,
       "deep": {
-        "recent_filings": [],
+        "recent_filings": [
+          {
+            "form": "8-K",
+            "date": "2026-12-18",
+            "summary": "Company entered a material agreement; unregistered share sale; Reg FD disclosure (investor materials).",
+            "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526503201/fblg-20261217.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-12-14",
+            "summary": "Company executive/director departure or appointment.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526495178/fblg-20261211.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-12-11",
+            "summary": "Company executive/director departure or appointment.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526493828/fblg-20261110.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-12-08",
+            "summary": "Company Reg FD disclosure (investor materials); exhibits/financial statements attached.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526490287/fblg-20261208.htm"
+          },
+          {
+            "form": "8-K",
+            "date": "2026-12-08",
+            "summary": "Company listing/delisting notice.",
+            "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526489977/fblg-20261207.htm"
+          }
+        ],
         "about": ""
       },
       "actors": [
         {
-          "name": "Chester Adam David Mark",
-          "kind": "OFFICER",
-          "note": "2 Form 4 filings on record since 2026; 1 buy of CMCL in this tracker's ledger"
+          "name": "Lewis Jon Slade",
+          "kind": "DIRECTOR",
+          "note": "1 Form 4 filings on record since 2026; 1 buy of FBLG in this tracker's ledger"
         },
         {
-          "name": "Gapare Victor",
-          "kind": "DIRECTOR",
-          "note": "2 Form 4 filings on record since 2026; 1 buy of CMCL in this tracker's ledger"
+          "name": "Khoja Hamid",
+          "kind": "OFFICER",
+          "note": "8 Form 4 filings on record since 2024; 1 buy of FBLG in this tracker's ledger"
         }
       ],
       "news": [
         {
-          "title": "Caledonia Mining Corporation Plc (CMCL) Stock Price and Data - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNkJIejJ4MWl5dDE4NVVvbk9ac2FfT1dzRW5WZ2t4VWx5VTQ3dkJWVUhXcXY3Ymk4VWFNdEcxLUc4RGhWalB5TVBMRTA1VF9YM3RYTFBWWWJELXpkS3kxR05RWEpoeUY2?oc=5",
-          "date": "Tue, 08 Dec 2026",
-          "source": "Business Insider"
+          "title": "FibroBiologics, Inc. (FBLG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3QzR4dDU4SjEwcDl6bnpkdXJkVVptZHhrR3ZJUXZUV0lGNGJWZDBLNXRYeWtTOXZUajl0a2hwdlFLS0Y3a3k3YmNZSjZHUTA0amc?oc=5",
+          "date": "Wed, 23 Dec 2026",
+          "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "Caledonia Mining Corp PLC (CMCL) General Counsel Chester Adam David Mark Buys 1,719 Shares - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXRibGQ4N05aQ1BWclltRlpVRmh4bU5WM0ItWEsweWRZVnNqUTdOdkM2R3pfZVBqSnotdW5CMk1mbXVZS0VEc2dYWDJDVkFpUk5qVEd0TVVPa1NmLVd3SXJ1VVFmWkRRRmlqSWxfWmtnTi01V2x3OThyc3pNN3NFN0FGR1ZEdld5M0RSN3E3MHZVTHdZMWZ6MjBXR1k4bXZTNTFPLVc4QVJ4YldlYXZFZzlMd2JNekFpSXUyS2R5bXdnUHJt?oc=5",
-          "date": "Thu, 17 Dec 2026",
-          "source": "GuruFocus"
+          "title": "FibroBiologics (FBLG) Stock Climbs 46% Overnight After Insider Buy Disclosure - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmJpMWNLdU1GdlA2OXBobUxnQmNhWW52YmhqSEdNZEtNU0tyNHhkVkU4dlpweTJLYnAxZU5oUG94TldqalRaWFJqbFE0dG5BNG5lQ2ltLXZEM0VhV2FNdC1MOUIwQmtMMmVnWHFoM0ljSVc4NWY4UDR2UXBMZnFZWFI5dkVXWVlNdldpVnhsckpXaGM4TGlRc25ORFJxWmt2b3VVSjJfLUFCdHZodDV5bnNnSFpNX3dobDY0VFdJaFBqdy1ZTHdNT2h3QQ?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "Benzinga"
         },
         {
-          "title": "Form 4 Caledonia Mining Corp Plc: Victor Gapare (Director, 10% Owner) For: 16 December - Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQnB4T3RpeVptbUt2Z0dLLVRZQkNTLWNCZ3R3bFI1eExHTVE4azJ2cXQ2SjNldjJKWlNfbXJlS1piMWFWS3pXUTE4UHlfT2NlT3g5dzF5UExaZHNSSXdiWjhLRFBnV2JRS1RvaDlUOFNUWGlrajhXVVpydjQ5RDBVN0VwQ1dGQjRlbVVCeDJGcTJyQjFuQ0hrbThpR1EtWmE4VEdIWF9RR3E3UjJTclNHNnhmdEVvVXhVYWR5bXBURlFDOTNKY28ySWtqRjdkS2pzak1Id1V0dTM?oc=5",
-          "date": "Sun, 20 Dec 2026",
-          "source": "Investing.com Canada"
+          "title": "FibroBiologics, Inc. (FBLG) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XTDNUeE1iSlV1aFMzUmc5aFRDSGhCS2JfaGE5UnFtaGZOaFZ0OWZaX0VwcVltaGpwZnY0TWV4MHotTXJFZHVCaVQ1MTVYMWpYYlE?oc=5",
+          "date": "Tue, 22 Dec 2026",
+          "source": "Yahoo Finance UK"
         },
         {
-          "title": "Caledonia Mining General Counsel Chester Buys 1,719 Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenJyTjgycmlaRGpuczlwZG1MZ0hHWXlsM25TMGJnYTR2N1ZQbTBBOGJZVEpCSDdxSkc4bFh5YlNFaU13LUZkUzgwTkVocG5DUFRheHpoR0xiMjhZd3E0aVFuZ2I2bVMxT3d1T2lDUUV4emQtWmlRM3Z6QzNCTWxDbnNPZEFWR2J5bHByUURCOHpmR1YyTEx3MHo2aTgtbmEteExvM28xb3lWckVLOFlZTVpKTk5pSEZoZHlj?oc=5",
-          "date": "Thu, 17 Dec 2026",
-          "source": "StockTitan"
+          "title": "FibroBiologics (FBLG) Stock Climbs 46% Overnight After Insider Buy Disclosure - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXJZbzlhdXVOb1JjdGs2LUd5R0Zwb2h3Zl8tYzhMZVoyMkFiZ2dTWmNzOFo5Q0xOTHJmbW94dTNKYUxVMkpuSlNiaHM3a2tKUzEtQzNQRURtMnNVYXRnZFJjMnJmOGxBRHNDOHdNWjBRRkpWc25xYWg2TVVZSUtHVThRNTlxZVY5SFRtNDV5Z3J5eXJSYk4yQkl5WjBQZm80N2dGck1jQjFhQ3NuQXJzeXZNUnplVUpJb19NRWNGX2R6ajhOc3ZkZnNnUlBXdw?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "TradingView"
         },
         {
-          "title": "Caledonia Mining Corporation Plc (CMCL) Reports Q1 2026 Results - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGhJVXU3bEtVUlpLU2FPc0hqY1JvWjNkUlFhamRfbHN6RXhCR0VPZUxBSmZreUtnZXplaHAwRXIyek5DRjZWMW5iTW1oRkl4OTAtSmc0TzZfVGlyeTkzenFFVmIxYzQ3QnZoanptMkNpZW1WeXl2RGxKcFRfRDFHaU9CRzRvYUxNbGFKeklWYUNuZWN6V2I2OEZ5Q1JhY1R0eDFVOQ?oc=5",
-          "date": "Sat, 13 Jun 2026",
-          "source": "Yahoo Finance"
+          "title": "FibroBiologics, Inc. Enters Into Securities Purchase Agreements for Private Placement Offering - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEpwSVZXTXVNQ3FQQVJpa2RRTlBOaXZjaGRYZUlTQkQ1QWc2VWxKLXlaYW9tcGMzVVlHeUp3R0dxbWN2cnpKM2x0dFFOVS0tRG5uNGR2Wi1iUklfd0dJaFFHRkh3UjZxeFBkX2x3VUJZQU91Mnc1YzZ1TGxRQVN6NVFlZVVwOGRnUmJoNFc1QVNKb2wzQmdRcGh6T2I5QzVhUU1kc2tfMWdPWFVrdEV3dktKTmJjZw?oc=5",
+          "date": "Fri, 18 Dec 2026",
+          "source": "Nasdaq"
         }
       ],
-      "news_flags": [],
+      "news_flags": [
+        "share offering (dilution)"
+      ],
       "themes": [],
       "timing": {
         "label": "Recent \u2014 latest filing 7 days ago",
@@ -1253,24 +1648,24 @@
       "earnings_soon": false,
       "legislation": [
         {
-          "label": "Bills mentioning \u201cCaledonia Mining\u201d",
+          "label": "Bills mentioning \u201cFibroBiologics\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Caledonia%20Mining&source=legislation"
+          "url": "https://www.congress.gov/search?q=FibroBiologics&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cCaledonia Mining\u201d",
+          "label": "Hearings mentioning \u201cFibroBiologics\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Caledonia%20Mining&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=FibroBiologics&source=committeemeetings"
         },
         {
-          "label": "Bills mentioning \u201cGold and Silver Ores\u201d",
+          "label": "Bills mentioning \u201cPharmaceutical Preparations\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Gold%20and%20Silver%20Ores&source=legislation"
+          "url": "https://www.congress.gov/search?q=Pharmaceutical%20Preparations&source=legislation"
         },
         {
-          "label": "Hearings mentioning \u201cGold and Silver Ores\u201d",
+          "label": "Hearings mentioning \u201cPharmaceutical Preparations\u201d",
           "browse": true,
-          "url": "https://www.congress.gov/search?q=Gold%20and%20Silver%20Ores&source=committeemeetings"
+          "url": "https://www.congress.gov/search?q=Pharmaceutical%20Preparations&source=committeemeetings"
         }
       ]
     },
@@ -1300,8 +1695,6 @@
       },
       "trend": {
         "dates": [
-          "2026-12-03",
-          "2026-12-04",
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
@@ -1313,11 +1706,11 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ],
         "closes": [
-          21.31,
-          21.73,
           21.14,
           19.06,
           19.98,
@@ -1329,13 +1722,15 @@
           22.37,
           20.7,
           21.96,
-          21.26
+          21.72,
+          21.38,
+          20.98
         ]
       },
-      "price_now": 21.26,
-      "price_at_signal": 19.77,
-      "pct_since_signal": 7.54,
-      "pct_14d": -0.23,
+      "price_now": 20.98,
+      "price_at_signal": 20.48,
+      "pct_since_signal": 2.44,
+      "pct_14d": -0.76,
       "deep": {
         "recent_filings": [
           {
@@ -1395,6 +1790,18 @@
       ],
       "news": [
         {
+          "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
+          "date": "Wed, 23 Dec 2026",
+          "source": "Business Insider"
+        },
+        {
+          "title": "Seaport Therapeutics, Inc. Market Cap \u2013 NASDAQ:SPTX - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LcWJaV3hkaU1iR0VxVzBla0NUNDJDckxaa0FldnZVaTJYamdodFZOOVcxc1JFek1aakhZUlVCTU5hLXBVUlNuSW1Hc2JUbDhGY1hTbE5zbE1RSFRFaFNNVzg3UnM0VGRqZ2c3OWNONDFBdWhTVEJRVUxn?oc=5",
+          "date": "Thu, 24 Dec 2026",
+          "source": "TradingView"
+        },
+        {
           "title": "Seaport Therapeutics gains 14% as shares rebound from three-day slide (SPTX) - Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXdnMnJhUTh6NmlyMnlmd0ZPMjdYWWlpcjAwcjFuVlhlN0hUQjlTUE53WUhWMEd3YjBEbFIxMmVBRnVCQkNlQUZ1c29LeExrS3NTVTFTaVFqTVRtdWR4a3c5QjhtTU1rcWlZMUJnNkdpdW9iaVVwREU2MlJtLVhHZGVqR1JPd2Q4b1pvV1ZkYUxuNTZ4bGpSc1FCVnFPV1JPQ0RqVXFmbkVQUQ?oc=5",
           "date": "Thu, 17 Dec 2026",
@@ -1407,28 +1814,16 @@
           "source": "Nasdaq"
         },
         {
-          "title": "Seaport Therapeutics, Inc.(NasdaqGS: SPTX) added to Russell 2500 Growth Index - www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWdlcC1mcGEyNWlzbmtOTW1xS3hQYmdTQlRmZ1kwVFJmOUtJeEJhcjVpZmwxX1pxbzNyQ09VX1pJQ2UzZlVtMlJac1VnektWaVlyVFdQbV8zaGdBeVRzSGgtTDNfMVZ1NDlXM0dQQ1JZTnFLREJhUFliaGJOa1ZtaVNPYVJWd0xGdnBxUG1mcWtDRkVFenhmNk1IcnVmSzhvWEFLOXZSUUxPRXp1TF8xMHdnS2RkdDFPZHhpLVRPXzJDY1Vs?oc=5",
-          "date": "Fri, 18 Dec 2026",
-          "source": "www.marketscreener.com"
-        },
-        {
           "title": "Seaport Therapeutics, Inc. (SPTX) stock price, news, quote and history - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzcHFLYlFYZ0c4RUF3SFFINFJ1SkxncktTTDlWOWJsdlY4WlU2U205TFpQZ20xR3FLSkt1OXBPV3h6NUliZTh5YW9DQ1hyU3VIWWc?oc=5",
           "date": "Sun, 03 May 2026",
           "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "Seaport Therapeutics\u2019 Peterson Buys 16,666 Shares in IPO - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1pIa3JlTUphUWtzV2R6c296OU1FaGN5VjF1TFJ1bkxidU5TeWcwX3QzUG01d1FGWjA1WmVrOU1Fdlo0RWJndjU3c1BTR1YwV1gxTVVBZHh2cFlmZGZYdnI4SHJlenJhempMNWxyT0ZxaVJwNHRhOEk2X29xV0hlaGhvUnZkVzhtbEdtclhST3Ztd3FKQ0lLNDdQUm5SYjVOMEM3eWI0TUtITDFSZEw0d3JWUnJmYkRhQnc?oc=5",
-          "date": "Fri, 18 Dec 2026",
-          "source": "StockTitan"
         }
       ],
       "news_flags": [],
       "themes": [],
       "timing": {
-        "label": "Aging \u2014 latest filing 233 days ago; edge decays over weeks",
+        "label": "Aging \u2014 latest filing 234 days ago; edge decays over weeks",
         "cls": "spent"
       },
       "earnings_soon": false,
