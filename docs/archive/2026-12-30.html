@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InsiderEdge — Wednesday, December 30, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1F7F3;--card:#FFFFFF;--ink:#183B31;--mut:#5F7A6E;
+--line:#DCE8DF;--brand:#0E8F6E;--buy:#17A374;--sell:#E15A72;
+--watch:#CE8A1B}
+@media (prefers-color-scheme:dark){
+:root{--bg:#0E1F1A;--card:#163028;--ink:#E9F2EC;--mut:#93AC9F;
+--line:#25443A;--brand:#4FC79E;--buy:#3BC48F;--sell:#F2848F;--watch:#E4B45C}
+.card,.kpi,.panel{box-shadow:0 1px 2px rgba(0,0,0,.28),0 10px 28px rgba(0,0,0,.24)}
+body{-webkit-font-smoothing:antialiased}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);
+font:15.5px/1.6 Nunito,system-ui,sans-serif;padding:1.1rem;
+-webkit-font-smoothing:antialiased}
+.wrap{max-width:1060px;margin:0 auto}
+.masthead{display:flex;align-items:center;gap:.8rem;padding:.4rem 0 1.1rem}
+.logo{font:700 1.35rem 'Quicksand',sans-serif;letter-spacing:-.02em}
+.logo b{color:var(--brand)}
+.date{color:var(--mut);font-size:.85rem}
+.arch{margin-left:auto;font-size:.82rem;font-weight:600;color:var(--brand);
+text-decoration:none;background:color-mix(in srgb,var(--brand) 10%,var(--card));
+padding:.4rem .8rem;border-radius:999px}
+.num{font-family:'Quicksand',sans-serif;font-variant-numeric:tabular-nums}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+gap:.7rem;margin-bottom:1.4rem}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:20px;
+padding:.85rem 1rem;display:flex;flex-direction:column;gap:.1rem;
+box-shadow:0 1px 2px rgba(23,32,43,.05)}
+.kpi .big{font-size:1.7rem;font-weight:700;color:var(--c)}
+.kpi .lbl{color:var(--mut);font-size:.76rem;text-transform:uppercase;
+letter-spacing:.07em;font-weight:600}
+section{margin:0 0 1.8rem}
+h2{font:700 1.02rem 'Quicksand',sans-serif;margin:0 0 .8rem;
+letter-spacing:-.01em}
+.cnt{color:var(--mut);font-weight:500;font-size:.9rem}
+.grid{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;
+box-shadow:0 1px 2px rgba(23,32,43,.05),0 10px 28px rgba(23,32,43,.05);
+overflow:hidden}
+.head{display:flex;align-items:center;gap:.7rem;padding:.85rem 1rem;
+background:color-mix(in srgb,var(--c) 7%,var(--card));
+border-bottom:1px solid color-mix(in srgb,var(--c) 18%,var(--line))}
+.pill{background:var(--c);color:#fff;font:700 .72rem Nunito;
+padding:.28rem .65rem;border-radius:999px;white-space:nowrap}
+.title{display:flex;flex-direction:column;min-width:0}
+.tk{font:700 1.12rem 'Quicksand',sans-serif;letter-spacing:-.01em}
+.co{color:var(--mut);font-size:.78rem;white-space:nowrap;overflow:hidden;
+text-overflow:ellipsis}
+.net{margin-left:auto;color:var(--mut);font-size:.82rem}
+.body{padding:.95rem 1rem 1.05rem}
+.ind{font-size:.78rem;margin-bottom:.35rem}
+.about{font-size:.85rem;color:color-mix(in srgb,var(--ink) 82%,var(--mut));margin:.2rem 0 .65rem}
+.stats{display:flex;gap:1.15rem;flex-wrap:wrap;margin:.4rem 0 .5rem}
+.stat{display:flex;flex-direction:column;gap:.05rem}
+.lbl{font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;
+color:var(--mut);font-weight:600}
+.val{font-size:.98rem;font-weight:500}
+.up{color:var(--buy)}.dn{color:var(--sell)}
+.spark{width:100%;height:52px;margin:.25rem 0;display:block}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{font:700 .72rem Nunito;padding:.3rem .6rem;border-radius:999px}
+.chip-short{background:color-mix(in srgb,var(--sell) 12%,var(--card));color:var(--sell)}
+.chip-earn{background:color-mix(in srgb,var(--watch) 14%,var(--card));color:var(--watch)}
+.meta{font-size:.8rem;margin:.45rem 0 .1rem}
+.mut{color:var(--mut)}
+.tiny{font-size:.73rem;margin-top:.3rem}
+.btns{display:flex;gap:.5rem;margin:.7rem 0 .1rem;flex-wrap:wrap}
+.btn{font:800 .84rem Nunito;text-decoration:none;padding:.55rem 1rem;
+border-radius:14px;flex:1;text-align:center;min-width:96px}
+.bt-buy{background:color-mix(in srgb,var(--buy) 13%,var(--card));color:var(--buy)}
+.bt-sell{background:color-mix(in srgb,var(--sell) 12%,var(--card));color:var(--sell)}
+.bt-skip{background:color-mix(in srgb,var(--mut) 12%,var(--card));color:var(--mut)}
+.bt-ask{background:var(--brand);color:#fff}
+.browse-head{margin-top:.55rem;text-transform:uppercase;letter-spacing:.07em;
+font-size:.66rem;font-weight:700;list-style:none}
+.browse a{font-weight:400;font-size:.8rem;color:var(--mut)}
+.chartpanel{margin-bottom:1rem}
+.bigchart{width:100%;height:auto;display:block}
+.legend{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.5rem;font-size:.82rem}
+.lg{display:inline-flex;align-items:center;gap:.35rem}
+.lg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.chip-herd{background:color-mix(in srgb,var(--brand) 9%,var(--card));
+color:var(--brand);border:1px dashed color-mix(in srgb,var(--brand) 45%,var(--card))}
+.mtk{color:var(--brand);font-weight:700;text-decoration:none}
+html{scroll-behavior:smooth}
+.chip-theme{background:color-mix(in srgb,var(--brand) 12%,var(--card));color:var(--brand)}
+.mrow{margin:.55rem 0}
+.mtop{display:flex;justify-content:space-between;gap:.8rem;align-items:baseline;flex-wrap:wrap}
+.mname{font-weight:700;font-size:.9rem}
+.chip-fresh{background:color-mix(in srgb,var(--buy) 13%,var(--card));color:var(--buy)}
+.chip-mid{background:color-mix(in srgb,var(--watch) 14%,var(--card));color:var(--watch)}
+.chip-spent{background:color-mix(in srgb,var(--mut) 14%,var(--card));color:var(--mut)}
+.chip-news{background:color-mix(in srgb,var(--sell) 10%,var(--card));
+color:var(--sell);border:1px dashed color-mix(in srgb,var(--sell) 45%,var(--card))}
+.btn:focus-visible,summary:focus-visible{outline:2px solid var(--brand);
+outline-offset:2px}
+details{border-top:1px solid var(--line);margin-top:.7rem;padding-top:.6rem}
+summary{cursor:pointer;font-size:.86rem;font-weight:600;color:var(--brand);
+list-style:none;display:flex;align-items:center;gap:.4rem}
+summary::before{content:"›";display:inline-block;transition:transform .15s;
+font-size:1rem;color:var(--mut)}
+details[open] summary::before{transform:rotate(90deg)}
+.mono li{font-family:'Quicksand',sans-serif;font-size:.76rem;margin:.3rem 0}
+.mono,.list{margin:.5rem 0 0 1.15rem;font-size:.83rem;padding:0}
+.list li{margin:.4rem 0}
+.list a{color:var(--ink);font-weight:500}
+.empty{padding:.4rem 0}
+.banner{background:color-mix(in srgb,var(--watch) 12%,var(--card));
+border:1px solid color-mix(in srgb,var(--watch) 40%,var(--card));border-radius:14px;
+padding:.75rem 1rem;color:color-mix(in srgb,var(--watch) 70%,var(--ink));font-size:.88rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;
+padding:1rem 1.1rem;box-shadow:0 1px 2px rgba(23,32,43,.05)}
+.verdict{font-size:.92rem;margin-bottom:.7rem}
+.tablewrap{overflow-x:auto}
+.sc{width:100%;border-collapse:collapse;font-size:.82rem}
+.sc th{text-align:left;color:var(--mut);font-weight:600;font-size:.68rem;
+text-transform:uppercase;letter-spacing:.07em;padding:.35rem .55rem;
+border-bottom:1px solid var(--line)}
+.sc td{padding:.42rem .55rem;border-bottom:1px solid var(--line)}
+.tkr{font-weight:600}
+.prog{height:6px;background:color-mix(in srgb,var(--mut) 12%,var(--card));border-radius:999px;margin:.2rem 0 .6rem;
+overflow:hidden}
+.prog i{display:block;height:100%;background:var(--c);border-radius:999px}
+.slim .body{padding-top:.7rem}
+footer{border-top:1px solid var(--line);padding-top:1rem;margin-top:1.5rem;
+color:var(--mut);font-size:.76rem}
+@media (prefers-reduced-motion:no-preference){
+.card{transition:box-shadow .18s,transform .18s}
+.card:hover{box-shadow:0 2px 4px rgba(23,32,43,.06),0 16px 36px rgba(23,32,43,.09)}}
+</style></head><body><div class="wrap">
+<header class="masthead"><span class="logo">Insider<b>Edge</b></span>
+<span class="date">Wednesday, December 30, 2026 · 3 hidden by your not-interested list</span>
+<a class="arch" href="archive/">Archive</a></header>
+<div class="strip"><div class="kpi" style="--c:#17A374"><span class="num big">0</span><span class="lbl">buy</span></div><div class="kpi" style="--c:#E15A72"><span class="num big">1</span><span class="lbl">sell / avoid</span></div><div class="kpi" style="--c:#CE8A1B"><span class="num big">5</span><span class="lbl">watchlist</span></div><div class="kpi" style="--c:var(--brand)"><span class="num big">27.3%</span><span class="lbl">beat SPY</span></div></div><section><h2>Where insiders are herding</h2><div class="panel"><p class="mut tiny" style="margin-bottom:.6rem">Industries with the heaviest unplanned insider cluster-buying this window — bottom-up trend detection from the people who know first.</p><div class="mrow"><div class="mtop"><span class="mname">Biological Products, (No Diagnostic Substances)</span><span class="mut tiny">3 distinct buyers · <a class="mtk" href="#c-CLDI">CLDI</a></span></div><div class="prog"><i style="width:100%;background:var(--brand)"></i></div></div></div></section><section><h2>Buy signals <span class="cnt">0</span></h2><div class="grid"><p class="mut empty">No names met the threshold today. Sitting out is a position.</p></div></section><section><h2>Sell / avoid <span class="cnt">1</span></h2><div class="grid">
+<article class="card" id="c-ESLT" style="--c:#E15A72">
+  <header class="head">
+    <span class="pill">Sell / avoid</span>
+    <div class="title"><span class="tk">ESLT</span>
+      <span class="co">ELBIT SYSTEMS LTD</span></div>
+    <span class="net num">net -60.0</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Aircraft Parts &amp; Auxiliary Equipment, NEC</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$852.13</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$847.32</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num up">+0.6%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+11.8%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g34881" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E15A72" stop-opacity=".22"/><stop offset="1" stop-color="#E15A72" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,46.0 15.4,33.6 30.8,29.8 46.2,22.3 61.5,21.2 76.9,12.0 92.3,9.9 107.7,6.0 123.1,10.0 138.5,11.2 153.8,15.6 169.2,14.9 184.6,12.7 200.0,7.9 200,52" fill="url(#g34881)"/><polyline points="0.0,46.0 15.4,33.6 30.8,29.8 46.2,22.3 61.5,21.2 76.9,12.0 92.3,9.9 107.7,6.0 123.1,10.0 138.5,11.2 153.8,15.6 169.2,14.9 184.6,12.7 200.0,7.9" fill="none" stroke="#E15A72" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 8 days ago</span></div>
+    <p class="mut meta">0 buyer(s) · 8 seller(s) · score 0.0 / 60.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+ESLT&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+ESLT&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20ESLT%20%28ELBIT%20SYSTEMS%20LTD%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20SELL%20today%20based%20on%20insider/congressional%20trading%20clusters%20%280%20buyers%2C%208%20sellers%2C%20net%20score%20-60.0%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+ESLT&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yWktCZHU4dVZjRzRvaVhBTExNX1U3elQxVVgzMnAzSnNIRnM5bERQdjJfWUJaTmZ6aXhuVXVXMlBPbEZQaHpyT0lFcUlNQlE5ZF9RZ2JQeUNOVldwNUs0?oc=5" target="_blank" rel="noopener">Elbit Systems Ltd. (ESLT) Stock Forecast &amp; Price Prediction 2026–2030 - CoinCodex</a><div class="mut tiny">CoinCodex · Sun, 27 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9aT3dVdHYyNEg4VXhFX1ZJWHFhNnFGR2dNbi1Sakl4R0IybzZOTTZ2RUxtaHcxZ2dXS0lXamdNdXJIRmI0TXFWOEdhaFBhOUZIbGdWX2hlREdtM1JiMGQ0RG1Kdl90Rlc3RnRBUUNxYkFNcG0yME1GMg?oc=5" target="_blank" rel="noopener">ESLT Gains 18.2% in the Past Month. Can Its Earnings Rise Further? - Yahoo! Finance Canada</a><div class="mut tiny">Yahoo! Finance Canada · Wed, 30 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzJxc3REUzVXN0YtN1FBTndUemRhREMzRVFINThBRWVsWGo3TVBaaW05WmNoUWNTQW5ZcEFJcV9HV2UzUzZfTkpPdTlzeFBDSUhLQXIxY05UaVg2VzRfa2pnNFRwcVRaano5bmZBWnVMLTVVZ2RpVnY2VnVCNlpQdlQzYnhaeDFla0x0b1p5UWJwd292ZkZsSTl0NktweEVCdEt1NER6UHRuanVzYndsd3JvT3VVYmpfYjhB?oc=5" target="_blank" rel="noopener">ESLT Gains 18.2% in the Past Month. Can Its Earnings Rise Further? - TradingView</a><div class="mut tiny">TradingView · Wed, 30 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUVlwal9TdzcxWUE4Ry04UkZFV1dzYThXZGlEaTRyYUZ3cFgyeVozU1lsVUJPRVdLaldSdGRVdlFmNzBCTmZpejBlZk5iR1YtX2NhTkxaWXZYT29oMVdsRmd3V2U4OVJCMlVhTllXcmE2eG5taW9Qc2xuM2NPSllaenNsWkU5SkN3VllyVzV1Q0xsQTBlU0Vva2xZcTl1WkZ0VmZFMGVuZnRVRWJOTWJsOW5kSUg4OHVHSG1LSWtqZWExOHc?oc=5" target="_blank" rel="noopener">Elbit Systems: Bezhalel Machlis Sells $98 Million In Stock - Benzinga</a><div class="mut tiny">Benzinga · Tue, 29 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ybzAzSG9nQjBKY21YOTRBZUs5ZXRZeWFsa19KaE9qc3VuWWtscTB1dmRqVlNjUnZJYmFRTnlFSldXUElNVHItS25EbmR3ZndPeHNJZkpWZ2ZjdUxmUnlWTUZVRWpVc3Rn?oc=5" target="_blank" rel="noopener">Elbit Systems Ltd (ESLT) Stock Price and Data - Business Insider</a><div class="mut tiny">Business Insider · Tue, 08 Dec 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-22 PRESIDENT Shmuely Yoram SELL $12,201,660</li><li>2026-12-22 PRESIDENT Shmuely Yoram SELL $12,201,660</li><li>2026-12-22 PRESIDENT Sabag Oren Yaacov SELL $10,981,335</li><li>2026-12-22 PRESIDENT Sabag Oren Yaacov SELL $10,981,335</li><li>2026-12-22 PRESIDENT Kril Ran SELL $12,201,660</li><li>2026-12-22 PRESIDENT Kril Ran SELL $12,201,660</li><li>2026-12-22 PRESIDENT Delmar Haim Daniel SELL $9,761,805</li><li>2026-12-22 PRESIDENT Delmar Haim Daniel SELL $9,761,805</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">8</span></summary>
+      <ul class="list"><li><b>Ariel Jonathan</b> <span class="mut">(PRESIDENT)</span><div class="mut tiny">2 Form 4 filings on record since 2026; 1 sale of ESLT in this tracker&#x27;s ledger</div></li><li><b>Cohen Boaz</b> <span class="mut">(PRESIDENT)</span><div class="mut tiny">1 Form 4 filings on record since 2026; 1 sale of ESLT in this tracker&#x27;s ledger</div></li><li><b>Delmar Haim Daniel</b> <span class="mut">(PRESIDENT)</span><div class="mut tiny">3 Form 4 filings on record since 2026; 1 sale of ESLT in this tracker&#x27;s ledger</div></li><li><b>Sabag Oren Yaacov</b> <span class="mut">(PRESIDENT)</span><div class="mut tiny">2 Form 4 filings on record since 2026; 1 sale of ESLT in this tracker&#x27;s ledger</div></li><li><b>Kagan Yaacov Shimon</b> <span class="mut">(CFO)</span><div class="mut tiny">1 Form 4 filings on record since 2026; 2 sales of ESLT in this tracker&#x27;s ledger</div></li><li><b>Shmuely Yoram</b> <span class="mut">(PRESIDENT)</span><div class="mut tiny">2 Form 4 filings on record since 2026; 1 sale of ESLT in this tracker&#x27;s ledger</div></li><li><b>Kril Ran</b> <span class="mut">(PRESIDENT)</span><div class="mut tiny">2 Form 4 filings on record since 2026; 1 sale of ESLT in this tracker&#x27;s ledger</div></li><li><b>Machlis Bezhalel</b> <span class="mut">(CEO)</span><div class="mut tiny">2 Form 4 filings on record since 2026; 1 sale of ESLT in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li class="mut">None fetched.</li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=ELBIT%20SYSTEMS&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “ELBIT SYSTEMS”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=ELBIT%20SYSTEMS&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “ELBIT SYSTEMS”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Aircraft%20Parts%20%26%20Auxiliary%20Equipment%2C%20NEC&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Aircraft Parts &amp; Auxiliary Equipment, NEC”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Aircraft%20Parts%20%26%20Auxiliary%20Equipment%2C%20NEC&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Aircraft Parts &amp; Auxiliary Equipment, NEC”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article></div></section><section><h2>Watchlist <span class="cnt">5</span></h2><div class="grid">
+<article class="card" id="c-TEAM" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">TEAM</span>
+      <span class="co">Atlassian Corp</span></div>
+    <span class="net num">net +56.9</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Services-Prepackaged Software</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$127.81</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$128.68</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num dn">-0.7%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num dn">-0.5%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g40377" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,11.7 15.4,46.0 30.8,35.7 46.2,38.7 61.5,44.8 76.9,9.3 92.3,16.2 107.7,6.0 123.1,17.6 138.5,29.1 153.8,10.8 169.2,17.4 184.6,8.1 200.0,15.5 200,52" fill="url(#g40377)"/><polyline points="0.0,11.7 15.4,46.0 30.8,35.7 46.2,38.7 61.5,44.8 76.9,9.3 92.3,16.2 107.7,6.0 123.1,17.6 138.5,29.1 153.8,10.8 169.2,17.4 184.6,8.1 200.0,15.5" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 6 days ago</span></div>
+    <p class="mut meta">1 buyer(s) · 1 seller(s) · score 60.0 / 3.1</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+TEAM&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+TEAM&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20TEAM%20%28Atlassian%20Corp%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%281%20buyers%2C%201%20sellers%2C%20net%20score%20%2B56.9%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+TEAM&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEx3SW5MR0RfaE5zSUppSTRycFAzSkkzUmQxUlNtd2xuQnI0OW9oYkpLcVowV3NfcWFfV3hVRlFOeVBBYUh0T2M2REZ1YWRzOWhjRVdxZjFqNlFEQXpROHM0bDg5SlRRZ3UtbzF0amlPeVM2SmRPT1FZbkszVXAtVDdVQV8xV083UHh6ejFWWUItU01pWmZ1b0E1Qy1HbjU3ZFRMSVFsSVU1NEVj?oc=5" target="_blank" rel="noopener">Atlassian Director Farquhar Reports Sale of 7,574 Shares - StockTitan</a><div class="mut tiny">StockTitan · Wed, 30 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQcm1LTWVzaEFwUXZvd3Vqb3R1dE9wN19oQWpKdEpWZGlVTGlZQnBubG5ZSDJyX1VVbWdFMVdsbzg0SmswT0V5UU1XakFaakVrZWNZN2R3dW1OV2NtQU5TR0oyWUNFQjlOR1F1UUx1OG5OUU02RXZ5bW04VlpPZzQteFJkYWtpTklNck4yZFNGNUp3OWpkcllreWtfZWVrRzY5amZudW4zTWNmRWFTNnQzQkFicnNKNGNIVUVkdnptRjhNczg5?oc=5" target="_blank" rel="noopener">Atlassian shares fall 17% as slower subscription growth forecast overshadows earnings beat - SiliconANGLE</a><div class="mut tiny">SiliconANGLE · Thu, 05 Nov 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE03WUo2ZkZlb1k2anR6eDEyZEE4Nzc1N2J4Ry1xT1ByZEZmalVQcHRIZlh5NWEyZ0ZkS0VWcm0xWDM4a0hXWE9QcU5IYjBQYzBvSzRYTHJKSGppcXhTQUFPMjJBQjF1dU5GOHp3Tl9wWUJUYlNmZEgxU2F0cjQ?oc=5" target="_blank" rel="noopener">Atlassian Stock Surges 30% After Earnings. So Much for the Software Slump. - Barron&#x27;s</a><div class="mut tiny">Barron&#x27;s · Fri, 07 Aug 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQM2tiRDY5cHdDWkJZeG54WWNLTHlIZ3d3anJLdWM3SFV4ZVMxQUdjdzNxWTdINEtwNGtIUmtzQXItSU1uZzRPZzNldlB0WHNnUG9kQkliVTM1ejNyZ29ucWJEdGF4Q0tyMUxTUUg3cmc4YzZIVFRqNC1Sa18wb3BZVnFBTVBtcHZCWW9sVnd0dGFqV3BMenFid2tJLWNqdGJ2NUlyV1lYcjFSaHBsOWc?oc=5" target="_blank" rel="noopener">Atlassian’s Shares Slide After Revenue Outlook Disappoints - Bloomberg.com</a><div class="mut tiny">Bloomberg.com · Thu, 05 Nov 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzhHVksxMjE3eEFiaHk2Y0RhTERlT0FvMDJXdzVhcGtocUhnN1o5Y3h6bHFSRDN2V2hZVVJJTExBRU9TZ1VXc1BZbk1NMnZiVDZONHZjNkktd0J5NVFzcTU5NHd2dlNiTkI0dFZhS3RFdEt4NVZwRUhHMndXUDdYcFBGX2NoamV4aE55Vjhwb0tBOTM5NlF5SHplZjYwZklMaVFNSDJLRFlmVkk?oc=5" target="_blank" rel="noopener">Atlassian Corp (TEAM) Stock Up 6.9% and Still Undervalued -- GF Score: 73/100 - GuruFocus</a><div class="mut tiny">GuruFocus · Thu, 13 Aug 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-24 OTHER Farquhar Scott SELL $626,370 (10b5-1 planned sale — discounted)</li><li>2026-12-24 OTHER Farquhar Scott SELL $626,370 (10b5-1 planned sale — discounted)</li><li>2026-12-24 OTHER Farquhar Scott SELL $219,007 (10b5-1 planned sale — discounted)</li><li>2026-12-24 OTHER Farquhar Scott SELL $219,007 (10b5-1 planned sale — discounted)</li><li>2026-12-24 OTHER Farquhar Scott SELL $124,275 (10b5-1 planned sale — discounted)</li><li>2026-12-24 OTHER Farquhar Scott SELL $124,275 (10b5-1 planned sale — discounted)</li><li>2026-12-24 CEO Cannon-Brookes Michael BUY $620,417</li><li>2026-12-24 CEO Cannon-Brookes Michael BUY $620,417</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">2</span></summary>
+      <ul class="list"><li><b>Cannon-Brookes Michael</b> <span class="mut">(CEO)</span><div class="mut tiny">888 Form 4 filings on record since 2016; 154 buys of TEAM in this tracker&#x27;s ledger</div></li><li><b>Farquhar Scott</b> <span class="mut">(OTHER)</span><div class="mut tiny">874 Form 4 filings on record since 2016; 50 sales of TEAM in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li class="mut">None fetched.</li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Atlassian&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Atlassian”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Atlassian&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Atlassian”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Prepackaged%20Software&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Services-Prepackaged Software”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Prepackaged%20Software&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Services-Prepackaged Software”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-BBCI" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">BBCI</span>
+      <span class="co">Bradbury Capital Inc.</span></div>
+    <span class="net num">net +55.8</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Services-Business Services, NEC</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$3.45</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$3.73</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num dn">-7.5%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num dn">-26.6%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g2926" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,9.0 15.4,6.0 30.8,11.6 46.2,20.2 61.5,25.3 76.9,26.7 92.3,27.3 107.7,37.7 123.1,41.3 138.5,30.9 153.8,43.3 169.2,40.4 184.6,40.4 200.0,46.0 200,52" fill="url(#g2926)"/><polyline points="0.0,9.0 15.4,6.0 30.8,11.6 46.2,20.2 61.5,25.3 76.9,26.7 92.3,27.3 107.7,37.7 123.1,41.3 138.5,30.9 153.8,43.3 169.2,40.4 184.6,40.4 200.0,46.0" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 6 days ago</span></div>
+    <p class="mut meta">1 buyer(s) · 0 seller(s) · score 55.8 / 0.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+BBCI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+BBCI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20BBCI%20%28Bradbury%20Capital%20Inc.%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%281%20buyers%2C%200%20sellers%2C%20net%20score%20%2B55.8%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+BBCI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZX1ZjNVk0SzFMSnZZNWEwV3dVNDZjdDIwandiSTVEVnVqaXVWMnFTMDBhWldnNHEzQ01oMjFrajdqbmJXRTVJXzMxSUh2NmNIR0E?oc=5" target="_blank" rel="noopener">Bradbury Capital Inc. (BBCI) stock price, news, quote and history - Yahoo Finance UK</a><div class="mut tiny">Yahoo Finance UK · Wed, 07 Oct 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5lV3VFTjVyOTVsaTlJbDMxWGdvMUE3Q3lXSWxvM1llVmtDdkJpR1dxeVZuZDA1LVJiY3VHRlM1M2pNc1JyU1RmbDVTbWpIb2swLVlNUHpCeFJCelNFcHRfTENWWGZQX3h1WVpDbFA2ZnhsRU14bzJlSnJR?oc=5" target="_blank" rel="noopener">Bradbury Capital Inc. Market Cap – NASDAQ:BBCI - TradingView</a><div class="mut tiny">TradingView · Fri, 25 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3lvRzBmR1NRN01tRTBfOTdXWmRwYkZSVjdIMzRxeWdHRkVTNEl5VjFvQ3otRi1SbmNsR0pTRGo5TWp6ZWYxVElnRDVSU0FBazhXc1dqbHVnb2l3OUlVd1ZtYVcyR1NCOFdLUloyQ1dUbUVGSUdJQnctTzY0c0VkMzJaSmZ6Vm8zQ1dpUVlmUWJ6Rk5KRGNfZjlEX1lIOWtYYm5YTm4xcGtfSFhsazdfa19IWmQwWTd3WkFyLTNwcnlvc1hNRFBlYkRDOFgtLXFMY0lGX3lR?oc=5" target="_blank" rel="noopener">Form 4 Bradbury Capital Inc.: See Yuen Loo (Director, 10% Owner, CEO) For: 17 December - Investing.com South Africa</a><div class="mut tiny">Investing.com South Africa · Mon, 28 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uU2xCMENUVUF0cFJwLURBYUtnN2RxdlVFTzhkcXhCVlhoS1c0Q2gxN1pua08tUUp6NXNxXzQ1c1ZnSjI5b2c?oc=5" target="_blank" rel="noopener">BBCI - Bradbury Capital Inc Stock Price and Quote - Finviz</a><div class="mut tiny">Finviz · Wed, 07 Oct 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGdyeG5jUHRCVkI5NUZLdE9xUXlVRDQ0WUhRTDItaEVmSklPalNhSHhoQlk5THhyeExYMXI3VE5CZUhIRURIQnI5OWd4OEJqelJQN2VXRzRYYmJyTWx6d3Vtb3VjTHp1aHlEUVk2SVhheDBNRmxyX0ZwdFFTLUZqbW40UEtGcmtCOTdUaW1VSG95ZlJPOXhIZEw2V3pyT2JLbFRiWGxqZUhBTkRBLVBOcmxnYzM?oc=5" target="_blank" rel="noopener">Bradbury Capital CEO’s Fund Buys 114,153 Shares - StockTitan</a><div class="mut tiny">StockTitan · Mon, 28 Dec 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-24 CEO LOO SEE YUEN BUY $57,450</li><li>2026-12-24 CEO LOO SEE YUEN BUY $57,450</li><li>2026-12-23 CEO LOO SEE YUEN BUY $81,877</li><li>2026-12-23 CEO LOO SEE YUEN BUY $81,877</li><li>2026-12-22 CEO LOO SEE YUEN BUY $71,000</li><li>2026-12-22 CEO LOO SEE YUEN BUY $71,000</li><li>2026-12-21 CEO LOO SEE YUEN BUY $69,828</li><li>2026-12-21 CEO LOO SEE YUEN BUY $69,828</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">1</span></summary>
+      <ul class="list"><li><b>LOO SEE YUEN</b> <span class="mut">(CEO)</span><div class="mut tiny">8 Form 4 filings on record since 2026; 21 buys of BBCI in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li class="mut">None fetched.</li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Bradbury%20Capital&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Bradbury Capital”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Bradbury%20Capital&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Bradbury Capital”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Business%20Services%2C%20NEC&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Services-Business Services, NEC”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Business%20Services%2C%20NEC&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Services-Business Services, NEC”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-ENLT" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">ENLT</span>
+      <span class="co">Enlight Renewable Energy Ltd.</span></div>
+    <span class="net num">net -49.4</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Electric Services</p>
+    <p class="about">Enlight Renewable Energy is a publicly traded company, headquartered in Israel, that builds and operates solar and wind power facilities. Its shares are traded on the Tel Aviv Stock Exchange and on Nasdaq (ENLT) following the company&#x27;s United States initial public offering in February 2023. In addition to solar and wind, Enlight develops utility-scale energy storage and agrivoltaic projects integrating agricultural l</p>
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$77.61</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$80.78</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num dn">-3.9%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+6.3%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g85105" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,46.0 15.4,41.2 30.8,39.8 46.2,38.3 61.5,32.9 76.9,6.0 92.3,6.8 107.7,18.0 123.1,18.8 138.5,21.8 153.8,18.9 169.2,29.0 184.6,29.0 200.0,30.0 200,52" fill="url(#g85105)"/><polyline points="0.0,46.0 15.4,41.2 30.8,39.8 46.2,38.3 61.5,32.9 76.9,6.0 92.3,6.8 107.7,18.0 123.1,18.8 138.5,21.8 153.8,18.9 169.2,29.0 184.6,29.0 200.0,30.0" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 6 days ago</span><span class="chip chip-news">⚠ News: share offering (dilution)</span></div>
+    <p class="mut meta">0 buyer(s) · 6 seller(s) · score 0.0 / 49.4</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+ENLT&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+ENLT&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20ENLT%20%28Enlight%20Renewable%20Energy%20Ltd.%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%280%20buyers%2C%206%20sellers%2C%20net%20score%20-49.4%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+ENLT&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWd6YXBOZ3c1VzRlNHAtQzNjdkMyd3huMWh4WXkyaWZyc096SVlreFU0a3huaWFfWmNNQnZ3U09uRTdlRGtpOGNuQnRGY1hndkRvN0VQWjhyal9PTFhnMURKdEt6TFhQdmloQ3RzWVZxdDQySTEtQ3UzeEZLY1JpTUFiSk5xblI5ZkNyMXhMTk94b0tlZ0xnOGJ5ZGZDZ1U?oc=5" target="_blank" rel="noopener">All You Need to Know About Enlight Renewable Energy Ltd. (ENLT) Rating Upgrade to Buy - Yahoo Finance</a><div class="mut tiny">Yahoo Finance · Wed, 30 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQQk5VNlA0dW5ERmx5YVB0YUtNa0hHa3hMZEhsN3JjNm83VHRQc3FySWRsc1hIUEhLT09UNmxRYTFYTXBEZmx4bWFKY1A1WjBoV1UtUVpQTXQ1WmtPc25VaFNZRTlPVnVTYW9JOFFtOFM4YXJINnNMak5nazFoRjlqb3I3Nmw2cThxQXJTQ2VBaXRtQ2ZydnRBMEtOYkczcy0ySW9ncnNESXVIempydkp4Qg?oc=5" target="_blank" rel="noopener">Enlight Renewable Energy Ltd Considers NIS 800m Unsecured Notes Offering in Israel - Nasdaq</a><div class="mut tiny">Nasdaq · Tue, 22 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQMXVWVVFHYlRIa2xPNTBIQ05jS2M1MVAwbGlVV1ozTHZtTEhqTW5hZ20tY1AyM0FXVnlEdTFmMDFoQ0hJTEp3d3JBMEg3NldwblpyMGk2RjFuUy1LLVVuTnp4Zm5oZlA3YzNrSjlCUEpPSGFRbENTUEFBeFl1dVEwWlp6aU5rYkg1RWFuZ3VLX093RllzNzE4?oc=5" target="_blank" rel="noopener">Enlight Renewable Energy (ENLT) Falls 3.6%, GF Score 75/100 - GuruFocus</a><div class="mut tiny">GuruFocus · Mon, 28 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNXzhIR2ZCMGFUMVF6VnRmZi10a0hDSTVYenc0aXZtbnhQRkZFTmxkQnRVS2RUQmpoNHRDNHdFbEt1UFYtcFNEMk9OWkt2cWFybzIwLUdZMmpVaWR0dTh5Q0gxX3RBS0RISWlqWW9HbjZka1YwWjQ2S0FLb196QlRzdU8xWUZTRmkzSkdTbVl3dXozbl80Ri1xOURyXzdxc2NIY2xVSVhkVG5IMWl0WHpvUTdWZnJITEJsZEJxeXY2bGxjY2hneHVUYk1RdWtRZnFDWnBuUGFUdzd0a0xC?oc=5" target="_blank" rel="noopener">Enlight Renewable Energy Insider Sold Shares Worth $333,888, According to a Recent SEC Filing - www.marketscreener.com</a><div class="mut tiny">www.marketscreener.com · Mon, 28 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk15V2d3M1REUjNHV1J0ZW1uOFRaTExLem5OWEtPNnJ3VE5maTdNQjU5UGdfTzl5XzRfT19udTAtQ3ZCakhtTFlmQ2FyR3Y2YWFwS1RHREtwUGNucXVENkxpYVN4WUxUZkNJOENVNDVWSFZfRzVSRmJMcjlMcDE0S2pTLXVhc0lVNGZYTVEzNlQ0QmJMeUFwWnpKNEpITFphb1hFMkp0dTI1R0EtTjBLaEZLb3J3bmt0ajBILWlSamNCY3lNWElZVEVZV1lKbWc?oc=5" target="_blank" rel="noopener">Enlight Renewable Energy Ltd (ENLT) EEF Erneuerbare Energien Fabrik GmbH, - M&amp;A Call - Slideshow - Seeking Alpha</a><div class="mut tiny">Seeking Alpha · Thu, 17 Dec 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-24 OTHER Paz Amit SELL $748,860</li><li>2026-12-24 OTHER Paz Amit SELL $748,860</li><li>2026-12-24 OTHER Paz Amit SELL $2,080,886</li><li>2026-12-24 OTHER Paz Amit SELL $2,080,886</li><li>2026-12-24 OFFICER Paz Amit SELL $748,860</li><li>2026-12-24 OFFICER Paz Amit SELL $748,860</li><li>2026-12-24 OFFICER Paz Amit SELL $2,080,886</li><li>2026-12-24 OFFICER Paz Amit SELL $2,080,886</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">6</span></summary>
+      <ul class="list"><li><b>Goren Ilan</b> <span class="mut">(OFFICER)</span><div class="mut tiny">3 Form 4 filings on record since 2026; 2 sales of ENLT in this tracker&#x27;s ledger</div></li><li><b>Haimovitz Lisa</b> <span class="mut">(OFFICER)</span><div class="mut tiny">8 Form 4 filings on record since 2026; 3 sales of ENLT in this tracker&#x27;s ledger</div></li><li><b>Liposcak Marko</b> <span class="mut">(OFFICER)</span><div class="mut tiny">2 Form 4 filings on record since 2026; 1 sale of ENLT in this tracker&#x27;s ledger</div></li><li><b>Yehuda Nir</b> <span class="mut">(CFO)</span><div class="mut tiny">3 Form 4 filings on record since 2026; 2 sales of ENLT in this tracker&#x27;s ledger</div></li><li><b>SEROUSSI YAIR</b> <span class="mut">(DIRECTOR)</span><div class="mut tiny">40 Form 4 filings on record since 2003; 2 sales of ENLT in this tracker&#x27;s ledger</div></li><li><b>Paz Amit</b> <span class="mut">(OTHER)</span><div class="mut tiny">6 Form 4 filings on record since 2026; 5 sales of ENLT in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li class="mut">None fetched.</li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Enlight%20Renewable%20Energy&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Enlight Renewable Energy”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Enlight%20Renewable%20Energy&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Enlight Renewable Energy”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Electric%20Services&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Electric Services”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Electric%20Services&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Electric Services”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-UTI" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">UTI</span>
+      <span class="co">UNIVERSAL TECHNICAL INSTITUTE INC</span></div>
+    <span class="net num">net +47.7</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Services-Educational Services</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$27.76</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$26.50</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num up">+4.8%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+31.5%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g38721" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,46.0 15.4,41.7 30.8,26.5 46.2,32.4 61.5,29.3 76.9,24.5 92.3,16.8 107.7,19.9 123.1,15.7 138.5,18.4 153.8,17.9 169.2,15.3 184.6,6.0 200.0,11.4 200,52" fill="url(#g38721)"/><polyline points="0.0,46.0 15.4,41.7 30.8,26.5 46.2,32.4 61.5,29.3 76.9,24.5 92.3,16.8 107.7,19.9 123.1,15.7 138.5,18.4 153.8,17.9 169.2,15.3 184.6,6.0 200.0,11.4" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-fresh">Fresh — latest filing 2 day(s) ago</span></div>
+    <p class="mut meta">1 buyer(s) · 0 seller(s) · score 47.7 / 0.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+UTI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+UTI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20UTI%20%28UNIVERSAL%20TECHNICAL%20INSTITUTE%20INC%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%281%20buyers%2C%200%20sellers%2C%20net%20score%20%2B47.7%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+UTI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlFpTUM2dExxdjFQUEd4cFowellVRzg5QVpVQkgzT3lLSnNpOUE2bUpLQzBrQUVFNXpkLW02ckQ2dnQwaFVFdmY5VlpNWlBMakczQ01MMXU0dlVGMUs1LVZhZHRPUnpQVHRCa2RZSDUwOFU4aUpiN1lPQ0pDbUlMUHd5ZFBvbTd6MWppMG5aU1RPZjEyZFE?oc=5" target="_blank" rel="noopener">Universal Technical Institute gains on insider buying (UTI) - Seeking Alpha</a><div class="mut tiny">Seeking Alpha · Tue, 29 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkhKTGhPeG5HZTlVZHY0RUU2cGFscE5JRGdRenpzN2theWtaOE9SSWVCR1BUMFNwaE9YVnZQWkdoLUZqM2Nic193TnVBS245Y1F5QmFGby1PTnhtYmZkQ2JOVi05a3JFclJCakdicXo0OWRPRlpUTy05WE9sVmNiUGIyY1ZEODQtU2g5RFZVSWk2LWFxUUdDNlJ6UnI1emt2WUVSQW9KaHFZbXNfbnhLUUluVDBYQ3FyaUdF?oc=5" target="_blank" rel="noopener">Why Is Universal Technical Institute Stock Gaining Tuesday? - Benzinga</a><div class="mut tiny">Benzinga · Tue, 29 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPejRJNkNkcERfa25yWG10TTVmSDVJRGx5X3RFanhrajdKMFc5QW8zaGstUVhXdDJ2ZEtKTnJmSnowbUU0VWhtYXJEZm5NQ3dzS2RidGJZZzNmX21LQWxyU2lJd0VtVFFSUkdGRHNLeXgxaTM2aGdGeEg5eDBZZGE0ako2ZHVrQzZtaDJZZ3JTcGJKeEhtbW1PcXJwQm85RDRYenVhZGFIb0ZYNVNDSnFUX0tUTUF3YmRQWWU1WUhGY1JyRXdIMkZPSGtB?oc=5" target="_blank" rel="noopener">Coliseum Capital buys $25.2M in Universal Technical Institute stock - Investing.com</a><div class="mut tiny">Investing.com · Mon, 28 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbEFFUTRXRmNodnB1cFBmRlphSEdCN1VFekFDdjJxa2ZubFpvckVPcTk2Vk9vdUpVZko2ZW00eW1IdnhaR3d6NVFVelhJNW9FR1BGOXZOUFVzNHpMcmhpTG80elZxSHFzSG9sVDNTaEhsVVhBV0hQUmd1STZhMF9sN1FXV1NmVDNrOEFCZVFyN0dfZ04wV1JzUU90WjlnSEJheGRPVU9JUDFHY2VvNzY5QjVsTUE2TGdrQ2FPWmhhclNZaEJfN09zOEoyX0RLRHM0LUJpZ3NxNDltdw?oc=5" target="_blank" rel="noopener">Universal Technical Institute Stock Rises After Coliseum Acquires Almost 1 Million Shares - marketscreener.com</a><div class="mut tiny">marketscreener.com · Tue, 29 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPOENJTUd1Tm1PQ0FsT1l4YnlHNmdjMHhHel9TWS1KNVphcHdadkpuSjNVUnRhd3k3amNwa1Z6S09HbnN4QmRJVWN2dW5ZbWhVaUhJYmw0S2pYVUZIX2JqYUlHZFg3X3NaaEtTdmoxY1RpTzFpVTEtOHlFdGZkbUNMUWxPNml6UnFBeFRkdDdoNW81OU1lVjNfdkFGaTNtZHRiR1h0UHpwMHQwcXpUanY2dEVTZzZ2dk45THBScnRLZw?oc=5" target="_blank" rel="noopener">Why Universal Technical Institute (UTI) Stock Is Up Today: Coliseum Capital Share Buys - GuruFocus</a><div class="mut tiny">GuruFocus · Tue, 29 Dec 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">8</span></summary>
+      <ul class="mono"><li>2026-12-28 OTHER Coliseum Capital Management, LLC BUY $13,737,664</li><li>2026-12-28 OTHER Coliseum Capital Management, LLC BUY $13,737,664</li><li>2026-12-28 OTHER Coliseum Capital Management, LLC BUY $13,737,664</li><li>2026-12-28 OTHER Coliseum Capital Management, LLC BUY $13,737,664</li><li>2026-12-28 OTHER Coliseum Capital Management, LLC BUY $13,737,664</li><li>2026-12-28 OTHER Coliseum Capital Management, LLC BUY $13,737,664</li><li>2026-12-24 OTHER Coliseum Capital Management, LLC BUY $6,573,741</li><li>2026-12-24 OTHER Coliseum Capital Management, LLC BUY $6,573,741</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">1</span></summary>
+      <ul class="list"><li><b>Coliseum Capital Management, LLC</b> <span class="mut">(OTHER)</span><div class="mut tiny">392 Form 4 filings on record since 2007; 8 buys of UTI in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li><a href="https://www.sec.gov/Archives/edgar/data/1261654/000126165426000024/uti-20260930.htm" target="_blank" rel="noopener">10-K · 2026-11-30</a><div class="mut tiny">Annual report: full-year financials, risks, and business overview.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1261654/000126165426000021/uti-20261118.htm" target="_blank" rel="noopener">8-K · 2026-11-18</a><div class="mut tiny">Company announced results of operations (earnings); Reg FD disclosure (investor materials).</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1261654/000119312526354799/d404364d8k.htm" target="_blank" rel="noopener">8-K · 2026-08-18</a><div class="mut tiny">Company entered a material agreement; took on new debt or obligations; Reg FD disclosure (investor materials).</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1261654/000126165426000018/uti-20260630.htm" target="_blank" rel="noopener">10-Q · 2026-08-06</a><div class="mut tiny">Quarterly report: unaudited quarterly financials.</div></li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=UNIVERSAL%20TECHNICAL%20INSTITUTE&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “UNIVERSAL TECHNICAL INSTITUTE”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=UNIVERSAL%20TECHNICAL%20INSTITUTE&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “UNIVERSAL TECHNICAL INSTITUTE”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Educational%20Services&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Services-Educational Services”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Services-Educational%20Services&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Services-Educational Services”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article>
+<article class="card" id="c-CLDI" style="--c:#CE8A1B">
+  <header class="head">
+    <span class="pill">Watch</span>
+    <div class="title"><span class="tk">CLDI</span>
+      <span class="co">Calidi Biotherapeutics, Inc.</span></div>
+    <span class="net num">net +29.8</span>
+  </header>
+  <div class="body">
+    <p class="mut ind">Biological Products, (No Diagnostic Substances)</p>
+    
+    <div class="stats">
+      <div class="stat"><span class="lbl">Now</span><span class="num val">$1.11</span></div>
+      <div class="stat"><span class="lbl">At signal</span><span class="num val">$1.03</span></div>
+      <div class="stat"><span class="lbl">Since signal</span><span class="num up">+7.8%</span></div>
+      <div class="stat"><span class="lbl">14 day</span><span class="num up">+81.1%</span></div>
+    </div>
+    <svg viewBox="0 0 200 52" class="spark" role="img" aria-label="14 day price trend"><defs><linearGradient id="g44842" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CE8A1B" stop-opacity=".22"/><stop offset="1" stop-color="#CE8A1B" stop-opacity="0"/></linearGradient></defs><polygon points="0,52 0.0,46.0 15.4,42.0 30.8,40.1 46.2,41.3 61.5,37.1 76.9,31.5 92.3,22.2 107.7,17.3 123.1,19.4 138.5,16.6 153.8,18.7 169.2,18.0 184.6,6.0 200.0,10.9 200,52" fill="url(#g44842)"/><polyline points="0.0,46.0 15.4,42.0 30.8,40.1 46.2,41.3 61.5,37.1 76.9,31.5 92.3,22.2 107.7,17.3 123.1,19.4 138.5,16.6 153.8,18.7 169.2,18.0 184.6,6.0 200.0,10.9" fill="none" stroke="#CE8A1B" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="chips"><span class="chip chip-mid">Recent — latest filing 7 days ago</span><span class="chip chip-herd">Herding pick — industry cluster, below signal threshold</span><span class="chip chip-news">⚠ News: share offering (dilution)</span></div>
+    <p class="mut meta">3 buyer(s) · 0 seller(s) · score 29.8 / 0.0</p>
+    <div class="btns"><a class="btn bt-buy" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+BUY+CLDI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll buy</a><a class="btn bt-sell" href="https://github.com/jkahn42/insideredge/issues/new?title=TRACK+SELL+CLDI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">I’ll sell</a><a class="btn bt-ask" href="https://claude.ai/new?q=Research%20CLDI%20%28Calidi%20Biotherapeutics%2C%20Inc.%29%20for%20me.%20My%20InsiderEdge%20bot%20flagged%20it%20WATCH%20today%20based%20on%20insider/congressional%20trading%20clusters%20%283%20buyers%2C%200%20sellers%2C%20net%20score%20%2B29.8%29.%20Please%20check%20today%27s%20news%2C%20recent%20earnings%2C%20analyst%20moves%2C%20and%20any%20red%20flags%2C%20then%20give%20me%20the%20case%20FOR%20and%20AGAINST%20acting%20on%20this%20signal." target="_blank" rel="noopener">Ask Claude</a><a class="btn bt-skip" href="https://github.com/jkahn42/insideredge/issues/new?title=REJECT+CLDI&body=Decision+from+portal+on+2026-12-30.+Tap+Submit.">Not interested</a></div><p class="mut tiny">Opens a pre-filled note — tap “Submit new issue” to confirm. Tomorrow starts a 21-day tracker (or hides it).</p>
+    <details><summary>Latest news <span class="cnt">5</span></summary>
+      <ul class="list"><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UMDJHLVZZXzRlV3pqc01iQTNtOUg3bDl2dEJrbTctRmI2YUhJcHp4aEFWaGhTbWwyNl9yYWVmYXhRMm9FMDRMRG5nTWd3em0tTXc?oc=5" target="_blank" rel="noopener">Calidi Biotherapeutics, Inc. (CLDI) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada</a><div class="mut tiny">Yahoo! Finance Canada · Thu, 24 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOczJaOUZKNnI2a0hwUWRiNXJ6Y252OXdtZHNTNzFPWWs3WDJhaXBHeEdvRDZuLTNGcndDVUVUQlo5bkRCX01ZVG9xbVkwWDcyZXBzSlVKUHk3MUlCeDVUTGdwbkV4R1Yxd1kzaXdUcFlkT2ZFbm1kOUhxYUV6VDUwOVhWeDFrVHgxWlYzYnVfMVFNN1NVbU1uTTZReWF6MUwyWlNnMjVOOEprYlptaW9IbzBNM2FxZ0xHTTJQMA?oc=5" target="_blank" rel="noopener">Calidi Biotherapeutics director buys $500,000 in common stock By Investing.com - Investing.com Nigeria</a><div class="mut tiny">Investing.com Nigeria · Tue, 29 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPTTVzNDhfQ29pNVRfT3I2TmNtS0FkWld4QUNieHR2NDNVRzE1LVNLNGFHNDVYTk90V1NnVmthTi0yVzNnNFA5OTlwcm9kcnhWX1Z1c1lBZmdqanFQTlM2Y29KUjE0Q3FuS2IzOEtrSktLS1BPNUgyZl9ROTJsZkg1cmxEUTNwMzJQN3BjMXNqX2xJZkpoZFZNU1FKN2x0OGNrODRiZWYtQmlwT3lHNzlXbHhnbE5rVVdCOVlUbA?oc=5" target="_blank" rel="noopener">Calidi Biotherapeutics Director Schoeneck Reports Trust Buy - StockTitan</a><div class="mut tiny">StockTitan · Tue, 29 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHc0ZEMzN1dmakVRRnE4MGxkQlNJSjdIcGxLdkk5TnV6dmZTOFU4aW00TkswNEtkaFBPVGNkQUIybmdTaXZRZFpyVG9SNXBCZkNfMVBZclVGYWdsTXF6QmxVWm5JUDNmX3IyTno5b2RSd1BYRzU5aWVodWdkTS0tMFFPaUtHQ2ZPcHRQRnpOaGwzaGt3elRvM2pZODgyRFZXY1VHbFUyTF9fbU56NnRHT3VEUkFDQTRZSzN5NFplTGpab29vcTRTdVBNZUFPSHdRUU9WSGZDU1dwcEpzSzRQU2JpWlk?oc=5" target="_blank" rel="noopener">Calidi Biotherapeutics, Inc. announced that it expects to receive $20.002292 million in funding from Silverarc Capital, Llc, Liberty BioSecurity, LLC, Balyasny Asset Management L.P. and other investors. - marketscreener.com</a><div class="mut tiny">marketscreener.com · Mon, 21 Dec 2026</div></li><li><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcENBRGxzZVNLNFlIU29YUHdnNm94TU1mVWdCeGV1ckR6TU1PQWdjVDVtaFkza1Jram1PZklOa0JxMS1WU1hjRFktRVF6eno0WmU2WHJYWGN1c2tlc1hLeFNQVENnVlFaOWNvZkU0c1g1bG9pc0IwVFVzQ3dCaUhBZ2J3b3lJMmRuNjJFNVNydzVuSW91NVBHUmFmSzl4OThwNnBZWld6bEZndTJIdDVMVDEwVE80ZlcxZGFEZ0Z5c0hqMWN1N3RjQ2JScXhMRzdlbEkyaEtSUlYzVk9WSDI2Nkk4MTUtQQ?oc=5" target="_blank" rel="noopener">Calidi Biotherapeutics Raises $1.2 Million in Registered Direct Offering at $1.17 Per Share - TradingView</a><div class="mut tiny">TradingView · Tue, 22 Sep 2026</div></li></ul>
+      <p class="mut tiny">Headlines are auto-fetched; risk chips are keyword matches, not judgment — use Ask Claude for the read.</p></details>
+    <details><summary>Disclosed trades <span class="cnt">6</span></summary>
+      <ul class="mono"><li>2026-12-23 DIRECTOR Schoeneck James A BUY $300,000</li><li>2026-12-23 DIRECTOR Schoeneck James A BUY $300,000</li><li>2026-12-23 DIRECTOR Leftwich Scott BUY $500,000</li><li>2026-12-23 DIRECTOR Leftwich Scott BUY $500,000</li><li>2026-12-23 CEO Poma Eric E BUY $150,000</li><li>2026-12-23 CEO Poma Eric E BUY $150,000</li></ul></details>
+    <details><summary>Who’s trading — history <span class="cnt">3</span></summary>
+      <ul class="list"><li><b>Leftwich Scott</b> <span class="mut">(DIRECTOR)</span><div class="mut tiny">9 Form 4 filings on record since 2023; 1 buy of CLDI in this tracker&#x27;s ledger</div></li><li><b>Poma Eric E</b> <span class="mut">(CEO)</span><div class="mut tiny">21 Form 4 filings on record since 2006; 1 buy of CLDI in this tracker&#x27;s ledger</div></li><li><b>Schoeneck James A</b> <span class="mut">(DIRECTOR)</span><div class="mut tiny">78 Form 4 filings on record since 2007; 1 buy of CLDI in this tracker&#x27;s ledger</div></li></ul></details>
+    <details><summary>Recent SEC filings</summary>
+      <ul class="list"><li><a href="https://www.sec.gov/Archives/edgar/data/1855485/000119312526508758/cldi-20261219.htm" target="_blank" rel="noopener">8-K · 2026-12-23</a><div class="mut tiny">Company entered a material agreement; unregistered share sale; Reg FD disclosure (investor materials).</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1855485/000149315226056433/form8-k.htm" target="_blank" rel="noopener">8-K · 2026-12-11</a><div class="mut tiny">Company listing/delisting notice; other notable events; exhibits/financial statements attached.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1855485/000119312526460940/cldi-20260930.htm" target="_blank" rel="noopener">10-Q · 2026-11-13</a><div class="mut tiny">Quarterly report: unaudited quarterly financials.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1855485/000119312526460816/cldi-20261113.htm" target="_blank" rel="noopener">8-K · 2026-11-13</a><div class="mut tiny">Company announced results of operations (earnings); Reg FD disclosure (investor materials); exhibits/financial statements attached.</div></li><li><a href="https://www.sec.gov/Archives/edgar/data/1855485/000149315226044381/form8-k.htm" target="_blank" rel="noopener">8-K · 2026-09-25</a><div class="mut tiny">Company listing/delisting notice; other notable events; exhibits/financial statements attached.</div></li></ul></details>
+    <details><summary>Related legislative activity</summary>
+      <ul class="list"><li class="mut">No bills matched this company by keyword — matched bills with plain-English summaries appear here once your Congress.gov API key is set (setup Part 6).</li><li class="mut tiny browse-head">Browse congress.gov:</li><li class="browse"><a href="https://www.congress.gov/search?q=Calidi%20Biotherapeutics&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Calidi Biotherapeutics”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Calidi%20Biotherapeutics&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Calidi Biotherapeutics”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Biological%20Products%2C%20%28No%20Diagnostic%20Substances%29&amp;source=legislation" target="_blank" rel="noopener">Bills mentioning “Biological Products, (No Diagnostic Substances)”</a></li><li class="browse"><a href="https://www.congress.gov/search?q=Biological%20Products%2C%20%28No%20Diagnostic%20Substances%29&amp;source=committeemeetings" target="_blank" rel="noopener">Hearings mentioning “Biological Products, (No Diagnostic Substances)”</a></li></ul>
+      <p class="mut tiny">Keyword matches for context only — not evidence a trade was motivated by any bill.</p></details>
+  </div>
+</article></div></section><section><h2>Signal scorecard</h2><div class="panel"><p class="verdict">11 buy signals issued · 11 scored · <b>27.3% beat SPY</b> · avg excess -24.29%</p><div class="tablewrap"><table class="sc"><thead><tr><th>Ticker</th><th>Issued</th><th>Age</th><th>Return</th><th>SPY</th><th>Excess</th></tr></thead><tbody><tr><td class="tkr">ETRA</td><td>2026-11-09</td><td class="num">51d</td><td class="num">-1.2%</td><td class="num">-3.1%</td><td class="num up">+1.9%</td></tr><tr><td class="tkr">ASPE</td><td>2026-11-03</td><td class="num">57d</td><td class="num">-0.7%</td><td class="num">-3.2%</td><td class="num up">+2.5%</td></tr><tr><td class="tkr">RENT</td><td>2026-10-26</td><td class="num">65d</td><td class="num">-55.8%</td><td class="num">-4.6%</td><td class="num dn">-51.1%</td></tr><tr><td class="tkr">DX</td><td>2026-10-22</td><td class="num">69d</td><td class="num">-10.2%</td><td class="num">-4.4%</td><td class="num dn">-5.9%</td></tr><tr><td class="tkr">AGMB</td><td>2026-10-12</td><td class="num">79d</td><td class="num">-44.0%</td><td class="num">-6.2%</td><td class="num dn">-37.8%</td></tr><tr><td class="tkr">BBD</td><td>2026-09-24</td><td class="num">97d</td><td class="num">-28.0%</td><td class="num">-4.8%</td><td class="num dn">-23.2%</td></tr><tr><td class="tkr">XBP</td><td>2026-09-18</td><td class="num">103d</td><td class="num">-35.9%</td><td class="num">-3.9%</td><td class="num dn">-31.9%</td></tr><tr><td class="tkr">INBX</td><td>2026-09-10</td><td class="num">111d</td><td class="num">-35.6%</td><td class="num">-3.9%</td><td class="num dn">-31.8%</td></tr><tr><td class="tkr">CDNL</td><td>2026-08-18</td><td class="num">134d</td><td class="num">-85.9%</td><td class="num">-5.0%</td><td class="num dn">-80.9%</td></tr><tr><td class="tkr">BRVE</td><td>2026-08-12</td><td class="num">140d</td><td class="num">+17.6%</td><td class="num">-5.6%</td><td class="num up">+23.2%</td></tr><tr><td class="tkr">GBFH</td><td>2026-08-08</td><td class="num">144d</td><td class="num">-37.9%</td><td class="num">-5.6%</td><td class="num dn">-32.3%</td></tr></tbody></table></div></div></section>
+<footer>Form 4 filings lag trades by up to 2 business days; congressional
+disclosures by up to 45 days; 13D filings within 5 business days of crossing
+5%. Political amounts are range midpoints. “Since signal” measures drift
+after the earliest disclosed trade — a big positive number means the edge is
+partly spent. Research tooling, not financial advice.</footer>
+</div></body></html>
